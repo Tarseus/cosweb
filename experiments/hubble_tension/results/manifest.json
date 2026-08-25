@@ -1,0 +1,30 @@
+{
+  "experiment": "local distance ladder versus early-universe base-flat-LambdaCDM H0",
+  "datarelease_commit": "c447f0fea703fcd0fff57de5000947b5ca81286b",
+  "inputs": {
+    "pantheon_shoes_table": "repositories/sn_data/PantheonPlus/Pantheon+SH0ES.dat",
+    "pantheon_stat_sys_covariance": "repositories/sn_data/PantheonPlus/Pantheon+SH0ES_STAT+SYS.cov",
+    "official_shoes_Y": "repositories/PantheonPlusSH0ES_DataRelease/SH0ES_Data/ally_shoes_ceph_topantheonwt6.0_112221.fits",
+    "official_shoes_L": "repositories/PantheonPlusSH0ES_DataRelease/SH0ES_Data/alll_shoes_ceph_topantheonwt6.0_112221.fits",
+    "official_shoes_C": "experiments/hubble_tension/data/allc_shoes_ceph_topantheonwt6.0_112221.fits"
+  },
+  "external_comparisons": {
+    "Planck_2018_base_flat_LambdaCDM": {
+      "h0": 67.4,
+      "sigma": 0.5
+    },
+    "ACT_DR6_CMB_plus_lensing_plus_DESI_Y1_BAO_base_LambdaCDM": {
+      "h0": 68.22,
+      "sigma": 0.36
+    }
+  },
+  "sources": {
+    "PantheonPlus": "https://arxiv.org/abs/2202.04077",
+    "SH0ES_2022": "https://arxiv.org/abs/2112.04510",
+    "Planck_2018": "https://arxiv.org/abs/1807.06209",
+    "ACT_DR6_LambdaCDM": "https://arxiv.org/abs/2503.14452",
+    "ACT_DR6_extensions": "https://arxiv.org/abs/2503.14454",
+    "JWST_distance_crosscheck": "https://arxiv.org/abs/2408.11770",
+    "DataRelease": "https://github.com/PantheonPlusSH0ES/DataRelease"
+  }
+}

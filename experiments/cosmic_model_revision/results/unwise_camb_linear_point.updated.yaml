@@ -1,0 +1,400 @@
+theory:
+  camb:
+    version: 1.5.4
+    path: null
+    speed: 0.3
+    stop_at_error: false
+    extra_args:
+      NonLinear: NonLinear_none
+    ignore_obsolete: false
+    use_renames: false
+    external_primordial_pk: false
+    renames:
+      omegabh2: ombh2
+      omegach2: omch2
+      omegal: omega_de
+      omegak: omk
+      yhe: YHe
+      yheused: YHe
+      YpBBN: Y_p
+    input_params:
+    - As
+    - ns
+    - H0
+    - nnu
+    - mnu
+    - omegabh2
+    - omegach2
+    output_params: []
+  unWISExLens_lklh.unWISExLensTheory:
+    stop_at_error: true
+    data_base_path: /data1/gushengda/cosweb/repositories/unWISExLens_lklh/data/v1.0
+    zmax: 3.0
+    zmin: 0.0
+    Nz: 64
+    k_max: 10.0
+    N_integration: 512
+    use_linear_theory: true
+    use_cleft: false
+    use_free_cleft_model: false
+    use_fiducial_cleft: true
+    use_Az_parametrisation: false
+    Az_parametrisation:
+      type: bins
+      bin_edges:
+      - 1.09
+      - 1.75
+      - .inf
+      params:
+      - A0
+      - A1
+      - A2
+    compute_gg_cross_spectra: false
+    cleft_interp_helper: null
+    fiducial_cleft_interpolations_nonu_nonu: null
+    fiducial_cleft_interpolations_tot_nonu: null
+    correct_clustering_redshift_cosmo: true
+    correct_clustering_redshift_cosmo_approx: false
+    clustering_redshift_fid_cosmo:
+      H0: 67.66
+      ombh2: 0.02242
+      omch2: 0.11935351837638222
+      mnu: 0.06
+      nnu: 3.046
+      ns: 0.9665
+      As: 2.105209331337507e-09
+    use_noise_bias_correction: true
+    bxdN_dz_paths:
+      Blue: aux_data/dndz/unWISE_blue_xcorr_bdndz.txt
+      Green: aux_data/dndz/unWISE_green_xcorr_bdndz.txt
+    xmatch_dN_dz_paths:
+      Blue: aux_data/dndz/unWISE_blue_xmatch_dndz.txt
+      Green: aux_data/dndz/unWISE_green_xmatch_dndz.txt
+    delta_dndz_pcs_paths:
+      Blue: aux_data/dndz/unWISE_blue_delta_bdndz_pcs.dat
+      Green: aux_data/dndz/unWISE_green_delta_bdndz_pcs.dat
+    noise_bias_corr_paths:
+      Blue: aux_data/noise_bias_corrections/unWISE_blue_noise_bias_corr_free_cleft.npy
+      Green: aux_data/noise_bias_corrections/unWISE_green_noise_bias_corr_free_cleft.npy
+      BluexGreen: aux_data/noise_bias_corrections/unWISE_blueXgreen_noise_bias_corr_free_cleft.npy
+    fid_bias_evol:
+      Blue: lambda z:0.8 + 1.2*z
+      Green: 'lambda z: np.clip(1.6*z**2, 1, np.inf)'
+    fiducial_cleft_interpolations: null
+    use_pk_nu_cross: null
+    N_interpolation: 1024
+    speed: -1
+    version: null
+    input_params: []
+    output_params: []
+likelihood:
+  unWISExLens_lklh.XCorrACTPlanck:
+    samples:
+    - Blue_ACT
+    - Green_ACT
+    include_lensing_auto_spectrum: false
+    prior:
+      Blue_ACT_pca_0_prior: 'lambda Blue_ACT_pca_0: stats.skewnorm.logpdf(Blue_ACT_pca_0,
+        1.6115008281892145, -0.5843837663087972, 0.8602264154044552)'
+      Blue_ACT_pca_1_prior: 'lambda Blue_ACT_pca_1: stats.skewnorm.logpdf(Blue_ACT_pca_1,
+        2.9399737162868362, -0.3985951242854526, 0.5388544397795002)'
+      Blue_ACT_pca_2_prior: 'lambda Blue_ACT_pca_2: stats.skewnorm.logpdf(Blue_ACT_pca_2,
+        1.2668299127899532, -0.14460224245714698, 0.23295304624504373)'
+      Green_ACT_pca_0_prior: 'lambda Green_ACT_pca_0: stats.skewnorm.logpdf(Green_ACT_pca_0,
+        0.8853449922653169, -0.30320235632661185, 0.5730151647128912)'
+      Green_ACT_pca_1_prior: 'lambda Green_ACT_pca_1: stats.skewnorm.logpdf(Green_ACT_pca_1,
+        0.9925834460836966, -0.3042716635545827, 0.5413295190036492)'
+      Green_ACT_pca_2_prior: 'lambda Green_ACT_pca_2: stats.skewnorm.logpdf(Green_ACT_pca_2,
+        1.9053498800826583, -0.30615305724122277, 0.43559509479711306)'
+      Green_ACT_pca_3_prior: 'lambda Green_ACT_pca_3: stats.skewnorm.logpdf(Green_ACT_pca_3,
+        0.513631401659076, -0.0945228819723003, 0.2593158779069228)'
+      Green_ACT_pca_4_prior: 'lambda Green_ACT_pca_4: stats.skewnorm.logpdf(Green_ACT_pca_4,
+        2.6546966895736084, -0.23779156954362762, 0.3288858049687283)'
+      Blue_Planck_pca_0_prior: 'lambda Blue_Planck_pca_0: stats.skewnorm.logpdf(Blue_Planck_pca_0,
+        1.6115008281892145, -0.5843837663087972, 0.8602264154044552)'
+      Blue_Planck_pca_1_prior: 'lambda Blue_Planck_pca_1: stats.skewnorm.logpdf(Blue_Planck_pca_1,
+        2.9399737162868362, -0.3985951242854526, 0.5388544397795002)'
+      Blue_Planck_pca_2_prior: 'lambda Blue_Planck_pca_2: stats.skewnorm.logpdf(Blue_Planck_pca_2,
+        1.2668299127899532, -0.14460224245714698, 0.23295304624504373)'
+      Green_Planck_pca_0_prior: 'lambda Green_Planck_pca_0: stats.skewnorm.logpdf(Green_Planck_pca_0,
+        0.8853449922653169, -0.30320235632661185, 0.5730151647128912)'
+      Green_Planck_pca_1_prior: 'lambda Green_Planck_pca_1: stats.skewnorm.logpdf(Green_Planck_pca_1,
+        0.9925834460836966, -0.3042716635545827, 0.5413295190036492)'
+      Green_Planck_pca_2_prior: 'lambda Green_Planck_pca_2: stats.skewnorm.logpdf(Green_Planck_pca_2,
+        1.9053498800826583, -0.30615305724122277, 0.43559509479711306)'
+      Green_Planck_pca_3_prior: 'lambda Green_Planck_pca_3: stats.skewnorm.logpdf(Green_Planck_pca_3,
+        0.513631401659076, -0.0945228819723003, 0.2593158779069228)'
+      Green_Planck_pca_4_prior: 'lambda Green_Planck_pca_4: stats.skewnorm.logpdf(Green_Planck_pca_4,
+        2.6546966895736084, -0.23779156954362762, 0.3288858049687283)'
+    data_base_path: /data1/gushengda/cosweb/repositories/unWISExLens_lklh/data/v1.0
+    lensing_auto_spectrum_samples:
+    - ACT
+    - Planck
+    lranges_gg:
+      Blue_ACT:
+      - 100
+      - 402
+      Green_ACT:
+      - 100
+      - 402
+      Blue_Planck:
+      - 100
+      - 402
+      Green_Planck:
+      - 100
+      - 402
+    lranges_kg:
+      Blue_ACT:
+      - 51
+      - 402
+      Green_ACT:
+      - 51
+      - 402
+      Blue_Planck:
+      - 51
+      - 402
+      Green_Planck:
+      - 51
+      - 402
+    lranges_kk:
+      ACT:
+      - 40
+      - 763
+      Planck:
+      - 8
+      - 400
+    scale_cleft_b2: false
+    shift_cleft_b2: false
+    scale_cleft_bs: false
+    shift_cleft_bs: false
+    scale_cleft_b3: false
+    shift_cleft_b3: false
+    do_pca_dndz_marg: true
+    apply_hartlap_correction: true
+    theory_eval_kwargs: null
+    interpolate_cls: true
+    cl_interp_N: 256
+    lensing_auto_spectrum_from_camb: true
+    want_lensing_lklh_correction: false
+    type: []
+    speed: -1
+    stop_at_error: false
+    version: null
+    input_params:
+    - b_Blue_ACT
+    - log10SN_Blue_ACT
+    - s_Blue_ACT
+    - Blue_ACT_pca_0
+    - Blue_ACT_pca_1
+    - Blue_ACT_pca_2
+    - Blue_ACT_shift_cleft_cb2
+    - Blue_ACT_shift_cleft_cbs
+    - b_Green_ACT
+    - log10SN_Green_ACT
+    - s_Green_ACT
+    - Green_ACT_pca_0
+    - Green_ACT_pca_1
+    - Green_ACT_pca_2
+    - Green_ACT_pca_3
+    - Green_ACT_pca_4
+    - Green_ACT_shift_cleft_cb2
+    - Green_ACT_shift_cleft_cbs
+    - b_Blue_Planck
+    - log10SN_Blue_Planck
+    - s_Blue_Planck
+    - Blue_Planck_pca_0
+    - Blue_Planck_pca_1
+    - Blue_Planck_pca_2
+    - Blue_Planck_shift_cleft_cb2
+    - Blue_Planck_shift_cleft_cbs
+    - b_Green_Planck
+    - log10SN_Green_Planck
+    - s_Green_Planck
+    - Green_Planck_pca_0
+    - Green_Planck_pca_1
+    - Green_Planck_pca_2
+    - Green_Planck_pca_3
+    - Green_Planck_pca_4
+    - Green_Planck_shift_cleft_cb2
+    - Green_Planck_shift_cleft_cbs
+    output_params: []
+prior:
+  Blue_ACT_pca_0_prior: 'lambda Blue_ACT_pca_0: stats.skewnorm.logpdf(Blue_ACT_pca_0,
+    1.6115008281892145, -0.5843837663087972, 0.8602264154044552)'
+  Blue_ACT_pca_1_prior: 'lambda Blue_ACT_pca_1: stats.skewnorm.logpdf(Blue_ACT_pca_1,
+    2.9399737162868362, -0.3985951242854526, 0.5388544397795002)'
+  Blue_ACT_pca_2_prior: 'lambda Blue_ACT_pca_2: stats.skewnorm.logpdf(Blue_ACT_pca_2,
+    1.2668299127899532, -0.14460224245714698, 0.23295304624504373)'
+  Green_ACT_pca_0_prior: 'lambda Green_ACT_pca_0: stats.skewnorm.logpdf(Green_ACT_pca_0,
+    0.8853449922653169, -0.30320235632661185, 0.5730151647128912)'
+  Green_ACT_pca_1_prior: 'lambda Green_ACT_pca_1: stats.skewnorm.logpdf(Green_ACT_pca_1,
+    0.9925834460836966, -0.3042716635545827, 0.5413295190036492)'
+  Green_ACT_pca_2_prior: 'lambda Green_ACT_pca_2: stats.skewnorm.logpdf(Green_ACT_pca_2,
+    1.9053498800826583, -0.30615305724122277, 0.43559509479711306)'
+  Green_ACT_pca_3_prior: 'lambda Green_ACT_pca_3: stats.skewnorm.logpdf(Green_ACT_pca_3,
+    0.513631401659076, -0.0945228819723003, 0.2593158779069228)'
+  Green_ACT_pca_4_prior: 'lambda Green_ACT_pca_4: stats.skewnorm.logpdf(Green_ACT_pca_4,
+    2.6546966895736084, -0.23779156954362762, 0.3288858049687283)'
+  Blue_Planck_pca_0_prior: 'lambda Blue_Planck_pca_0: stats.skewnorm.logpdf(Blue_Planck_pca_0,
+    1.6115008281892145, -0.5843837663087972, 0.8602264154044552)'
+  Blue_Planck_pca_1_prior: 'lambda Blue_Planck_pca_1: stats.skewnorm.logpdf(Blue_Planck_pca_1,
+    2.9399737162868362, -0.3985951242854526, 0.5388544397795002)'
+  Blue_Planck_pca_2_prior: 'lambda Blue_Planck_pca_2: stats.skewnorm.logpdf(Blue_Planck_pca_2,
+    1.2668299127899532, -0.14460224245714698, 0.23295304624504373)'
+  Green_Planck_pca_0_prior: 'lambda Green_Planck_pca_0: stats.skewnorm.logpdf(Green_Planck_pca_0,
+    0.8853449922653169, -0.30320235632661185, 0.5730151647128912)'
+  Green_Planck_pca_1_prior: 'lambda Green_Planck_pca_1: stats.skewnorm.logpdf(Green_Planck_pca_1,
+    0.9925834460836966, -0.3042716635545827, 0.5413295190036492)'
+  Green_Planck_pca_2_prior: 'lambda Green_Planck_pca_2: stats.skewnorm.logpdf(Green_Planck_pca_2,
+    1.9053498800826583, -0.30615305724122277, 0.43559509479711306)'
+  Green_Planck_pca_3_prior: 'lambda Green_Planck_pca_3: stats.skewnorm.logpdf(Green_Planck_pca_3,
+    0.513631401659076, -0.0945228819723003, 0.2593158779069228)'
+  Green_Planck_pca_4_prior: 'lambda Green_Planck_pca_4: stats.skewnorm.logpdf(Green_Planck_pca_4,
+    2.6546966895736084, -0.23779156954362762, 0.3288858049687283)'
+params:
+  H0:
+    value: 67
+  As:
+    value: 2.15086031154146e-09
+  nnu:
+    value: 3.046
+  mnu:
+    value: 0.06
+  ns:
+    value: 0.9665
+  omegabh2:
+    value: 0.02242
+    renames:
+    - ombh2
+  omegach2:
+    value: 0.11935351837638222
+    renames:
+    - omch2
+  b_Blue_ACT:
+    latex: b_{\rm{Blue,ACT}}
+    renames:
+    - b_Blue
+    value: 1.6
+  log10SN_Blue_ACT:
+    latex: \log_{10} P^{\rm{shot}}_{\rm{Blue,ACT}}
+    renames:
+    - log10SN_Blue
+    value: -7.05
+  s_Blue_ACT:
+    latex: s^{\rm{mag}}_{\rm{Blue,ACT}}
+    renames:
+    - s_Blue
+    value: 0.455
+  Blue_ACT_pca_0:
+    latex: c^{\rm{pca}}_{\rm{Blue,ACT},0}
+    value: -0.5843837663087972
+  Blue_ACT_pca_1:
+    latex: c^{\rm{pca}}_{\rm{Blue,ACT},1}
+    value: -0.3985951242854526
+  Blue_ACT_pca_2:
+    latex: c^{\rm{pca}}_{\rm{Blue,ACT},2}
+    value: -0.14460224245714698
+  Blue_ACT_shift_cleft_cb2:
+    latex: c^{\rm{CLEFT},b_2}_{\rm{Blue,ACT}, \rm{shift}}
+    value: 0.5551969885793376
+  Blue_ACT_shift_cleft_cbs:
+    latex: c^{\rm{CLEFT},b_s}_{\rm{Blue,ACT}, \rm{shift}}
+    value: 0.16830370991953963
+  b_Green_ACT:
+    latex: b_{\rm{Green,ACT}}
+    renames:
+    - b_Green
+    value: 2.3
+  log10SN_Green_ACT:
+    latex: \log_{10} P^{\rm{shot}}_{\rm{Green,ACT}}
+    renames:
+    - log10SN_Green
+    value: -6.79
+  s_Green_ACT:
+    latex: s^{\rm{mag}}_{\rm{Green,ACT}}
+    renames:
+    - s_Green
+    value: 0.653
+  Green_ACT_pca_0:
+    latex: c^{\rm{pca}}_{\rm{Green,ACT},0}
+    value: -0.30320235632661185
+  Green_ACT_pca_1:
+    latex: c^{\rm{pca}}_{\rm{Green,ACT},1}
+    value: -0.3042716635545827
+  Green_ACT_pca_2:
+    latex: c^{\rm{pca}}_{\rm{Green,ACT},2}
+    value: -0.30615305724122277
+  Green_ACT_pca_3:
+    latex: c^{\rm{pca}}_{\rm{Green,ACT},3}
+    value: -0.0945228819723003
+  Green_ACT_pca_4:
+    latex: c^{\rm{pca}}_{\rm{Green,ACT},4}
+    value: -0.23779156954362762
+  Green_ACT_shift_cleft_cb2:
+    latex: c^{\rm{CLEFT},b_2}_{\rm{Green,ACT}, \rm{shift}}
+    value: 0.41552846311201563
+  Green_ACT_shift_cleft_cbs:
+    latex: c^{\rm{CLEFT},b_s}_{\rm{Green,ACT}, \rm{shift}}
+    value: 0.21990237272388719
+  b_Blue_Planck:
+    latex: b_{\rm{Blue,Planck}}
+    value: 1.6
+  log10SN_Blue_Planck:
+    latex: \log_{10} P^{\rm{shot}}_{\rm{Blue,Planck}}
+    value: -7.05
+  s_Blue_Planck:
+    latex: s^{\rm{mag}}_{\rm{Blue,Planck}}
+    value: 0.455
+  Blue_Planck_pca_0:
+    latex: c^{\rm{pca}}_{\rm{Blue,Planck},0}
+    value: -0.5843837663087972
+  Blue_Planck_pca_1:
+    latex: c^{\rm{pca}}_{\rm{Blue,Planck},1}
+    value: -0.3985951242854526
+  Blue_Planck_pca_2:
+    latex: c^{\rm{pca}}_{\rm{Blue,Planck},2}
+    value: -0.14460224245714698
+  Blue_Planck_shift_cleft_cb2:
+    latex: c^{\rm{CLEFT},b_2}_{\rm{Blue,Planck}, \rm{shift}}
+    value: 0.5551969885793376
+  Blue_Planck_shift_cleft_cbs:
+    latex: c^{\rm{CLEFT},b_s}_{\rm{Blue,Planck}, \rm{shift}}
+    value: 0.16830370991953963
+  b_Green_Planck:
+    latex: b_{\rm{Green,Planck}}
+    value: 2.3
+  log10SN_Green_Planck:
+    latex: \log_{10} P^{\rm{shot}}_{\rm{Green,Planck}}
+    value: -6.79
+  s_Green_Planck:
+    latex: s^{\rm{mag}}_{\rm{Green,Planck}}
+    value: 0.653
+  Green_Planck_pca_0:
+    latex: c^{\rm{pca}}_{\rm{Green,Planck},0}
+    value: -0.30320235632661185
+  Green_Planck_pca_1:
+    latex: c^{\rm{pca}}_{\rm{Green,Planck},1}
+    value: -0.3042716635545827
+  Green_Planck_pca_2:
+    latex: c^{\rm{pca}}_{\rm{Green,Planck},2}
+    value: -0.30615305724122277
+  Green_Planck_pca_3:
+    latex: c^{\rm{pca}}_{\rm{Green,Planck},3}
+    value: -0.0945228819723003
+  Green_Planck_pca_4:
+    latex: c^{\rm{pca}}_{\rm{Green,Planck},4}
+    value: -0.23779156954362762
+  Green_Planck_shift_cleft_cb2:
+    latex: c^{\rm{CLEFT},b_2}_{\rm{Green,Planck}, \rm{shift}}
+    value: 0.41552846311201563
+  Green_Planck_shift_cleft_cbs:
+    latex: c^{\rm{CLEFT},b_s}_{\rm{Green,Planck}, \rm{shift}}
+    value: 0.21990237272388719
+sampler:
+  evaluate:
+    N: 1
+    override: null
+    seed: null
+    version: null
+output: unwise_camb_linear_point
+version: 3.5.1

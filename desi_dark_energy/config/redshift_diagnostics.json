@@ -1,0 +1,59 @@
+{
+  "bao_data": {
+    "repository": "https://github.com/CobayaSampler/bao_data",
+    "commit": "bb0c1c9009dc76d1391300e169e8df38fd1096db",
+    "mean_file": "repositories/bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt",
+    "covariance_file": "repositories/bao_data/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt",
+    "quadrature_order": 64,
+    "bins": {
+      "0.295": "BGS",
+      "0.510": "LRG z0",
+      "0.706": "LRG z1",
+      "0.934": "LRG+ELG",
+      "1.321": "ELG",
+      "1.484": "QSO",
+      "2.330": "Lyman-alpha"
+    }
+  },
+  "sn_data": {
+    "repository": "https://github.com/CobayaSampler/sn_data",
+    "commit": "61d96434cafc2770928322c38e5a750e686368ae",
+    "redshift_edges": [0.01, 0.1, 0.3, 0.6, 1.0, 3.0],
+    "datasets": {
+      "pantheonplus": {
+        "label": "Pantheon+",
+        "data_file": "repositories/sn_data/PantheonPlus/Pantheon+SH0ES.dat",
+        "covariance_file": "repositories/sn_data/PantheonPlus/Pantheon+SH0ES_STAT+SYS.cov",
+        "delimiter": null,
+        "z_column": "zHD",
+        "zhel_column": "zHEL",
+        "magnitude_column": "m_b_corr",
+        "error_column": null,
+        "minimum_redshift": 0.01
+      },
+      "union3": {
+        "label": "Union3",
+        "data_file": "repositories/sn_data/Union3/lcparam_full.txt",
+        "covariance_file": "repositories/sn_data/Union3/mag_covmat.txt",
+        "delimiter": null,
+        "z_column": "zcmb",
+        "zhel_column": "zhel",
+        "magnitude_column": "mb",
+        "error_column": null,
+        "minimum_redshift": null
+      },
+      "desy5": {
+        "label": "DES-Y5 SN",
+        "data_file": "repositories/sn_data/DESY5/DES-SN5YR_HD.csv",
+        "covariance_file": "repositories/sn_data/DESY5/covsys_000.txt",
+        "delimiter": ",",
+        "z_column": "zHD",
+        "zhel_column": "zHEL",
+        "magnitude_column": "MU",
+        "error_column": "MUERR_FINAL",
+        "minimum_redshift": null
+      }
+    }
+  }
+}
+

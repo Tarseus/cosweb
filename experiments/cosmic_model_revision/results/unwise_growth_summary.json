@@ -1,0 +1,88 @@
+{
+  "question": "Does conservative model-consistent unWISE growth falsify fixed-shape 1pEDE?",
+  "answer": "No; at the tested primary-data profile points it mildly prefers 1pEDE.",
+  "adapter_validation_pass": true,
+  "models": {
+    "lcdm": {
+      "logposterior": -23.630003410164267,
+      "loglike": -18.488942398274162,
+      "logprior": -5.141061011890107,
+      "data_chi2": 36.977884796548324,
+      "minus2_logposterior": 47.260006820328535,
+      "logprior_components": [
+        -4.789896247097175,
+        -1.522762757976575,
+        0.161831464914508,
+        0.7653291468735214,
+        -0.3743880480636371,
+        -0.13641208532060933,
+        0.2940649020785875,
+        0.4672371364626817,
+        0.6562905471488963,
+        -0.7683788825457538,
+        -0.30062873259210887,
+        0.5379798307809118,
+        -0.3620954360545947,
+        -0.3052114400757,
+        -0.08789638442159498,
+        0.4307698213747242,
+        0.19310615262381203
+      ]
+    },
+    "fixed_shape_1pEDE": {
+      "logposterior": -21.338352308063033,
+      "loglike": -16.936063378154177,
+      "logprior": -4.402288929908856,
+      "data_chi2": 33.872126756308354,
+      "minus2_logposterior": 42.67670461612607,
+      "logprior_components": [
+        -4.575478229978772,
+        -1.1779089592096532,
+        0.16763120628127381,
+        0.772647994918717,
+        -0.23991281624285565,
+        -0.11829832341500612,
+        0.2948367947034647,
+        0.47786176429428473,
+        0.6586867096499955,
+        -0.7683788825457538,
+        -0.30062873259210887,
+        0.5379798307809118,
+        -0.3620954360545947,
+        -0.3052114400757,
+        -0.08789638442159498,
+        0.4307698213747242,
+        0.19310615262381203
+      ]
+    }
+  },
+  "comparison_1pEDE_minus_LCDM": {
+    "delta_unwise_data_chi2": -3.1057580402399694,
+    "delta_minus2_logposterior_including_nuisance_priors": -4.583302204202468,
+    "interpretation": "negative favors fixed-shape 1pEDE"
+  },
+  "optimizer_checks": {
+    "lcdm_success": true,
+    "ede_success": true,
+    "lcdm_nfev": 1440,
+    "ede_nfev": 1530,
+    "no_reported_parameter_at_prior_bound": true
+  },
+  "decision": {
+    "fixed_shape_1pEDE_growth_gate": "pass",
+    "late_dark_drag_gate": "closed",
+    "reason": "The no-drag 1pEDE point is not penalized by this growth test, so an extra suppression parameter is not justified."
+  },
+  "non_additivity_warning": {
+    "primary_profile_delta_chi2": -2.1896837370289006,
+    "unwise_profile_delta_objective": -4.583302204202468,
+    "naive_sum_for_diagnostics_only": -6.772985941231369,
+    "why_not_model_selection": "The primary profile already contains ACT+Planck lensing auto spectra. This XCorr likelihood shares ACT lensing modes, and their joint covariance has not been included here."
+  },
+  "scope_limits": [
+    "Linear-theory projection only, with ell_gg=100..402 and ell_kg=51..402.",
+    "The two cosmologies are fixed at their primary-data profile points; cosmological parameters were not jointly re-profiled with unWISE.",
+    "The fixed EDE shape (log10 zc=3.549, theta_i=2.708, n=3) was selected post hoc and is not evidence for generic 3-parameter EDE.",
+    "A full joint covariance or a non-overlapping growth data split is required before adding this preference to AIC/Bayes evidence."
+  ]
+}

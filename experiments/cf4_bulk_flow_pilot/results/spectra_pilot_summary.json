@@ -1,0 +1,21 @@
+{
+  "files_analyzed": 18,
+  "by_survey": {
+    "SDSS": {
+      "n": 8,
+      "median_delta_cz_km_s": -0.08753780610639486,
+      "max_abs_delta_cz_km_s": 0.13920276237176507,
+      "median_pixel_snr_proxy": 38.16977882385254
+    },
+    "6dFGS": {
+      "n": 10,
+      "median_delta_cz_km_s": -36.22978824100048,
+      "max_abs_delta_cz_km_s": 442.92101665000064,
+      "median_pixel_snr_proxy": 16.864360809326172,
+      "median_abs_minus_adopted_km_s": 47.51710459300071,
+      "max_abs_abs_minus_adopted_km_s": 68.0528879659994,
+      "median_cf4_minus_6dfgsv_cmb_km_s": -11.5,
+      "max_abs_cf4_minus_6dfgsv_cmb_km_s": 1920.0
+    }
+  }
+}

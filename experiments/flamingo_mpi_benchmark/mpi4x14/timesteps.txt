@@ -1,0 +1,17 @@
+# Host: ubuntu
+# Branch: unknown
+# Revision: unknown
+# Compiler: GCC, Version: 16.1.0 
+# Number of threads: 14
+# Number of MPI ranks: 4
+# Hydrodynamic scheme: SPHENIX (Borrow+ 2020)
+# Hydrodynamic kernel: Wendland C2
+# No. of neighbours: 57.27 +/- 0.0172
+# Eta: 1.234800
+# Config: '--with-subgrid=FLAMINGO --with-hydro=sphenix --with-kernel=wendland-C2 --enable-lightcone --enable-mpi --with-hdf5=/data1/gushengda/cosweb/envs/flamingo-build/bin/h5pcc --with-fftw=/data1/gushengda/cosweb/envs/flamingo-build --with-gsl=/data1/gushengda/cosweb/envs/flamingo-build --with-metis=/data1/gushengda/cosweb/envs/flamingo-build --with-cfitsio=/data1/gushengda/cosweb/envs/flamingo-build --with-chealpix=/data1/gushengda/cosweb/envs/flamingo-build'
+# CFLAGS: '-flto -O3 -fomit-frame-pointer -malign-double -fstrict-aliasing -ffast-math -funroll-loops -march=skylake-avx512 -mavx512dq -pthread -Wall -Wextra -Wno-unused-parameter -Wshadow -Werror -Wno-alloc-size-larger-than -Wstrict-prototypes'
+# Step Properties: Rebuild=1, Redistribute=2, Repartition=4, Statistics=8, Snapshot=16, Restarts=32 STF=64, FOF=128, mesh=256
+#   Step           Time Scale-factor     Redshift      Time-step Time-bins      Updates    g-Updates    s-Updates Sink-Updates    b-Updates  Wall-clock time [ms]  Props    Dead time [ms]
+       0   9.662961e-05    0.0312500   31.0000000   0.000000e+00    1   56       729000      1831248            0            0            0              2377.361    267           101.942
+       1   9.762314e-05    0.0314622   30.7841230   9.935283e-07   47   47       729000      1831248            0            0            0              1508.556    265            74.609
+       2   9.862684e-05    0.0316759   30.5697023   1.003695e-06   47   48       729000      1831248            0            0            0              1524.943    265            88.441

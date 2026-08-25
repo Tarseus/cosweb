@@ -1,0 +1,95 @@
+{
+  "axiCLASS_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+  "shoes_used_in_fit": false,
+  "likelihood_scope": [
+    "ACT DR6 CMB-only lite TT/TE/EE, 600<=ell<=6500",
+    "DESI DR2 BAO",
+    "uncalibrated Pantheon+",
+    "DESI DR2 standard-BBN omega_b Gaussian prior"
+  ],
+  "models": {
+    "lcdm_pact_lb2_mean": {
+      "H0": 68.43,
+      "omega_b": 0.02258,
+      "omega_cdm": 0.1174,
+      "source": "ACT DR6 arXiv:2503.14452v2 Table 5 P-ACT-LB2 posterior mean",
+      "rd_mpc": 147.55647252983158,
+      "H0_rd_km_s": 10097.289415216375,
+      "Omega_m": 0.3003080394234868,
+      "sigma8": 0.8110606633186018,
+      "S8": 0.8114769542495729,
+      "act_chi2": 160.47896785603717,
+      "act_A": 1.0031638721998246,
+      "act_P": 1.0021245251678315,
+      "lowz_chi2": 1471.8798319501564,
+      "lowz_delta_chi2_from_free_flat_lcdm_min": 1.826624914653621,
+      "bbn_chi2": 0.5289256198347135,
+      "reduced_joint_offset": 162.83451839052546,
+      "growth_reference_residuals_sigma_fixed_point": {
+        "act_planck_cmb_lensing_plus_bao": 0.8488280761055248,
+        "act_planck_lensing_x_desi_galaxies_linear": 1.4524048202991524
+      }
+    },
+    "ede_pact_lbs_map": {
+      "H0": 70.98,
+      "omega_b": 0.02273,
+      "omega_cdm": 0.1272,
+      "f_ede": 0.0902,
+      "log10_zc": 3.549,
+      "theta_i": 2.708,
+      "source": "Poulin et al. arXiv:2505.08051v2 Table 1 P-ACT-LBS no-SH0ES MAP",
+      "rd_mpc": 142.42225860665965,
+      "H0_rd_km_s": 10109.131915900703,
+      "Omega_m": 0.29886740314901006,
+      "sigma8": 0.8309898658419451,
+      "S8": 0.8294197550130392,
+      "act_chi2": 159.0035645827675,
+      "act_A": 1.001820298145636,
+      "act_P": 1.0019004519626347,
+      "lowz_chi2": 1472.070439711075,
+      "lowz_delta_chi2_from_free_flat_lcdm_min": 2.017232675572359,
+      "bbn_chi2": 1.0000000000000067,
+      "reduced_joint_offset": 162.02079725833983,
+      "growth_reference_residuals_sigma_fixed_point": {
+        "act_planck_cmb_lensing_plus_bao": 0.06870630378090191,
+        "act_planck_lensing_x_desi_galaxies_linear": 2.0131173441574752
+      }
+    }
+  },
+  "comparison": {
+    "delta_chi2_ede_minus_lcdm": -0.8137211321856341,
+    "delta_aic_if_fixed_shape_1pEDE": 1.1862788678143659,
+    "delta_aic_for_standard_3pEDE": 5.186278867814366,
+    "published_full_PACT_LBS_delta_chi2_3pEDE": -7.0,
+    "published_full_PACT_LBS_delta_aic_3pEDE": -1.0
+  },
+  "held_out_SH0ES_prediction_from_published_profile": {
+    "H0": 71.0,
+    "H0_sigma": 1.1,
+    "tension_sigma": 1.3697101089444397
+  },
+  "growth_references": {
+    "act_planck_cmb_lensing_plus_bao": {
+      "S8": 0.831,
+      "sigma": 0.023,
+      "source": "Madhavacheril et al. arXiv:2304.05203"
+    },
+    "act_planck_lensing_x_desi_galaxies_linear": {
+      "S8": 0.765,
+      "sigma": 0.032,
+      "source": "Qu et al. arXiv:2410.10808"
+    }
+  },
+  "bbn_prior": {
+    "omega_b": 0.02218,
+    "sigma": 0.00055,
+    "source": "DESI DR2 arXiv:2503.14738v3 Eq. 14"
+  },
+  "fixed_point_not_global_local_fit": true,
+  "missing_before_acceptance": [
+    "local common-parameter profile for both models",
+    "Planck-cut low-ell primary CMB likelihood",
+    "ACT+Planck CMB-lensing likelihood",
+    "a growth-safe mechanism or a demonstrated acceptable joint growth fit"
+  ]
+}

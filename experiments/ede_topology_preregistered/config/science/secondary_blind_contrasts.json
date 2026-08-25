@@ -1,0 +1,7 @@
+{
+  "contrasts": [
+    {"name": "component_1", "left_label": "B", "right_label": "A"},
+    {"name": "component_2", "left_label": "A", "right_label": "C"}
+  ],
+  "semantic_mapping_embargoed_until": "runs/primary/blinded_primary_result.json exists"
+}

@@ -1,0 +1,11 @@
+{
+  "cosmology": "lcdm_profile",
+  "nonlinear_CMB_lensing": "AxiCLASS HMcode",
+  "galaxy_projection": "still linear-only",
+  "nuisance_point": "best fit from the corresponding linear-lensing 3x2pt profile",
+  "logposterior": -39.966202114700785,
+  "loglike": -41.84516988254423,
+  "logprior": 1.8789677678434493,
+  "data_chi2": 83.69033976508847,
+  "minus2_logposterior": 79.93240422940157
+}

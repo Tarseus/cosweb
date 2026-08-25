@@ -1,0 +1,29 @@
+{
+  "act_dr6_lenslike_commit": "b386ddbb5821c1216c709f051c9289292f174d30",
+  "act_dr6_lenslike_release": "v1.2.1",
+  "data_release": "ACT_dr6_likelihood_v1.2 from NASA LAMBDA",
+  "lens_only": false,
+  "likelihood_corrections": true,
+  "shoes_used": false,
+  "results": {
+    "lcdm_pact_lb2_mean": {
+      "act_baseline_chi2": 17.494471685701104,
+      "actplanck_baseline_chi2": 23.717761243911646,
+      "delta_act_baseline_chi2_vs_lcdm": 0.0,
+      "delta_actplanck_baseline_chi2_vs_lcdm": 0.0
+    },
+    "ede_pact_lbs_map": {
+      "act_baseline_chi2": 15.782902819089253,
+      "actplanck_baseline_chi2": 21.901041001799143,
+      "delta_act_baseline_chi2_vs_lcdm": -1.7115688666118505,
+      "delta_actplanck_baseline_chi2_vs_lcdm": -1.8167202421125026
+    },
+    "ede_dark_drag_candidate": {
+      "act_baseline_chi2": 16.2333956404129,
+      "actplanck_baseline_chi2": 22.670410505020108,
+      "delta_act_baseline_chi2_vs_lcdm": -1.2610760452882026,
+      "delta_actplanck_baseline_chi2_vs_lcdm": -1.047350738891538
+    }
+  },
+  "normalization_note": "Absolute chi2 has an omitted model-independent Gaussian constant; differences are meaningful."
+}

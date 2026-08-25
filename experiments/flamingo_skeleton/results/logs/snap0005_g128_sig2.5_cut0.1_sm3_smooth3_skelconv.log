@@ -1,0 +1,9 @@
+command: /data1/gushengda/cosweb/envs/disperse/bin/skelconv /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/snap0005_g128_sig2.5_c0.1.up.NDskl -smooth 3 -breakdown -to NDskl_ascii -outDir /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/processed/.staging -outName snap0005_g128_sig2.5_cut0.1_sm3
+
+Will read skeleton from file '/data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/snap0005_g128_sig2.5_c0.1.up.NDskl'.
+Loading 3D skeleton from file /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/snap0005_g128_sig2.5_c0.1.up.NDskl ... done.
+Smoothing skeleton 3 times ... done.
+Breaking down skeleton ... done.
+Broken down skeleton has 931(+151) nodes and 8553(-2072) segments.
+Will write skeleton to file '/data1/gushengda/cosweb/experiments/flamingo_skeleton/results/processed/.staging/snap0005_g128_sig2.5_cut0.1_sm3.S003.BRK.a.NDskl'.
+Saving 3D skeleton to ASCII file /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/processed/.staging/snap0005_g128_sig2.5_cut0.1_sm3.S003.BRK.a.NDskl ... done.

@@ -1,0 +1,79 @@
+{
+  "likelihood": "unWISExLens_lklh.ThreeXTwoACTPlanck v1.0.2/data v1.0",
+  "contents": "ACT+Planck lensing auto, four kappa-galaxy cross spectra, four galaxy auto spectra, joint covariance",
+  "comparisons": {
+    "Blue_ACT": {
+      "gg": {
+        "n": 6,
+        "rms_relative_difference_percent": 0.034571315423457184,
+        "max_relative_difference_percent": 0.04503808018406774
+      },
+      "kg": {
+        "n": 7,
+        "rms_relative_difference_percent": 0.015503994028490172,
+        "max_relative_difference_percent": 0.02164268801951863
+      }
+    },
+    "Green_ACT": {
+      "gg": {
+        "n": 6,
+        "rms_relative_difference_percent": 0.023851157060105523,
+        "max_relative_difference_percent": 0.04639135262647365
+      },
+      "kg": {
+        "n": 7,
+        "rms_relative_difference_percent": 0.03869672733756532,
+        "max_relative_difference_percent": 0.061439331920354334
+      }
+    },
+    "Blue_Planck": {
+      "gg": {
+        "n": 6,
+        "rms_relative_difference_percent": 0.034464930328578405,
+        "max_relative_difference_percent": 0.04481463612405756
+      },
+      "kg": {
+        "n": 7,
+        "rms_relative_difference_percent": 0.015454209234504118,
+        "max_relative_difference_percent": 0.02156384007876433
+      }
+    },
+    "Green_Planck": {
+      "gg": {
+        "n": 6,
+        "rms_relative_difference_percent": 0.023430832597357794,
+        "max_relative_difference_percent": 0.04578146059982524
+      },
+      "kg": {
+        "n": 7,
+        "rms_relative_difference_percent": 0.03862227049474238,
+        "max_relative_difference_percent": 0.060946505018955044
+      }
+    },
+    "ACT_lensing_auto": {
+      "kk": {
+        "n": 10,
+        "rms_relative_difference_percent": 0.13173890475955996,
+        "max_relative_difference_percent": 0.2473494610669258
+      }
+    },
+    "Planck_lensing_auto": {
+      "kk": {
+        "n": 9,
+        "rms_relative_difference_percent": 0.10279579813776592,
+        "max_relative_difference_percent": 0.14092420132860717
+      }
+    }
+  },
+  "overall_rms_relative_difference_percent": 0.06649555411256057,
+  "overall_max_relative_difference_percent": 0.2473494610669258,
+  "fixed_point_chi2": {
+    "CAMB": 527.864114361152,
+    "AxiCLASS": 530.5859816000924,
+    "delta": 2.7218672389403764
+  },
+  "gate": {
+    "maximum_percent": 1.0,
+    "pass": true
+  }
+}

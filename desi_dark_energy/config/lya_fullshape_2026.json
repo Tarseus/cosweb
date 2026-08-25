@@ -1,0 +1,18 @@
+{
+  "paper": "DESI DR2 Results IV: Alcock-Paczynski Measurements from the Lyman Alpha Forest and Cosmological Constraints",
+  "arxiv": "2607.27410v3",
+  "arxiv_date": "2026-08-04",
+  "effective_redshift": 2.33,
+  "quadrature_order": 64,
+  "old_bao_only": {
+    "mean_file": "repositories/bao_data/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_mean.txt",
+    "covariance_file": "repositories/bao_data/desi_bao_dr2/desi_gaussian_bao_Lya_GCcomb_cov.txt"
+  },
+  "new_fullshape": {
+    "quantities": ["DM_over_rs", "DH_over_rs"],
+    "means": [39.32, 8.600],
+    "standard_deviations": [0.33, 0.066],
+    "correlation": 0.225,
+    "source": "Equation 26 of arXiv:2607.27410v3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "release": "DESI DR2 BAO cosmology results v1.0",
+  "paper": "DESI Collaboration, arXiv:2503.14738",
+  "base_url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params",
+  "official_checksum_url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/dr2_vac_dr2_bao-cosmo-params_v1.0.sha256sum",
+  "datasets": [
+    {
+      "id": "cmb",
+      "label": "DESI DR2 BAO + CMB",
+      "slug": "desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing",
+      "chain_sizes": [19346836, 19727892, 20007272, 19485152]
+    },
+    {
+      "id": "pantheonplus",
+      "label": "DESI DR2 BAO + CMB + Pantheon+",
+      "slug": "desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing",
+      "chain_sizes": [24049386, 24118074, 23704992, 24407136]
+    },
+    {
+      "id": "union3",
+      "label": "DESI DR2 BAO + CMB + Union3",
+      "slug": "desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing",
+      "chain_sizes": [25731564, 26142996, 25179828, 26019756]
+    },
+    {
+      "id": "desy5",
+      "label": "DESI DR2 BAO + CMB + DES-Y5 SN",
+      "slug": "desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing",
+      "chain_sizes": [14457000, 14562228, 14544216, 14427612]
+    }
+  ]
+}
+

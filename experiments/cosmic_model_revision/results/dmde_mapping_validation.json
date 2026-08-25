@@ -1,0 +1,54 @@
+{
+  "class_dmde_commit": "cb2adb465aeb84d7ea4acd9ff264d77cbb99664d",
+  "axiclass_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+  "validation_point": {
+    "H0_km_s_Mpc": 67.36,
+    "w0_fld": -0.9,
+    "Gamma_DMDE": 1.0
+  },
+  "mapping": "DMDE_interaction = Gamma_DMDE * (H0 / c)^3",
+  "comparison": [
+    {
+      "k_h_mpc": 0.01,
+      "class_dmde_ratio": 0.8620309362697294,
+      "axiclass_ratio": 0.8638014626067533,
+      "relative_difference_percent": 0.20539011565936516
+    },
+    {
+      "k_h_mpc": 0.05,
+      "class_dmde_ratio": 0.8536068952691537,
+      "axiclass_ratio": 0.8536770458625527,
+      "relative_difference_percent": 0.008218138089999272
+    },
+    {
+      "k_h_mpc": 0.1,
+      "class_dmde_ratio": 0.8533004973663201,
+      "axiclass_ratio": 0.8533219177478998,
+      "relative_difference_percent": 0.002510297561730823
+    },
+    {
+      "k_h_mpc": 0.2,
+      "class_dmde_ratio": 0.8532231195843838,
+      "axiclass_ratio": 0.853227429325179,
+      "relative_difference_percent": 0.0005051129881916694
+    },
+    {
+      "k_h_mpc": 0.5,
+      "class_dmde_ratio": 0.8532045044681479,
+      "axiclass_ratio": 0.8532051454124695,
+      "relative_difference_percent": 7.512200395076718e-05
+    },
+    {
+      "k_h_mpc": 1.0,
+      "class_dmde_ratio": 0.8532021876053789,
+      "axiclass_ratio": 0.8532024595092796,
+      "relative_difference_percent": 3.1868636152232455e-05
+    }
+  ],
+  "range_h_mpc": [
+    0.001,
+    1.0
+  ],
+  "rms_relative_difference_percent": 0.32538285472729306,
+  "max_relative_difference_percent": 0.8273574053041743
+}

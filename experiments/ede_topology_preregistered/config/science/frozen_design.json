@@ -1,0 +1,30 @@
+{
+  "box_size_mpc": 300.0,
+  "particle_grid": 128,
+  "analysis_grid": 128,
+  "initial_redshift": 99.0,
+  "lpt_order": 2,
+  "seeds": [
+    26082401,
+    26082402,
+    26082403,
+    26082404,
+    26082405,
+    26082406,
+    26082407,
+    26082408,
+    26082409,
+    26082410,
+    26082411,
+    26082412,
+    26082413,
+    26082414,
+    26082415,
+    26082416
+  ],
+  "snapshot_redshifts": [1.0, 0.5, 0.0],
+  "primary_redshift": 1.0,
+  "primary_sigma_mpc": 5.0,
+  "surrogates_per_field": 16,
+  "blinded_labels": ["A", "B", "C"]
+}

@@ -1,0 +1,1087 @@
+[0000] main: MPI is up and running with 4 node(s).
+
+ Welcome to the cosmological hydrodynamical code
+    ______       _________________
+   / ___/ |     / /  _/ ___/_  __/
+   \__ \| | /| / // // /_   / /   
+  ___/ /| |/ |/ // // __/  / /    
+ /____/ |__/|__/___/_/    /_/     
+ SPH With Inter-dependent Fine-grained Tasking
+
+ Version : 2026.01
+ Revision: unknown, Branch: unknown, Date: unknown
+ Webpage : www.swiftsim.com
+
+ Config. options: '--with-subgrid=FLAMINGO --with-hydro=sphenix --with-kernel=wendland-C2 --enable-lightcone --enable-mpi --with-hdf5=/data1/gushengda/cosweb/envs/flamingo-build/bin/h5pcc --with-fftw=/data1/gushengda/cosweb/envs/flamingo-build --with-gsl=/data1/gushengda/cosweb/envs/flamingo-build --with-metis=/data1/gushengda/cosweb/envs/flamingo-build --with-cfitsio=/data1/gushengda/cosweb/envs/flamingo-build --with-chealpix=/data1/gushengda/cosweb/envs/flamingo-build'
+
+ Compiler: GCC, Version: 16.1.0
+ CFLAGS  : '-flto -O3 -fomit-frame-pointer -malign-double -fstrict-aliasing -ffast-math -funroll-loops -march=skylake-avx512 -mavx512dq -pthread -Wall -Wextra -Wno-unused-parameter -Wshadow -Werror -Wno-alloc-size-larger-than -Wstrict-prototypes'
+
+ HDF5 library version     : 1.14.6
+ FFTW library version     : 3.x (details not available)
+ GSL library version      : 2.8
+ MPI library version      : Open MPI v5.0.10 (MPI std v3.1)
+ METIS library version    : 5.2.1
+
+[0000] [00000.0] main: CPU frequency used for tick conversion: 2693618492 Hz
+[0000] [00000.0] main: sizeof(part)          is  288 bytes.
+[0000] [00000.0] main: sizeof(xpart)         is  128 bytes.
+[0000] [00000.0] main: sizeof(sink)          is   96 bytes.
+[0000] [00000.0] main: sizeof(spart)         is  512 bytes.
+[0000] [00000.0] main: sizeof(bpart)         is 1632 bytes.
+[0000] [00000.0] main: sizeof(gpart)         is  112 bytes.
+[0000] [00000.0] main: sizeof(gpart_foreign) is   40 bytes.
+[0000] [00000.0] main: sizeof(multipole)     is  192 bytes.
+[0000] [00000.0] main: sizeof(grav_tensor)   is  144 bytes.
+[0000] [00000.0] main: sizeof(task)          is   96 bytes.
+[0000] [00000.0] main: sizeof(cell)          is 1280 bytes.
+[0000] [00000.0] main: Reading runtime parameters from file 'flamingo.yml'
+[0000] [00000.0] main: Overwriting values read from the YAML file with command-line values.
+[0000] [00000.0] parser_set_param: Value of 'Snapshots:output_list' changed from '../output_list.txt' to '/data1/gushengda/cosweb/experiments/flamingo_l1_m10_z0_mpi/output_list_z0.txt'
+[0000] [00000.0] parser_set_param: Value of 'Snapshots:select_output' changed from '../select_output.yml' to '/data1/gushengda/cosweb/experiments/flamingo_l1_m10_z0_mpi/select_output.yml'
+[0000] [00000.0] parser_set_param: Value of 'PowerSpectrum:output_list' changed from '../output_list_ps.txt' to '/data1/gushengda/cosweb/experiments/flamingo_l1_m10_z0_mpi/output_list_ps_z0.txt'
+[0000] [00000.0] parser_set_param: Value of 'Restarts:onexit' changed from '1' to '0'
+[0000] [00000.0] parser_set_param: Value of 'Restarts:delta_hours' changed from '6.0' to '100'
+[0000] [00000.0] parser_set_param: Value of 'Restarts:max_run_time' changed from '71.5' to '100'
+[0000] [00000.0] parser_set_param: Value of 'Restarts:resubmit_on_exit' changed from '1' to '0'
+[0000] [00000.0] output_options_init: Reading select output parameters from file '/data1/gushengda/cosweb/experiments/flamingo_l1_m10_z0_mpi/select_output.yml'
+[0000] [00000.0] main: Using METIS serial partitioning:
+[0000] [00000.0] main:   initial partitioning: memory and edge balanced cells using particle weights
+[0000] [00000.0] main:   repartitioning: edge and vertex task cost weights
+[0000] [00000.0] main: Internal unit system: U_M = 1.988410e+43 g.
+[0000] [00000.0] main: Internal unit system: U_L = 3.085678e+24 cm.
+[0000] [00000.0] main: Internal unit system: U_t = 3.085678e+19 s.
+[0000] [00000.0] main: Internal unit system: U_I = 1.000000e+00 A.
+[0000] [00000.0] main: Internal unit system: U_T = 1.000000e+00 K.
+[0000] [00000.0] phys_const_print:    Gravitational constant = 4.300918e+01
+[0000] [00000.0] phys_const_print:            Speed of light = 2.997925e+05
+[0000] [00000.0] phys_const_print:           Planck constant = 1.079940e-99
+[0000] [00000.0] phys_const_print:        Boltzmann constant = 6.943482e-70
+[0000] [00000.0] phys_const_print:     Thomson cross-section = 6.986845e-74
+[0000] [00000.0] phys_const_print:             Electron-Volt = 8.057577e-66
+[0000] [00000.0] phys_const_print:       Vacuum permeability = 1.950089e-30
+[0000] [00000.0] phys_const_print:               Proton mass = 8.411856e-68
+[0000] [00000.0] phys_const_print:                      Year = 1.022690e-12
+[0000] [00000.0] phys_const_print:                    Parsec = 1.000000e-06
+[0000] [00000.0] phys_const_print:         Astronomical Unit = 4.848137e-12
+[0000] [00000.0] phys_const_print:              Earth radius = 2.067001e-16
+[0000] [00000.0] phys_const_print:                Solar mass = 1.000000e-10
+[0000] [00000.0] phys_const_print:          Solar luminosity = 5.940412e-01
+[0000] [00000.0] phys_const_print:    H_0 / h = 100 km/s/Mpc = 1.000000e+02
+[0000] [00000.0] phys_const_print:                    T_CMB0 = 2.725500e+00
+[0000] [00001.1] cosmology_print: Density parameters: [O_m, O_l, O_b, O_k, O_r] = [0.304611, 0.693922, 0.048600, 0.000000, 0.000078]
+[0000] [00001.1] cosmology_print: Additional density parameters: [O_nu_0, O_cdm, O_ur, O_g] = [0.001389, 0.256011, 0.000025, 0.000053]
+[0000] [00001.1] cosmology_print: Dark energy equation of state: w_0=-1.000000 w_a=0.000000
+[0000] [00001.1] cosmology_print: Hubble constant: h = 0.681000, H_0 = 6.810000e+01 U_t^(-1)
+[0000] [00001.1] cosmology_print: Hubble time: 1/H0 = 1.468429e-02 U_t
+[0000] [00001.1] cosmology_print: CMB temperature at z=0 implied by cosmology: T_CMB = 2.725500e+00 U_T
+[0000] [00001.1] cosmology_print: Neutrino temperature at z=0: T_nu = 1.951758e+00 U_T
+[0000] [00001.1] cosmology_print: Numbers of relatistic species: [N_nu, N_ur, N_eff] = [1, 2.030800, 3.044002]
+[0000] [00001.1] cosmology_print: Neutrino masses: 6.00e-02  eV
+[0000] [00001.1] cosmology_print: Neutrino degeneracies: 1.00e+00  
+[0000] [00001.1] cosmology_print: Universe age at present day: 1.407376e-02 U_t
+[0000] [00001.1] feedback_props_init: initialized stellar feedback
+[0000] [00012.7] cooling_print_backend: Cooling function is 'PS2020' i.e. using the tables of Ploeckinger&Schaye (2020).
+[0000] [00012.7] starformation_print_backend: Star formation model is EAGLE
+[0000] [00012.7] starformation_print_backend: Density threshold follows Schaye (2004)
+[0000] [00012.7] starformation_print_backend: the normalization of the density threshold is given by 1.000000e-03 #/cm^3, with metallicity slope of 0.000000e+00, and metallicity normalization of 2.000000e-03, the maximum density threshold is given by 1.000000e-03 #/cm^3
+[0000] [00012.7] starformation_print_backend: Temperature threshold is given by Dalla Vecchia and Schaye (2012)
+[0000] [00012.7] starformation_print_backend: The temperature threshold offset from the EOS is given by: 3.000000e-01 dex
+[0000] [00012.7] starformation_print_backend: Star formation law is a pressure law (Schaye & Dalla Vecchia 2008): 
+[0000] [00012.7] starformation_print_backend: With properties: normalization = 1.515000e-04 Msun/kpc^2/yr, slope of theKennicutt-Schmidt law = 1.400000e+00 and gas fraction = 1.000000e+00 
+[0000] [00012.7] starformation_print_backend: At densities of 1.000000e+08 H/cm^3 the slope changes to 2.000000e+00.
+[0000] [00012.7] starformation_print_backend: Running with a direct conversion density of: 3.402823e+38 #/cm^3
+[0000] [00012.7] starformation_print_backend: Will form 1 stars per gas particle.
+[0000] [00012.7] chemistry_print_backend: Chemistry model is 'EAGLE' tracking 9 elements.
+[0000] [00016.0] extra_io_init: X-ray broad band interpolation for particles between densities of nH=-8.000000-6.000000 cm-3temperature of logT=5.000000-9.500000 Kand redshift less than z<8.800000
+FOF using the following types for linking:'DM' 
+FOF using the following types for attaching:'Gas' 'Stars' 'BH' 
+FOF ignoring the following types:'DMBackground' 'Sink' 'Neutrino' 
+[0000] [00016.0] fof_init: Performing FOF over MPI using union by size and union by rank locally.
+[0002] [00016.0] extra_io_init: X-ray broad band interpolation for particles between densities of nH=-8.000000-6.000000 cm-3temperature of logT=5.000000-9.500000 Kand redshift less than z<8.800000
+[0003] [00016.0] extra_io_init: X-ray broad band interpolation for particles between densities of nH=-8.000000-6.000000 cm-3temperature of logT=5.000000-9.500000 Kand redshift less than z<8.800000
+[0001] [00016.3] extra_io_init: X-ray broad band interpolation for particles between densities of nH=-8.000000-6.000000 cm-3temperature of logT=5.000000-9.500000 Kand redshift less than z<8.800000
+[0000] [00023.6] main: Reading ICs from file 'FLAMINGO_m10_ICs.hdf5'
+[0000] [00024.6] io_read_unit_system: Reading IC units from ICs.
+[0000] [00024.6] read_ic_parallel: Conversion needed from:
+[0000] [00024.6] read_ic_parallel: (ICs) Unit system: U_M =      1.988410e+43 g.
+[0000] [00024.6] read_ic_parallel: (ICs) Unit system: U_L =      3.085678e+24 cm.
+[0000] [00024.6] read_ic_parallel: (ICs) Unit system: U_t =      3.085678e+19 s.
+[0000] [00024.6] read_ic_parallel: (ICs) Unit system: U_I =      1.000000e+00 A.
+[0000] [00024.6] read_ic_parallel: (ICs) Unit system: U_T =      1.000000e+00 K.
+[0000] [00024.6] read_ic_parallel: to:
+[0000] [00024.6] read_ic_parallel: (internal) Unit system: U_M = 1.988410e+43 g.
+[0000] [00024.6] read_ic_parallel: (internal) Unit system: U_L = 3.085678e+24 cm.
+[0000] [00024.6] read_ic_parallel: (internal) Unit system: U_t = 3.085678e+19 s.
+[0000] [00024.6] read_ic_parallel: (internal) Unit system: U_I = 1.000000e+00 A.
+[0000] [00024.6] read_ic_parallel: (internal) Unit system: U_T = 1.000000e+00 K.
+[0000] [00024.6] ic_info_read_hdf5: Read metadata group ICs_parameters from ICs file
+[0000] [00025.2] main: Reading initial conditions took 1588.982 ms.
+[0000] [00025.2] main: Read 729000 gas particles, 0 sink particles, 0 star particles, 0 black hole particles, 729000 DM particles, 0 DM background particles, and 373248 neutrino DM particles from the ICs.
+[0000] [00025.2] main: space_init took 31.700 ms.
+[0000] [00025.2] potential_print_backend: External potential is 'No external potential'.
+[0000] [00025.2] forcing_terms_print: Forcing terms is 'No forcing terms'.
+[0000] [00025.2] main: space dimensions are [ 100.000 100.000 100.000 ].
+[0000] [00025.2] main: space is periodic.
+[0000] [00025.2] main: highest-level cell dimensions are [ 16 16 16 ].
+[0000] [00025.2] main: 182250 parts in 4096 cells.
+[0000] [00025.2] main: 457812 gparts in 4096 cells.
+[0000] [00025.2] main: 0 sinks in 4096 cells.
+[0000] [00025.2] main: 0 sparts in 4096 cells.
+[0000] [00025.2] main: 0 bparts in 4096 cells.
+[0000] [00025.2] main: maximum depth is 0.
+[0000] [00025.2] engine_init: took 0.120 ms.
+[0000] [00025.2] engine_config: Running simulation 'FLAMINGO-L1_m10'.
+[0000] [00025.2] engine_config: no processor affinity used
+[0000] [00025.2] engine_policy: engine policies are [  'steal'  'keep'  'mpi'  'numa affinity'  'hydro'  'self gravity'  'cosmological integration'  'cooling'  'stars'  'star formation'  'feedback'  'black holes'  'fof search'  'time-step limiter'  'time-step sync'  'power spectra'  ]
+[0000] [00025.2] eos_print: Equation of state: Ideal gas.
+[0000] [00025.2] eos_print: Adiabatic index gamma: 1.666667.
+[0000] [00025.2] hydro_props_print: Hydrodynamic scheme: SPHENIX (Borrow+ 2020) in 3D.
+[0000] [00025.2] hydro_props_print: Hydrodynamic kernel: Wendland C2 with eta=1.234800 (57.27 neighbours).
+[0000] [00025.2] hydro_props_print: Hydrodynamic relative tolerance in h: 0.00010 (+/- 0.0172 neighbours).
+[0000] [00025.2] hydro_props_print: Hydrodynamic integration: CFL parameter: 0.2000.
+[0000] [00025.2] hydro_props_print: Hydrodynamic integration: Max change of volume: 1.40 (max|dlog(h)/dt|=0.112157).
+[0000] [00025.2] hydro_props_print: Neighbour number definition: Unweighted.
+[0000] [00025.2] hydro_props_print: Maximal smoothing length allowed: 6.0000
+[0000] [00025.2] hydro_props_print: Maximal time-bin difference between neighbours: 2
+[0000] [00025.2] hydro_props_print: Initial gas temperature set to 268.700012
+[0000] [00025.2] hydro_props_print: Minimal gas temperature set to 100.000000
+[0000] [00025.2] hydro_props_print: Splitting particles with mass > 3.200000e+00 U_M
+[0000] [00025.2] viscosity_print: Artificial viscosity parameters set to alpha: 0.100, max: 2.000, min: 0.000, length: 0.050.
+[0000] [00025.2] diffusion_print: Artificial diffusion parameters set to alpha: 0.000, max: 1.000, min: 0.000, beta: 1.000.
+[0000] [00025.2] hydro_props_print: MHD scheme: No MHD scheme.
+[0000] [00025.2] pressure_floor_print: Pressure floor is 'none'
+[0000] [00025.2] entropy_floor_print: Entropy floor is 'EAGLE' with:
+[0000] [00025.2] entropy_floor_print: Jeans limiter with slope n=1.333 at rho=3.286440e+02 (1.000000e-04 H/cm^3) and T=800.0 K
+[0000] [00025.2] entropy_floor_print:  Cool limiter with slope n=1.000 at rho=3.286440e+01 (1.000000e-05 H/cm^3) and T=10.0 K
+[0000] [00025.2] gravity_props_print: Self-gravity scheme: With per-particle softening
+[0000] [00025.2] gravity_props_print: Self-gravity scheme: FMM-MM with m-poles of order 4
+[0000] [00025.2] gravity_props_print: Self-gravity time integration: eta=0.0250
+[0000] [00025.2] gravity_props_print: Self-gravity opening angle scheme:  adaptive
+[0000] [00025.2] gravity_props_print: Self-gravity opening angle:  epsilon_fmm=0.001000
+[0000] [00025.2] gravity_props_print: Self-gravity softening functional form: Wendland-C2
+[0000] [00025.2] gravity_props_print: Self-gravity DM comoving softening: epsilon=0.133800 (Plummer equivalent: 0.044600)
+[0000] [00025.2] gravity_props_print: Self-gravity DM maximal physical softening:    epsilon=0.034200 (Plummer equivalent: 0.011400)
+[0000] [00025.2] gravity_props_print: Self-gravity baryon comoving softening: epsilon=0.133800 (Plummer equivalent: 0.044600)
+[0000] [00025.2] gravity_props_print: Self-gravity baryon maximal physical softening:    epsilon=0.034200 (Plummer equivalent: 0.011400)
+[0000] [00025.2] gravity_props_print: Self-gravity neutrino DM comoving softening: epsilon=0.133800 (Plummer equivalent: 0.044600)
+[0000] [00025.2] gravity_props_print: Self-gravity neutrino DM maximal physical softening:    epsilon=0.034200 (Plummer equivalent: 0.011400)
+[0000] [00025.2] gravity_props_print: Self-gravity mesh side-length: N=128
+[0000] [00025.2] gravity_props_print: Self-gravity mesh smoothing-scale: a_smooth=1.250000
+[0000] [00025.2] gravity_props_print: Self-gravity distributed mesh enabled: 0
+[0000] [00025.2] gravity_props_print: Self-gravity tree cut-off ratio: r_cut_max=4.500000
+[0000] [00025.2] gravity_props_print: Self-gravity truncation cut-off ratio: r_cut_min=0.000000
+[0000] [00025.2] gravity_props_print: Self-gravity mesh truncation function: Gadget-like (using erfc())
+[0000] [00025.2] gravity_props_print: Self-gravity tree update frequency: f=0.010000
+[0000] [00025.2] stars_props_print: Stars kernel: Wendland C2 with eta=1.164200 (48.00 neighbours).
+[0000] [00025.2] stars_props_print: Stars relative tolerance in h: 0.00700 (+/- 1.0150 neighbours).
+[0000] [00025.2] stars_props_print: Stars integration: Max change of volume: 1.40 (max|dlog(h)/dt|=0.112157).
+[0000] [00025.2] stars_props_print: Maximal iterations in ghost task set to 30
+[0000] [00025.2] stars_props_print: Stars' age threshold for unlimited dt: 4.612432e-05 [U_t]
+[0000] [00025.2] stars_props_print: Stars' young/old age threshold: 4.602205e-05 [U_t]
+[0000] [00025.2] stars_props_print: Max time-step size of young stars: 1.022712e-06 [U_t]
+[0000] [00025.2] stars_props_print: Max time-step size of old stars: 3.480109e+32 [U_t]
+[0000] [00025.2] engine_config: Absolute minimal timestep size: 2.404837e-17
+[0000] [00025.2] engine_config: Minimal timestep size (on time-line): 5.206888e-11
+[0000] [00025.2] engine_config: Maximal timestep size (on time-line): 6.988567e-03
+[0000] [00025.2] engine_config: Restarts will be dumped every 100.000000 hours
+[0000] [00025.2] engine_config: Using 28 threads in the thread-pool
+[0000] [00025.2] engine_config: took 10.950 ms.
+[0000] [00025.2] main: Running on 729000 gas particles, 0 sink particles, 0 stars particles 0 black hole particles, 373248 neutrino particles, and 729000 DM particles (1831248 gravity particles)
+[0000] [00025.2] main: from t=9.663e-05 until t=1.407e-02 with 4 ranks, 28 threads / rank and 28 task queues / rank (dt_min=1.000e-10, dt_max=1.000e-02)...
+[0000] [00025.5] engine_init_particles: Setting particles to a valid state...
+[0000] [00025.5] engine_init_particles: Computing initial gas densities and approximate gravity.
+[0000] [00026.2] engine_init_particles: Converting internal energy variable.
+[0000] [00026.2] engine_init_particles: Running initial fake time-step.
+#   Step           Time Scale-factor     Redshift      Time-step Time-bins      Updates    g-Updates    s-Updates sink-Updates    b-Updates  Wall-clock time [ms]  Props    Dead time [ms] 
+       0   9.662961e-05    0.0312500   31.0000000   0.000000e+00    1   56       729000      1831248            0            0            0              1822.930    267            55.183
+       1   9.762314e-05    0.0314622   30.7841230   9.935283e-07   47   47       729000      1831248            0            0            0              1085.984    265            45.962
+       2   9.862684e-05    0.0316759   30.5697023   1.003695e-06   47   48       729000      1831248            0            0            0              1081.076    265            41.858
+       3   9.964080e-05    0.0318911   30.3567281   1.013966e-06   47   47       729000      1831248            0            0            0              1049.473    257            42.683
+       4   1.006651e-04    0.0321077   30.1451907   1.024342e-06   47   49       729000      1831248            0            0            0              1098.204    265            37.919
+       5   1.017000e-04    0.0323258   29.9350803   1.034824e-06   47   47       729000      1831248            0            0            0              1085.850    265            45.997
+       6   1.027454e-04    0.0325453   29.7263874   1.045413e-06   47   48       729000      1831248            0            0            0              1073.311    257            40.632
+       7   1.038015e-04    0.0327664   29.5191024   1.056110e-06   47   47       729000      1831248            0            0            0              1113.781    265            44.960
+       8   1.048684e-04    0.0329889   29.3132157   1.066916e-06   47   50       729000      1831248            0            0            0              1080.094    265            36.331
+       9   1.059462e-04    0.0332130   29.1087180   1.077833e-06   47   47       729000      1831248            0            0            0              1053.408    257            39.884
+      10   1.070351e-04    0.0334386   28.9055998   1.088860e-06   47   48       729000      1831248            0            0            0              1111.061    265            40.682
+      11   1.081351e-04    0.0336657   28.7038520   1.100002e-06   47   47       729000      1831248            0            0            0              1151.055    265            40.080
+      12   1.092464e-04    0.0338943   28.5034651   1.111256e-06   47   49       729000      1831248            0            0            0              1062.659    257            43.063
+      13   1.103690e-04    0.0341245   28.3044301   1.122625e-06   47   47       729000      1831248            0            0            0              1082.135    265            40.661
+      14   1.115031e-04    0.0343563   28.1067378   1.134111e-06   47   48       729000      1831248            0            0            0              1085.270    265            49.427
+      15   1.126488e-04    0.0345897   27.9103792   1.145713e-06   47   47       729000      1831248            0            0            0              1079.933    257            42.944
+      16   1.138062e-04    0.0348246   27.7153452   1.157435e-06   47   51       729000      1831248            0            0            0              1107.875    265            48.849
+      17   1.149755e-04    0.0350611   27.5216270   1.169275e-06   47   47       729000      1831248            0            0            0              1081.056    265            38.293
+      18   1.161568e-04    0.0352992   27.3292156   1.181237e-06   47   48       729000      1831248            0            0            0              1048.144    257            40.944
+      19   1.173501e-04    0.0355390   27.1381022   1.193321e-06   47   47       729000      1831248            0            0            0              1076.724    265            43.880
+      20   1.185556e-04    0.0357804   26.9482782   1.205528e-06   47   49       729000      1831248            0            0            0              1106.308    265            44.813
+      21   1.197735e-04    0.0360234   26.7597347   1.217860e-06   47   47       729000      1831248            0            0            0              1059.849    257            43.212
+      22   1.210038e-04    0.0362681   26.5724632   1.230318e-06   47   48       729000      1831248            0            0            0              1084.338    265            47.121
+      23   1.222467e-04    0.0365144   26.3864550   1.242903e-06   47   47       729000      1831248            0            0            0              1064.819    265            38.607
+      24   1.235023e-04    0.0367624   26.2017017   1.255616e-06   47   50       729000      1831248            0            0            0              1086.043    257            42.081
+      25   1.247708e-04    0.0370121   26.0181947   1.268460e-06   47   47       729000      1831248            0            0            0              1115.279    265            44.289
+      26   1.260522e-04    0.0372635   25.8359257   1.281434e-06   47   48       729000      1831248            0            0            0              1110.137    265            42.526
+      27   1.273467e-04    0.0375166   25.6548863   1.294541e-06   47   47       729000      1831248            0            0            0              1065.720    265            35.344
+      28   1.286545e-04    0.0377714   25.4750683   1.307782e-06   47   49       729000      1831248            0            0            0              1054.393    257            38.702
+      29   1.299757e-04    0.0380279   25.2964633   1.321158e-06   47   47       729000      1831248            0            0            0              1088.911    265            36.373
+      30   1.313103e-04    0.0382862   25.1190632   1.334670e-06   47   48       729000      1831248            0            0            0              1079.107    265            36.466
+      31   1.326587e-04    0.0385463   24.9428599   1.348321e-06   47   47       729000      1831248            0            0            0              1047.017    257            43.421
+      32   1.340208e-04    0.0388081   24.7678453   1.362110e-06   47   52       729000      1831248            0            0            0              1100.504    265            45.730
+      33   1.353968e-04    0.0390716   24.5940114   1.376041e-06   47   47       729000      1831248            0            0            0              1101.966    265            38.432
+      34   1.367869e-04    0.0393370   24.4213501   1.390113e-06   47   48       729000      1831248            0            0            0              1105.792    257            48.275
+      35   1.381913e-04    0.0396042   24.2498537   1.404330e-06   47   47       729000      1831248            0            0            0              1100.087    265            38.626
+      36   1.396099e-04    0.0398732   24.0795142   1.418691e-06   47   49       729000      1831248            0            0            0              1092.738    265            41.981
+      37   1.410431e-04    0.0401440   23.9103239   1.433199e-06   47   47       729000      1831248            0            0            0              1068.682    257            50.702
+      38   1.424910e-04    0.0404167   23.7422749   1.447856e-06   47   48       729000      1831248            0            0            0              1086.081    265            44.193
+      39   1.439537e-04    0.0406912   23.5753597   1.462661e-06   47   47       729000      1831248            0            0            0              1087.177    265            35.937
+      40   1.454313e-04    0.0409675   23.4095704   1.477618e-06   47   50       729000      1831248            0            0            0              1065.939    257            46.550
+      41   1.469240e-04    0.0412458   23.2448996   1.492728e-06   47   47       729000      1831248            0            0            0              1094.706    265            37.015
+      42   1.484320e-04    0.0415259   23.0813397   1.507991e-06   47   48       729000      1831248            0            0            0              1098.197    265            49.429
+      43   1.499554e-04    0.0418080   22.9188832   1.523412e-06   47   47       729000      1831248            0            0            0              1045.019    257            38.187
+      44   1.514944e-04    0.0420919   22.7575227   1.538988e-06   47   49       729000      1831248            0            0            0              1094.506    265            41.656
+      45   1.530491e-04    0.0423778   22.5972507   1.554725e-06   47   47       729000      1831248            0            0            0              1082.785    265            47.001
+      46   1.546197e-04    0.0426656   22.4380599   1.570621e-06   47   48       729000      1831248            0            0            0              1084.567    257            40.871
+      47   1.562064e-04    0.0429554   22.2799431   1.586680e-06   47   47       729000      1831248            0            0            0              1090.666    265            37.629
+      48   1.578093e-04    0.0432472   22.1228929   1.602903e-06   47   51       729000      1831248            0            0            0              1084.484    265            39.284
+      49   1.594286e-04    0.0435409   21.9669022   1.619291e-06   47   47       729000      1831248            0            0            0              1056.279    257            39.845
+      50   1.610645e-04    0.0438366   21.8119639   1.635847e-06   47   48       729000      1831248            0            0            0              1120.125    265            62.725
+      51   1.627170e-04    0.0441344   21.6580708   1.652571e-06   47   47       729000      1831248            0            0            0              1415.443    271            49.747
+      52   1.643865e-04    0.0444341   21.5052159   1.669466e-06   47   49       729000      1831248            0            0            0              1129.219    265            54.811
+      53   1.660730e-04    0.0447359   21.3533922   1.686535e-06   47   47       729000      1831248            0            0            0              1112.944    257            61.949
+      54   1.677768e-04    0.0450398   21.2025927   1.703776e-06   47   48       729000      1831248            0            0            0              1434.441    271            42.530
+      55   1.694980e-04    0.0453457   21.0528105   1.721194e-06   47   47       729000      1831248            0            0            0              1090.262    265            48.746
+      56   1.712368e-04    0.0456537   20.9040388   1.738789e-06   47   50       729000      1831248            0            0            0              1063.440    257            38.637
+      57   1.729934e-04    0.0459638   20.7562707   1.756565e-06   47   47       729000      1831248            0            0            0              1102.146    265            45.672
+      58   1.747679e-04    0.0462759   20.6094995   1.774522e-06   47   48       729000      1831248            0            0            0              1109.890    265            45.687
+      59   1.765605e-04    0.0465902   20.4637184   1.792660e-06   47   47       729000      1831248            0            0            0              1064.240    257            43.901
+      60   1.783715e-04    0.0469067   20.3189208   1.810986e-06   47   49       729000      1831248            0            0            0              1091.639    265            39.627
+      61   1.802010e-04    0.0472253   20.1751000   1.829498e-06   47   47       729000      1831248            0            0            0              1103.413    265            42.888
+      62   1.820492e-04    0.0475460   20.0322494   1.848199e-06   47   48       729000      1831248            0            0            0              1095.243    257            43.574
+      63   1.839163e-04    0.0478690   19.8903625   1.867090e-06   47   47       729000      1831248            0            0            0              1128.323    265            42.722
+      64   1.858025e-04    0.0481941   19.7494329   1.886174e-06   47   53       729000      1831248            0            0            0              1094.009    265            38.946
+      65   1.877079e-04    0.0485214   19.6094539   1.905454e-06   47   47       729000      1831248            0            0            0              1093.333    257            50.742
+      66   1.896329e-04    0.0488510   19.4704193   1.924929e-06   47   48       729000      1831248            0            0            0              1093.091    265            46.126
+      67   1.915775e-04    0.0491828   19.3323227   1.944604e-06   47   47       729000      1831248            0            0            0              1133.862    265            61.807
+      68   1.935420e-04    0.0495168   19.1951576   1.964479e-06   47   49       729000      1831248            0            0            0              1112.818    257            55.385
+      69   1.955265e-04    0.0498531   19.0589179   1.984557e-06   47   47       729000      1831248            0            0            0              1124.720    265            47.683
+[0000] [00103.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00103.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00103.4] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00103.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00103.7] engine_fof: Complete FOF search took: 493.347 ms.
+      70   1.975314e-04    0.0501917   18.9235973   2.004841e-06   47   48       729000      1831248            0            0            0              1679.108    393           219.814
+[0000] [00104.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00105.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00105.1] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00105.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00105.4] engine_fof: Complete FOF search took: 515.659 ms.
+      71   1.995567e-04    0.0505326   18.7891896   2.025330e-06   47   47       729000      1831248            0            0            0              1730.083    385           259.132
+[0000] [00106.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00106.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00106.9] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00107.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00107.1] engine_fof: Complete FOF search took: 540.276 ms.
+      72   2.016027e-04    0.0508759   18.6556886   2.046029e-06   47   50       729000      1831248            0            0            0              1728.365    393           289.179
+[0000] [00108.3] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00108.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00108.6] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00108.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00108.8] engine_fof: Complete FOF search took: 476.094 ms.
+      73   2.036697e-04    0.0512214   18.5230882   2.066939e-06   47   47       729000      1831248            0            0            0              1657.068    393           236.616
+[0000] [00110.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00110.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00110.2] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00110.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00110.5] engine_fof: Complete FOF search took: 497.522 ms.
+      74   2.057577e-04    0.0515693   18.3913824   2.088062e-06   47   48       729000      1831248            0            0            0              1700.780    385           299.892
+[0000] [00111.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00112.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00112.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00112.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00112.2] engine_fof: Complete FOF search took: 561.908 ms.
+      75   2.078671e-04    0.0519196   18.2605651   2.109401e-06   47   47       729000      1831248            0            0            0              1731.071    393           298.952
+      76   2.099981e-04    0.0522722   18.1306303   2.130957e-06   47   49       729000      1831248            0            0            0              1098.849    265            48.016
+[0000] [00114.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00114.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00114.8] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00115.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00115.1] engine_fof: Complete FOF search took: 550.463 ms.
+      77   2.121508e-04    0.0526272   18.0015720   2.152734e-06   47   47       729000      1831248            0            0            0              1724.965    393           293.711
+[0000] [00116.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00116.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00116.5] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00116.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00116.8] engine_fof: Complete FOF search took: 582.251 ms.
+      78   2.143255e-04    0.0529847   17.8733844   2.174732e-06   47   48       729000      1831248            0            0            0              1743.801    385           333.706
+[0000] [00118.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00118.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00118.2] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00118.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00118.5] engine_fof: Complete FOF search took: 498.132 ms.
+      79   2.165225e-04    0.0533445   17.7460616   2.196955e-06   47   47       729000      1831248            0            0            0              1668.722    393           246.670
+[0000] [00119.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00119.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00119.9] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00120.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00120.3] engine_fof: Complete FOF search took: 635.709 ms.
+      80   2.187419e-04    0.0537069   17.6195977   2.219405e-06   47   51       729000      1831248            0            0            0              1800.665    393           315.317
+[0000] [00121.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00121.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00121.7] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00121.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00121.9] engine_fof: Complete FOF search took: 487.300 ms.
+      81   2.209840e-04    0.0540716   17.4939870   2.242083e-06   47   47       729000      1831248            0            0            0              1650.691    385           230.282
+[0000] [00123.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00123.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00123.4] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00123.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00123.7] engine_fof: Complete FOF search took: 615.403 ms.
+      82   2.232490e-04    0.0544389   17.3692237   2.264994e-06   47   48       729000      1831248            0            0            0              1787.857    393           280.072
+[0000] [00124.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00125.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00125.2] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00125.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00125.4] engine_fof: Complete FOF search took: 516.712 ms.
+      83   2.255371e-04    0.0548086   17.2453020   2.288137e-06   47   47       729000      1831248            0            0            0              1689.401    393           249.895
+[0000] [00126.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00126.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00126.8] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00127.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00127.0] engine_fof: Complete FOF search took: 473.419 ms.
+      84   2.278486e-04    0.0551809   17.1222163   2.311516e-06   47   49       729000      1831248            0            0            0              1623.568    385           223.080
+[0000] [00128.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00128.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00128.5] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00128.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00128.8] engine_fof: Complete FOF search took: 610.925 ms.
+      85   2.301838e-04    0.0555557   16.9999610   2.335135e-06   47   47       729000      1831248            0            0            0              1799.567    393           274.114
+      86   2.325428e-04    0.0559330   16.8785304   2.358993e-06   47   48       729000      1831248            0            0            0              1112.149    265            40.897
+[0000] [00131.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00131.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00131.4] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00131.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00131.6] engine_fof: Complete FOF search took: 519.623 ms.
+      87   2.349259e-04    0.0563129   16.7579190   2.383096e-06   47   47       729000      1831248            0            0            0              1696.013    385           234.481
+[0000] [00132.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00133.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00133.1] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00133.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00133.3] engine_fof: Complete FOF search took: 513.159 ms.
+      88   2.373333e-04    0.0566954   16.6381213   2.407443e-06   47   50       729000      1831248            0            0            0              1686.697    393           263.821
+[0000] [00134.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00134.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00134.8] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00135.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00135.0] engine_fof: Complete FOF search took: 532.293 ms.
+      89   2.397653e-04    0.0570805   16.5191318   2.432040e-06   47   47       729000      1831248            0            0            0              1721.628    393           264.127
+[0000] [00136.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00136.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00136.5] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00136.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00136.7] engine_fof: Complete FOF search took: 507.020 ms.
+      90   2.422222e-04    0.0574681   16.4009450   2.456887e-06   47   48       729000      1831248            0            0            0              1704.100    385           263.097
+[0000] [00137.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00138.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00138.2] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00138.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00138.4] engine_fof: Complete FOF search took: 517.335 ms.
+      91   2.447042e-04    0.0578585   16.2835555   2.481987e-06   47   47       729000      1831248            0            0            0              1701.422    393           251.675
+[0000] [00139.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00139.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00139.9] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00140.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00140.1] engine_fof: Complete FOF search took: 467.278 ms.
+      92   2.472116e-04    0.0582514   16.1669579   2.507345e-06   47   49       729000      1831248            0            0            0              1677.945    393           228.290
+[0000] [00141.3] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00141.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00141.6] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00141.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00141.8] engine_fof: Complete FOF search took: 542.295 ms.
+      93   2.497445e-04    0.0586471   16.0511469   2.532959e-06   47   47       729000      1831248            0            0            0              1729.968    385           277.423
+[0000] [00143.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00143.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00143.3] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00143.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00143.5] engine_fof: Complete FOF search took: 524.663 ms.
+      94   2.523034e-04    0.0590454   15.9361172   2.558835e-06   47   48       729000      1831248            0            0            0              1740.815    393           270.249
+[0000] [00144.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00145.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00145.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00145.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00145.3] engine_fof: Complete FOF search took: 507.400 ms.
+      95   2.548883e-04    0.0594464   15.8218635   2.584975e-06   47   47       729000      1831248            0            0            0              1690.528    393           249.377
+[0000] [00146.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00146.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00146.7] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00147.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00147.1] engine_fof: Complete FOF search took: 612.714 ms.
+      96   2.574997e-04    0.0598502   15.7083805   2.611381e-06   47   52       729000      1831248            0            0            0              1764.352    385           268.451
+      97   2.601378e-04    0.0602567   15.5956632   2.638058e-06   47   47       729000      1831248            0            0            0              1125.218    265            40.461
+[0000] [00149.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00149.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00149.6] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00149.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00149.9] engine_fof: Complete FOF search took: 536.296 ms.
+      98   2.628028e-04    0.0606660   15.4837062   2.665005e-06   47   48       729000      1831248            0            0            0              1718.754    393           284.267
+[0000] [00151.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00151.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00151.3] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00151.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00151.6] engine_fof: Complete FOF search took: 496.707 ms.
+      99   2.654950e-04    0.0610780   15.3725045   2.692228e-06   47   47       729000      1831248            0            0            0              1635.996    385           238.476
+[0000] [00152.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00153.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00153.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00153.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00153.2] engine_fof: Complete FOF search took: 518.840 ms.
+     100   2.682147e-04    0.0614929   15.2620530   2.719728e-06   47   49       729000      1831248            0            0            0              1676.371    393           249.800
+[0000] [00154.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00154.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00154.7] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00154.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00154.9] engine_fof: Complete FOF search took: 524.071 ms.
+     101   2.709622e-04    0.0619105   15.1523467   2.747507e-06   47   47       729000      1831248            0            0            0              1710.039    393           265.678
+[0000] [00156.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00156.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00156.3] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00156.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00156.6] engine_fof: Complete FOF search took: 511.291 ms.
+     102   2.737378e-04    0.0623310   15.0433804   2.775572e-06   47   48       729000      1831248            0            0            0              1688.497    393           255.795
+[0000] [00157.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00158.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00158.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00158.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00158.3] engine_fof: Complete FOF search took: 499.753 ms.
+     103   2.765417e-04    0.0627544   14.9351492   2.803920e-06   47   47       729000      1831248            0            0            0              1663.401    385           253.530
+[0000] [00159.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00159.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00159.7] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00159.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00159.9] engine_fof: Complete FOF search took: 502.376 ms.
+     104   2.793743e-04    0.0631806   14.8276482   2.832559e-06   47   50       729000      1831248            0            0            0              1687.457    393           234.060
+[0000] [00161.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00161.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00161.4] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00161.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00161.6] engine_fof: Complete FOF search took: 511.925 ms.
+     105   2.822358e-04    0.0636097   14.7208724   2.861490e-06   47   47       729000      1831248            0            0            0              1707.151    393           247.485
+[0000] [00162.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00163.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00163.1] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00163.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00163.4] engine_fof: Complete FOF search took: 551.120 ms.
+     106   2.851265e-04    0.0640417   14.6148169   2.890714e-06   47   48       729000      1831248            0            0            0              1745.082    385           274.827
+     107   2.880467e-04    0.0644767   14.5094769   2.920239e-06   47   47       729000      1831248            0            0            0              1105.875    265            41.737
+[0000] [00165.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00165.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00165.9] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00166.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00166.3] engine_fof: Complete FOF search took: 598.160 ms.
+     108   2.909968e-04    0.0649146   14.4048475   2.950061e-06   47   49       729000      1831248            0            0            0              1783.473    393           291.351
+[0000] [00167.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00167.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00167.7] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00167.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00167.9] engine_fof: Complete FOF search took: 484.700 ms.
+     109   2.939770e-04    0.0653555   14.3009240   2.980190e-06   47   47       729000      1831248            0            0            0              1647.216    385           233.831
+[0000] [00169.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00169.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00169.4] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00169.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00169.6] engine_fof: Complete FOF search took: 458.319 ms.
+     110   2.969876e-04    0.0657994   14.1977016   3.010625e-06   47   48       729000      1831248            0            0            0              1638.469    393           218.541
+[0000] [00170.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00171.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00171.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00171.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00171.3] engine_fof: Complete FOF search took: 552.059 ms.
+     111   3.000290e-04    0.0662463   14.0951755   3.041369e-06   47   47       729000      1831248            0            0            0              1726.125    393           236.024
+[0000] [00172.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00172.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00172.8] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00173.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00173.1] engine_fof: Complete FOF search took: 591.848 ms.
+     112   3.031014e-04    0.0666963   13.9933411   3.072429e-06   47   51       729000      1831248            0            0            0              1771.846    385           321.344
+[0000] [00174.3] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00174.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00174.6] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00174.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00174.8] engine_fof: Complete FOF search took: 565.969 ms.
+     113   3.062052e-04    0.0671493   13.8921936   3.103802e-06   47   47       729000      1831248            0            0            0              1762.195    393           280.217
+[0000] [00176.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00176.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00176.3] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00176.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00176.5] engine_fof: Complete FOF search took: 528.349 ms.
+     114   3.093407e-04    0.0676054   13.7917286   3.135498e-06   47   48       729000      1831248            0            0            0              1697.775    393           264.589
+[0000] [00177.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00178.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00178.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00178.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00178.2] engine_fof: Complete FOF search took: 521.247 ms.
+     115   3.125082e-04    0.0680645   13.6919412   3.167514e-06   47   47       729000      1831248            0            0            0              1667.564    385           244.976
+[0000] [00179.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00179.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00179.6] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00179.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00179.9] engine_fof: Complete FOF search took: 486.360 ms.
+     116   3.157081e-04    0.0685268   13.5928271   3.199857e-06   47   49       729000      1831248            0            0            0              1653.701    393           223.195
+[0000] [00181.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00181.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00181.3] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00181.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00181.6] engine_fof: Complete FOF search took: 538.425 ms.
+     117   3.189406e-04    0.0689923   13.4943816   3.232531e-06   47   47       729000      1831248            0            0            0              1715.225    393           272.509
+     118   3.222061e-04    0.0694608   13.3966002   3.265536e-06   47   48       729000      1831248            0            0            0              1103.565    257            45.267
+[0000] [00183.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00184.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00184.1] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00184.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00184.3] engine_fof: Complete FOF search took: 487.834 ms.
+     119   3.255050e-04    0.0699326   13.2994785   3.298879e-06   47   47       729000      1831248            0            0            0              1689.957    393           221.977
+[0000] [00185.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00185.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00185.8] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00186.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00186.0] engine_fof: Complete FOF search took: 477.529 ms.
+     120   3.288376e-04    0.0704076   13.2030119   3.332560e-06   47   50       729000      1831248            0            0            0              1709.062    393           222.277
+[0000] [00187.3] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00187.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00187.5] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00187.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00187.7] engine_fof: Complete FOF search took: 485.810 ms.
+     121   3.322042e-04    0.0708858   13.1071962   3.366585e-06   47   47       729000      1831248            0            0            0              1654.947    385           230.270
+[0000] [00188.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00189.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00189.2] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00189.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00189.5] engine_fof: Complete FOF search took: 593.144 ms.
+     122   3.356051e-04    0.0713673   13.0120268   3.400957e-06   47   48       729000      1831248            0            0            0              1785.873    393           246.041
+[0000] [00190.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00191.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00191.0] fof_assign_group_ids: Largest group (linkables only) by size: 1
+[0000] [00191.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00191.2] engine_fof: Complete FOF search took: 506.521 ms.
+     123   3.390408e-04    0.0718520   12.9174995   3.435676e-06   47   47       729000      1831248            0            0            0              1676.814    393           240.875
+[0000] [00192.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00192.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00192.6] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00192.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00192.8] engine_fof: Complete FOF search took: 479.279 ms.
+     124   3.425115e-04    0.0723400   12.8236098   3.470753e-06   47   49       729000      1831248            0            0            0              1649.743    393           227.513
+[0000] [00194.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00194.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00194.3] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00194.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00194.6] engine_fof: Complete FOF search took: 588.483 ms.
+     125   3.460177e-04    0.0728313   12.7303536   3.506184e-06   47   47       729000      1831248            0            0            0              1738.819    385           246.038
+[0000] [00195.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00196.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00196.0] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00196.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00196.3] engine_fof: Complete FOF search took: 509.298 ms.
+     126   3.495597e-04    0.0733260   12.6377265   3.541977e-06   47   48       729000      1831248            0            0            0              1686.893    393           238.954
+[0000] [00197.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00197.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00197.7] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00197.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00197.9] engine_fof: Complete FOF search took: 511.586 ms.
+     127   3.531378e-04    0.0738240   12.5457242   3.578135e-06   47   47       729000      1831248            0            0            0              1694.530    393           249.520
+     128   3.567525e-04    0.0743254   12.4543426   3.614659e-06   47   54       729000      1831248            0            0            0              1100.407    257            40.068
+[0000] [00200.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00200.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00200.5] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00200.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00200.7] engine_fof: Complete FOF search took: 491.027 ms.
+     129   3.604041e-04    0.0748303   12.3635775   3.651559e-06   47   47       729000      1831248            0            0            0              1714.221    393           251.735
+[0000] [00202.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00202.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00202.2] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00202.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00202.5] engine_fof: Complete FOF search took: 511.712 ms.
+     130   3.640929e-04    0.0753385   12.2734247   3.688830e-06   47   48       729000      1831248            0            0            0              1733.037    393           227.091
+[0000] [00203.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00204.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00204.0] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00204.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00204.2] engine_fof: Complete FOF search took: 496.535 ms.
+     131   3.678194e-04    0.0758502   12.1838801   3.726483e-06   47   47       729000      1831248            0            0            0              1700.042    385           248.036
+[0000] [00205.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00205.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00205.7] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00205.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00205.9] engine_fof: Complete FOF search took: 512.977 ms.
+     132   3.715839e-04    0.0763654   12.0949396   3.764519e-06   47   49       729000      1831248            0            0            0              1732.292    393           242.966
+[0000] [00207.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00207.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00207.4] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00207.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00207.6] engine_fof: Complete FOF search took: 504.487 ms.
+     133   3.753868e-04    0.0768840   12.0065991   3.802940e-06   47   47       729000      1831248            0            0            0              1706.435    393           249.171
+[0000] [00208.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00209.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00209.1] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00209.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00209.4] engine_fof: Complete FOF search took: 629.632 ms.
+     134   3.792286e-04    0.0774062   11.9188545   3.841756e-06   47   48       729000      1831248            0            0            0              1805.777    385           280.736
+[0000] [00210.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00210.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00210.9] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00211.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00211.2] engine_fof: Complete FOF search took: 573.279 ms.
+     135   3.831096e-04    0.0779320   11.8317019   3.880963e-06   47   47       729000      1831248            0            0            0              1765.514    393           300.704
+[0000] [00212.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00212.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00212.7] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00212.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00212.9] engine_fof: Complete FOF search took: 507.771 ms.
+     136   3.870301e-04    0.0784613   11.7451372   3.920572e-06   47   50       729000      1831248            0            0            0              1720.273    393           235.542
+[0000] [00214.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00214.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00214.4] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00214.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00214.7] engine_fof: Complete FOF search took: 636.437 ms.
+     137   3.909907e-04    0.0789942   11.6591565   3.960582e-06   47   47       729000      1831248            0            0            0              1807.544    385           295.252
+[0000] [00215.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00216.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00216.2] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00216.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00216.4] engine_fof: Complete FOF search took: 524.272 ms.
+     138   3.949917e-04    0.0795307   11.5737559   4.000999e-06   47   48       729000      1831248            0            0            0              1766.205    393           259.869
+     139   3.990335e-04    0.0800709   11.4889313   4.041830e-06   47   47       729000      1831248            0            0            0              1123.779    265            51.479
+[0000] [00218.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00219.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00219.1] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00219.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00219.3] engine_fof: Complete FOF search took: 482.971 ms.
+     140   4.031166e-04    0.0806147   11.4046790   4.083073e-06   47   49       729000      1831248            0            0            0              1680.083    385           239.064
+[0000] [00220.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00220.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00220.8] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00221.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00221.0] engine_fof: Complete FOF search took: 500.346 ms.
+     141   4.072413e-04    0.0811623   11.3209951   4.124738e-06   47   47       729000      1831248            0            0            0              1700.886    393           221.780
+[0000] [00222.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00222.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00222.5] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00222.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00222.7] engine_fof: Complete FOF search took: 485.535 ms.
+     142   4.114082e-04    0.0817135   11.2378757   4.166826e-06   47   48       729000      1831248            0            0            0              1707.231    393           233.626
+[0000] [00223.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00224.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00224.2] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00224.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00224.4] engine_fof: Complete FOF search took: 482.222 ms.
+     143   4.156175e-04    0.0822685   11.1553171   4.209341e-06   47   47       729000      1831248            0            0            0              1676.331    385           222.962
+[0000] [00225.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00225.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00225.9] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00226.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00226.2] engine_fof: Complete FOF search took: 628.596 ms.
+     144   4.198698e-04    0.0828273   11.0733154   4.252291e-06   47   51       729000      1831248            0            0            0              1818.199    393           288.066
+[0000] [00227.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00227.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00227.7] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00227.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00227.9] engine_fof: Complete FOF search took: 501.210 ms.
+     145   4.241655e-04    0.0833899   10.9918669   4.295674e-06   47   47       729000      1831248            0            0            0              1714.576    393           249.525
+[0000] [00229.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00229.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00229.4] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00229.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00229.7] engine_fof: Complete FOF search took: 568.496 ms.
+     146   4.285050e-04    0.0839562   10.9109679   4.339502e-06   47   48       729000      1831248            0            0            0              1750.490    385           302.613
+[0000] [00230.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00231.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00231.1] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00231.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00231.3] engine_fof: Complete FOF search took: 480.927 ms.
+     147   4.328888e-04    0.0845265   10.8306147   4.383773e-06   47   47       729000      1831248            0            0            0              1683.394    393           229.520
+[0000] [00232.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00232.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00232.8] fof_assign_group_ids: Largest group (linkables only) by size: 2
+[0000] [00233.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00233.0] engine_fof: Complete FOF search took: 483.752 ms.
+     148   4.373172e-04    0.0851006   10.7508035   4.428495e-06   47   49       729000      1831248            0            0            0              1712.444    393           227.314
+     149   4.417909e-04    0.0856786   10.6715307   4.473673e-06   47   47       729000      1831248            0            0            0              1142.348    265            50.071
+[0000] [00235.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00235.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00235.7] fof_assign_group_ids: Largest group (linkables only) by size: 3
+[0000] [00235.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00235.9] engine_fof: Complete FOF search took: 501.236 ms.
+     150   4.463102e-04    0.0862605   10.5927927   4.519307e-06   47   48       729000      1831248            0            0            0              1668.071    385           231.242
+[0000] [00237.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00237.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00237.4] fof_assign_group_ids: Largest group (linkables only) by size: 3
+[0000] [00237.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00237.6] engine_fof: Complete FOF search took: 522.711 ms.
+     151   4.508756e-04    0.0868464   10.5145859   4.565409e-06   47   47       729000      1831248            0            0            0              1718.344    393           235.725
+[0000] [00238.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00239.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00239.0] fof_assign_group_ids: Largest group (linkables only) by size: 3
+[0000] [00239.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00239.3] engine_fof: Complete FOF search took: 472.259 ms.
+     152   4.554876e-04    0.0874362   10.4369067   4.611976e-06   47   50       729000      1831248            0            0            0              1653.267    393           217.881
+[0000] [00240.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00240.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00240.7] fof_assign_group_ids: Largest group (linkables only) by size: 3
+[0000] [00240.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00240.9] engine_fof: Complete FOF search took: 498.929 ms.
+     153   4.601466e-04    0.0880301   10.3597515   4.659018e-06   47   47       729000      1831248            0            0            0              1694.487    385           247.941
+[0000] [00242.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00242.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00242.4] fof_assign_group_ids: Largest group (linkables only) by size: 6
+[0000] [00242.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00242.7] engine_fof: Complete FOF search took: 548.428 ms.
+     154   4.648532e-04    0.0886280   10.2831169   4.706538e-06   47   48       729000      1831248            0            0            0              1747.382    393           268.597
+[0000] [00243.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00244.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00244.2] fof_assign_group_ids: Largest group (linkables only) by size: 6
+[0000] [00244.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00244.4] engine_fof: Complete FOF search took: 512.911 ms.
+     155   4.696077e-04    0.0892300   10.2069992   4.754539e-06   47   47       729000      1831248            0            0            0              1720.859    393           236.134
+[0000] [00245.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00245.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00245.9] fof_assign_group_ids: Largest group (linkables only) by size: 6
+[0000] [00246.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00246.1] engine_fof: Complete FOF search took: 510.437 ms.
+     156   4.744107e-04    0.0898360   10.1313950   4.803032e-06   47   49       729000      1831248            0            0            0              1719.088    385           250.910
+[0000] [00247.3] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00247.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00247.6] fof_assign_group_ids: Largest group (linkables only) by size: 7
+[0000] [00247.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00247.8] engine_fof: Complete FOF search took: 527.485 ms.
+     157   4.792628e-04    0.0904462   10.0563009   4.852013e-06   47   47       729000      1831248            0            0            0              1748.557    393           264.194
+[0000] [00249.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00249.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00249.3] fof_assign_group_ids: Largest group (linkables only) by size: 7
+[0000] [00249.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00249.6] engine_fof: Complete FOF search took: 511.527 ms.
+     158   4.841642e-04    0.0910605    9.9817133   4.901493e-06   47   48       729000      1831248            0            0            0              1739.755    393           254.588
+[0000] [00250.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00251.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00251.1] fof_assign_group_ids: Largest group (linkables only) by size: 7
+[0000] [00251.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00251.3] engine_fof: Complete FOF search took: 519.108 ms.
+     159   4.891157e-04    0.0916790    9.9076290   4.951477e-06   47   47       729000      1831248            0            0            0              1701.140    385           254.099
+     160   4.941177e-04    0.0923016    9.8340444   5.001965e-06   47   52       729000      1831248            0            0            0              1130.745    265            38.989
+[0000] [00253.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00253.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00253.9] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00254.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00254.2] engine_fof: Complete FOF search took: 606.360 ms.
+     161   4.991707e-04    0.0929285    9.7609562   5.052971e-06   47   47       729000      1831248            0            0            0              1809.270    393           262.800
+[0000] [00255.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00255.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00255.8] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00256.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00256.0] engine_fof: Complete FOF search took: 533.966 ms.
+     162   5.042752e-04    0.0935597    9.6883611   5.104490e-06   47   48       729000      1831248            0            0            0              1726.737    385           256.191
+[0000] [00257.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00257.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00257.5] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00257.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00257.7] engine_fof: Complete FOF search took: 523.999 ms.
+     163   5.094317e-04    0.0941952    9.6162557   5.156535e-06   47   47       729000      1831248            0            0            0              1759.574    393           269.154
+[0000] [00259.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00259.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00259.2] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00259.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00259.5] engine_fof: Complete FOF search took: 570.412 ms.
+     164   5.146408e-04    0.0948349    9.5446368   5.209107e-06   47   49       729000      1831248            0            0            0              1806.261    393           313.872
+[0000] [00260.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00261.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00261.0] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00261.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00261.2] engine_fof: Complete FOF search took: 488.409 ms.
+     165   5.199030e-04    0.0954791    9.4735010   5.262211e-06   47   47       729000      1831248            0            0            0              1730.582    385           283.194
+[0000] [00262.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00262.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00262.8] fof_assign_group_ids: Largest group (linkables only) by size: 9
+[0000] [00263.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00263.0] engine_fof: Complete FOF search took: 518.079 ms.
+     166   5.252189e-04    0.0961275    9.4028451   5.315859e-06   47   48       729000      1831248            0            0            0              1707.900    393           245.371
+     167   5.278971e-04    0.0964534    9.3676962   2.678214e-06   46   46            0            1            0            0            0               281.912      1             0.975
+[0000] [00264.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00264.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00264.7] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00265.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00265.1] engine_fof: Complete FOF search took: 625.458 ms.
+     168   5.305889e-04    0.0967804    9.3326659   2.691831e-06   46   47       729000      1831248            0            0            0              1823.850    385           292.569
+     169   5.332944e-04    0.0971086    9.2977540   2.705517e-06   46   46            0            1            0            0            0               339.936      9             3.175
+[0000] [00266.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00266.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00266.9] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00267.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00267.2] engine_fof: Complete FOF search took: 550.107 ms.
+     170   5.360137e-04    0.0974378    9.2629601   2.719269e-06   46   50       729000      1831248            0            0            0              1762.083    385           284.990
+     171   5.387468e-04    0.0977681    9.2282838   2.733092e-06   46   46            1            2            0            0            0               277.220      1             2.599
+[0000] [00268.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00269.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00269.0] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00269.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00269.3] engine_fof: Complete FOF search took: 623.950 ms.
+     172   5.414938e-04    0.0980996    9.1937246   2.746988e-06   46   47       729000      1831248            0            0            0              1848.924    393           290.190
+     173   5.442547e-04    0.0984322    9.1592822   2.760950e-06   46   46            1            2            0            0            0               283.528      1             1.825
+     174   5.470297e-04    0.0987659    9.1249561   2.774983e-06   46   48       729000      1831248            0            0            0              1102.027    257            44.401
+[0000] [00271.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00272.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00272.2] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00272.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00272.4] engine_fof: Complete FOF search took: 524.529 ms.
+     175   5.498188e-04    0.0991007    9.0907460   2.789091e-06   46   46            3            6            0            0            0               886.205    137           214.983
+     176   5.526221e-04    0.0994367    9.0566516   2.803267e-06   46   47       729000      1831248            0            0            0              1148.864    257            46.685
+[0000] [00274.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00274.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00274.2] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00274.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00274.5] engine_fof: Complete FOF search took: 521.380 ms.
+     177   5.554396e-04    0.0997738    9.0226723   2.817514e-06   46   46            3            6            0            0            0               834.309    129           196.768
+     178   5.582714e-04    0.1001120    8.9888078   2.831835e-06   46   49       729000      1831248            0            0            0              1169.488    265            51.147
+[0000] [00276.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00276.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00276.2] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00276.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00276.4] engine_fof: Complete FOF search took: 507.600 ms.
+     179   5.611176e-04    0.1004515    8.9550578   2.846229e-06   46   46            2            4            0            0            0               847.863    129           190.509
+     180   5.639783e-04    0.1007920    8.9214217   2.860693e-06   46   47       729000      1831248            0            0            0              1182.323    257            52.209
+[0000] [00278.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00278.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00278.3] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00278.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00278.5] engine_fof: Complete FOF search took: 489.080 ms.
+     181   5.668536e-04    0.1011337    8.8878994   2.875231e-06   46   46            2            5            0            0            0               849.224    137           169.130
+     182   5.697434e-04    0.1014766    8.8544903   2.889846e-06   46   48       729000      1831248            0            0            0              1189.236    257            58.104
+[0000] [00280.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00280.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00280.3] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00280.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00280.5] engine_fof: Complete FOF search took: 522.699 ms.
+     183   5.726479e-04    0.1018206    8.8211941   2.904531e-06   46   46            3            6            0            0            0               907.844    137           203.540
+     184   5.755672e-04    0.1021658    8.7880103   2.919289e-06   46   47       729000      1831248            0            0            0              1178.395    257            43.989
+     185   5.785014e-04    0.1025122    8.7549387   2.934126e-06   46   46            3            6            0            0            0               304.626      1             4.305
+[0000] [00282.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00282.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00282.7] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00282.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00282.9] engine_fof: Complete FOF search took: 549.265 ms.
+     186   5.814504e-04    0.1028597    8.7219789   2.949036e-06   46   51       729000      1831248            0            0            0              1798.615    393           270.305
+     187   5.844144e-04    0.1032084    8.6891304   2.964020e-06   46   46            2            7            0            0            0               282.946      1             1.745
+[0000] [00284.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00284.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00284.8] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00285.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00285.0] engine_fof: Complete FOF search took: 518.682 ms.
+     188   5.873935e-04    0.1035583    8.6563929   2.979081e-06   46   47       729000      1831248            0            0            0              1755.943    385           264.023
+     189   5.903877e-04    0.1039094    8.6237660   2.994220e-06   46   46            3            7            0            0            0               320.366      9             2.505
+[0000] [00286.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00286.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00286.8] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00287.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00287.0] engine_fof: Complete FOF search took: 493.794 ms.
+     190   5.933971e-04    0.1042617    8.5912493   3.009432e-06   46   48       729000      1831248            0            0            0              1706.749    385           241.728
+     191   5.964219e-04    0.1046152    8.5588426   3.024721e-06   46   46            2            7            0            0            0               286.535      1             1.800
+[0000] [00288.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00288.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00288.9] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00289.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00289.2] engine_fof: Complete FOF search took: 641.291 ms.
+     192   5.994620e-04    0.1049698    8.5265453   3.040092e-06   46   47       729000      1831248            0            0            0              1877.263    393           307.665
+     193   6.025175e-04    0.1053257    8.4943571   3.055536e-06   46   46            1            6            0            0            0               267.595      1             1.678
+[0000] [00290.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00291.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00291.0] fof_assign_group_ids: Largest group (linkables only) by size: 10
+[0000] [00291.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00291.2] engine_fof: Complete FOF search took: 538.096 ms.
+     194   6.055886e-04    0.1056828    8.4622777   3.071058e-06   46   49       729000      1831248            0            0            0              1739.972    385           284.796
+     195   6.086752e-04    0.1060411    8.4303067   3.086661e-06   46   46            2            7            0            0            0               294.402      9             2.185
+     196   6.117776e-04    0.1064006    8.3984437   3.102342e-06   46   47       729000      1831248            0            0            0              1118.085    257            50.397
+[0000] [00293.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00294.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00294.1] fof_assign_group_ids: Largest group (linkables only) by size: 11
+[0000] [00294.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00294.4] engine_fof: Complete FOF search took: 575.254 ms.
+     197   6.148957e-04    0.1067613    8.3666883   3.118100e-06   46   46            0            6            0            0            0               889.673    129           256.845
+     198   6.180296e-04    0.1071233    8.3350403   3.133939e-06   46   48       729000      1831248            0            0            0              1179.364    265            51.614
+[0000] [00295.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00296.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00296.2] fof_assign_group_ids: Largest group (linkables only) by size: 11
+[0000] [00296.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00296.5] engine_fof: Complete FOF search took: 597.997 ms.
+     199   6.211795e-04    0.1074864    8.3034992   3.149861e-06   46   46            0            4            0            0            0               927.525    129           226.770
+     200   6.243453e-04    0.1078508    8.2720646   3.165859e-06   46   47       729000      1831248            0            0            0              1185.744    257            53.021
+[0000] [00298.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00298.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00298.3] fof_assign_group_ids: Largest group (linkables only) by size: 11
+[0000] [00298.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00298.5] engine_fof: Complete FOF search took: 512.824 ms.
+     201   6.275273e-04    0.1082165    8.2407363   3.181937e-06   46   46            3            6            0            0            0               850.931    137           188.111
+     202   6.307254e-04    0.1085834    8.2095138   3.198102e-06   46   50       729000      1831248            0            0            0              1156.689    257            55.388
+[0000] [00300.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00300.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00300.3] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00300.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00300.6] engine_fof: Complete FOF search took: 616.515 ms.
+     203   6.339397e-04    0.1089515    8.1783969   3.214344e-06   46   46            1            2            0            0            0               915.493    129           215.168
+     204   6.371704e-04    0.1093209    8.1473850   3.230667e-06   46   47       729000      1831248            0            0            0              1274.561    265            52.878
+[0000] [00302.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00302.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00302.5] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00302.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00302.8] engine_fof: Complete FOF search took: 571.293 ms.
+     205   6.404174e-04    0.1096915    8.1164779   3.247076e-06   46   46            1            2            0            0            0               875.402    129           202.280
+     206   6.436810e-04    0.1100634    8.0856753   3.263567e-06   46   48       729000      1831248            0            0            0              1269.644    257            61.781
+     207   6.469611e-04    0.1104365    8.0549768   3.280139e-06   46   46            2            4            0            0            0               315.086      9             4.041
+[0000] [00304.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00305.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00305.0] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00305.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00305.4] engine_fof: Complete FOF search took: 740.121 ms.
+     208   6.502579e-04    0.1108109    8.0243819   3.296795e-06   46   47       729000      1831248            0            0            0              2067.222    385           366.881
+     209   6.535715e-04    0.1111866    7.9938905   3.313539e-06   46   46            3            5            0            0            0               285.250      1             3.646
+[0000] [00307.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00307.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00307.3] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00307.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00307.6] engine_fof: Complete FOF search took: 540.366 ms.
+     210   6.569018e-04    0.1115635    7.9635020   3.330363e-06   46   49       729000      1831248            0            0            0              1880.359    393           276.952
+     211   6.602491e-04    0.1119418    7.9332163   3.347272e-06   46   46            3            4            0            0            0               279.322      1             2.778
+[0000] [00309.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00309.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00309.5] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00309.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00309.7] engine_fof: Complete FOF search took: 545.474 ms.
+     212   6.636134e-04    0.1123213    7.9030328   3.364270e-06   46   47       729000      1831248            0            0            0              1873.242    385           296.794
+     213   6.669947e-04    0.1127021    7.8729514   3.381351e-06   46   46            2            6            0            0            0               326.830      9             6.775
+[0000] [00311.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00311.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00311.7] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00312.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00312.0] engine_fof: Complete FOF search took: 589.836 ms.
+     214   6.703933e-04    0.1130842    7.8429716   3.398516e-06   46   48       729000      1831248            0            0            0              1913.039    385           312.226
+     215   6.738090e-04    0.1134675    7.8130931   3.415771e-06   46   46            1            4            0            0            0               292.734      1             3.136
+     216   6.772421e-04    0.1138522    7.7833155   3.433114e-06   46   47       729000      1831248            0            0            0              1240.191    265            34.350
+[0000] [00314.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00315.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00315.1] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00315.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00315.3] engine_fof: Complete FOF search took: 468.777 ms.
+     217   6.806927e-04    0.1142382    7.7536385   3.450540e-06   46   46            0            4            0            0            0               755.086    129           192.539
+     218   6.841607e-04    0.1146255    7.7240619   3.468055e-06   46   53       729000      1831248            0            0            0              1246.599    257            43.674
+[0000] [00316.9] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00317.1] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00317.1] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00317.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00317.4] engine_fof: Complete FOF search took: 536.932 ms.
+     219   6.876464e-04    0.1150141    7.6945851   3.485663e-06   46   46            0            5            0            0            0               874.380    137           214.607
+     220   6.911498e-04    0.1154040    7.6652080   3.503355e-06   46   47       729000      1831248            0            0            0              1300.133    257            68.024
+     221   6.946709e-04    0.1157953    7.6359301   3.521135e-06   46   46            0            8            0            0            0               615.820      7             0.334
+[0000] [00319.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00319.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00319.9] fof_assign_group_ids: Largest group (linkables only) by size: 12
+[0000] [00320.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00320.3] engine_fof: Complete FOF search took: 633.703 ms.
+     222   6.982099e-04    0.1161879    7.6067511   3.539009e-06   46   48       729000      1831248            0            0            0              2023.906    393           292.393
+[0000] [00321.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00321.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00321.9] fof_assign_group_ids: Largest group (linkables only) by size: 13
+[0000] [00322.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00322.2] engine_fof: Complete FOF search took: 493.601 ms.
+     223   7.017669e-04    0.1165818    7.5776707   3.556971e-06   46   46            2           11            0            0            0               804.542    129           189.327
+     224   7.053419e-04    0.1169770    7.5486886   3.575022e-06   46   47       729000      1831248            0            0            0              1288.752    257            60.501
+[0003] [00324.4] cooling_Hydrogen_reionization: Applying extra energy for H reionization to non-star-forming gas!
+[0001] [00324.4] cooling_Hydrogen_reionization: Applying extra energy for H reionization to non-star-forming gas!
+[0002] [00324.4] cooling_Hydrogen_reionization: Applying extra energy for H reionization to non-star-forming gas!
+     225   7.089351e-04    0.1173736    7.5198044   3.593165e-06   46   46            2           13            0            0            0               641.929     15             0.597
+[0000] [00324.4] cooling_Hydrogen_reionization: Applying extra energy for H reionization to non-star-forming gas!
+[0000] [00324.4] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00324.7] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00324.7] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00324.9] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00324.9] engine_fof: Complete FOF search took: 517.135 ms.
+     226   7.125465e-04    0.1177715    7.4910178   3.611402e-06   46   49       729000      1831248            0            0            0              1767.559    385           253.511
+     227   7.161762e-04    0.1181708    7.4623285   3.629726e-06   46   46            2           15            0            0            0               664.492      7             3.768
+[0000] [00326.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00327.2] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00327.2] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00327.4] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00327.4] engine_fof: Complete FOF search took: 579.001 ms.
+     228   7.198243e-04    0.1185714    7.4337361   3.648143e-06   46   47       729000      1831248            0            0            0              1859.552    393           309.155
+     229   7.234910e-04    0.1189734    7.4052403   3.666658e-06   46   46            5           20            0            0            0               273.012      1             4.267
+[0000] [00329.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00329.3] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00329.3] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00329.5] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00329.5] engine_fof: Complete FOF search took: 544.513 ms.
+     230   7.271762e-04    0.1193767    7.3768408   3.685262e-06   46   48       729000      1831248            0            0            0              1803.787    393           267.858
+     231   7.308802e-04    0.1197815    7.3485372   3.703958e-06   46   46            7           20            0            0            0               290.678      1             5.791
+[0000] [00331.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00331.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00331.4] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00331.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00331.6] engine_fof: Complete FOF search took: 560.804 ms.
+     232   7.346030e-04    0.1201876    7.3203293   3.722752e-06   46   47       729000      1831248            0            0            0              1762.440    385           284.184
+     233   7.383446e-04    0.1205950    7.2922167   3.741639e-06   46   46           10           23            0            0            0               326.940      9             9.068
+[0000] [00333.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00333.5] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00333.5] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00333.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00333.7] engine_fof: Complete FOF search took: 537.913 ms.
+     234   7.421052e-04    0.1210039    7.2641990   3.760619e-06   46   50       729000      1831248            0            0            0              1766.911    385           285.243
+     235   7.458849e-04    0.1214141    7.2362761   3.779696e-06   46   46            8           24            0            0            0               301.451      1             7.252
+[0000] [00335.2] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00335.6] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00335.6] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00335.8] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00335.8] engine_fof: Complete FOF search took: 603.175 ms.
+     236   7.496838e-04    0.1218257    7.2084474   3.798873e-06   46   47       729000      1831248            0            0            0              1835.198    393           312.086
+     237   7.535019e-04    0.1222387    7.1807129   3.818140e-06   46   46            7           27            0            0            0               289.206      1             2.933
+     238   7.573394e-04    0.1226532    7.1530720   3.837505e-06   46   48       729000      1831248            0            0            0              1130.955    257            49.570
+[0000] [00338.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00338.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00338.8] fof_assign_group_ids: Largest group (linkables only) by size: 15
+[0000] [00339.0] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00339.0] engine_fof: Complete FOF search took: 554.316 ms.
+     239   7.611964e-04    0.1230690    7.1255245   3.856972e-06   46   46            9           25            0            0            0               910.891    137           230.805
+     240   7.650729e-04    0.1234862    7.0980701   3.876533e-06   46   47       729000      1831248            0            0            0              1143.522    257            43.532
+[0000] [00340.5] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00340.8] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00340.8] fof_assign_group_ids: Largest group (linkables only) by size: 18
+[0000] [00341.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00341.1] engine_fof: Complete FOF search took: 535.446 ms.
+     241   7.689691e-04    0.1239049    7.0707084   3.896191e-06   46   46            8           28            0            0            0               877.861    129           234.040
+     242   7.728851e-04    0.1243249    7.0434392   3.915951e-06   46   49       729000      1831248            0            0            0              1189.332    265            45.518
+[0000] [00342.6] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00342.9] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00342.9] fof_assign_group_ids: Largest group (linkables only) by size: 18
+[0000] [00343.1] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00343.1] engine_fof: Complete FOF search took: 551.789 ms.
+     243   7.768209e-04    0.1247464    7.0162621   3.935811e-06   46   46            6           29            0            0            0               891.305    129           236.520
+     244   7.807767e-04    0.1251693    6.9891769   3.955767e-06   46   47       729000      1831248            0            0            0              1185.444    257            59.355
+[0000] [00344.7] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00345.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00345.0] fof_assign_group_ids: Largest group (linkables only) by size: 18
+[0000] [00345.2] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00345.2] engine_fof: Complete FOF search took: 550.834 ms.
+     245   7.847525e-04    0.1255937    6.9621832   3.975823e-06   46   46            6           31            0            0            0               917.200    137           225.136
+     246   7.887485e-04    0.1260195    6.9352807   3.995987e-06   46   48       729000      1831248            0            0            0              1161.410    257            43.624
+[0000] [00346.8] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00347.0] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00347.0] fof_assign_group_ids: Largest group (linkables only) by size: 19
+[0000] [00347.3] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00347.3] engine_fof: Complete FOF search took: 525.468 ms.
+     247   7.927647e-04    0.1264467    6.9084690   4.016245e-06   46   46           10           49            0            0            0               829.660    129           229.440
+     248   7.968013e-04    0.1268754    6.8817480   4.036604e-06   46   47       729000      1831248            0            0            0              1164.147    265            48.677
+     249   8.008584e-04    0.1273055    6.8551173   4.057071e-06   46   46           17           59            0            0            0               299.784      1             9.947
+[0000] [00349.0] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00349.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00349.4] fof_assign_group_ids: Largest group (linkables only) by size: 19
+[0000] [00349.6] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00349.6] engine_fof: Complete FOF search took: 593.985 ms.
+     250   8.049360e-04    0.1277371    6.8285765   4.077638e-06   46   51       729000      1831248            0            0            0              1764.093    385           319.018
+     251   8.090343e-04    0.1281702    6.8021254   4.098306e-06   46   46           16           60            0            0            0               324.093      9             5.118
+[0000] [00351.1] fof_allocate: Linking length is set to 2.222222e-01 [internal units] (0.200000 of mean inter-DM-particle separation).
+[0000] [00351.4] fof_assign_group_ids: No. of groups: 0. No. of particles in groups: 0. No. of particles not in groups: 1831248.
+[0000] [00351.4] fof_assign_group_ids: Largest group (linkables only) by size: 23
+[0000] [00351.7] fof_seed_black_holes: Seeding 0 black hole(s)
+[0000] [00351.7] engine_fof: Complete FOF search took: 557.091 ms.

@@ -1,0 +1,19 @@
+# Host: ubuntu
+# Branch: unknown
+# Revision: unknown
+# Compiler: GCC, Version: 16.1.0 
+# Number of threads: 28
+# Number of MPI ranks: 1
+# Hydrodynamic scheme: SPHENIX (Borrow+ 2020)
+# Hydrodynamic kernel: Wendland C2
+# No. of neighbours: 57.27 +/- 0.0172
+# Eta: 1.234800
+# Config: '--with-subgrid=FLAMINGO --with-hydro=sphenix --with-kernel=wendland-C2 --enable-lightcone --enable-mpi --with-hdf5=/data1/gushengda/cosweb/envs/flamingo-build/bin/h5pcc --with-fftw=/data1/gushengda/cosweb/envs/flamingo-build --with-gsl=/data1/gushengda/cosweb/envs/flamingo-build --with-metis=/data1/gushengda/cosweb/envs/flamingo-build --with-cfitsio=/data1/gushengda/cosweb/envs/flamingo-build --with-chealpix=/data1/gushengda/cosweb/envs/flamingo-build'
+# CFLAGS: '-flto -O3 -fomit-frame-pointer -malign-double -fstrict-aliasing -ffast-math -funroll-loops -march=skylake-avx512 -mavx512dq -pthread -Wall -Wextra -Wno-unused-parameter -Wshadow -Werror -Wno-alloc-size-larger-than -Wstrict-prototypes'
+# Step Properties: Rebuild=1, Redistribute=2, Repartition=4, Statistics=8, Snapshot=16, Restarts=32 STF=64, FOF=128, mesh=256
+#   Step           Time Scale-factor     Redshift      Time-step Time-bins      Updates    g-Updates    s-Updates Sink-Updates    b-Updates  Wall-clock time [ms]  Props    Dead time [ms]
+       0   9.662961e-05    0.0312500   31.0000000   0.000000e+00    1   56       729000      1831248            0            0            0              5323.321    265            62.961
+       1   9.779562e-05    0.0314990   30.7470157   1.166011e-06   54   54       729000      1831248            0            0            0              3011.911    265            72.650
+       2   9.897564e-05    0.0317500   30.4960315   1.180015e-06   54   55       729000      1831248            0            0            0              2988.638    265            87.203
+       3   1.001698e-04    0.0320030   30.2470315   1.194187e-06   54   54       729000      1831248            0            0            0              3029.941    265            95.895
+       4   1.013784e-04    0.0322581   30.0000000   1.208528e-06   54   56       729000      1831248            0            0            0              3245.703    257           312.433

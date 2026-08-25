@@ -1,0 +1,89 @@
+{
+  "question": "What happens when the overlapping standalone lensing term is replaced by the official joint ACT+Planck 3x2pt covariance?",
+  "adapter_validation": {
+    "pass": true,
+    "maximum_bandpower_difference_percent": 0.2473494610669258
+  },
+  "joint_three_x_two_profile": {
+    "lcdm": {
+      "logposterior": -50.31570040860035,
+      "loglike": -42.62824707949555,
+      "logprior": -7.687453329104799,
+      "data_chi2": 85.2564941589911,
+      "minus2_logposterior": 100.6314008172007,
+      "logprior_components": [
+        -9.566421096948249,
+        -1.0977148913293173,
+        0.17481876461127294,
+        0.7775563347113534,
+        -0.3531927998173038,
+        -0.12384027417008991,
+        0.2945960639342967,
+        0.46735481433001547,
+        0.6568062740146169,
+        -0.9974655851782315,
+        0.1671841223407612,
+        0.7740641838970868,
+        -0.20668562291390424,
+        -0.11321555227371882,
+        0.29386462594222285,
+        0.5013901683185097,
+        0.6634471414258793
+      ]
+    },
+    "fixed_shape_1pEDE": {
+      "logposterior": -45.73829526523107,
+      "loglike": -38.972330668923156,
+      "logprior": -6.765964596307919,
+      "data_chi2": 77.94466133784631,
+      "minus2_logposterior": 91.47659053046215,
+      "logprior_components": [
+        -9.156519868993733,
+        -0.9112113612072887,
+        0.177038926463834,
+        0.7808064389104176,
+        -0.27089730225888264,
+        -0.11657554372551426,
+        0.2948677960642859,
+        0.4738689582617198,
+        0.6583238380970288,
+        -0.8104373100345814,
+        0.1745010164029508,
+        0.7817139988628823,
+        -0.19440714499852518,
+        -0.10813742265739257,
+        0.2945613563708279,
+        0.5025899130580065,
+        0.6639491150760451
+      ]
+    },
+    "delta_data_chi2": -7.31183282114479,
+    "delta_minus2_logposterior_including_nuisance_priors": -9.154810286738552
+  },
+  "hmcode_CMB_lensing_sensitivity_at_linear_nuisance_best_fit": {
+    "lcdm_data_chi2": 83.69033976508847,
+    "fixed_shape_1pEDE_data_chi2": 77.63232053893908,
+    "delta_data_chi2": -6.0580192261493835,
+    "shift_in_delta_relative_to_linear_lensing": 1.2538135949954068,
+    "interpretation": "HMcode weakens but does not reverse the EDE preference; nuisance parameters were not re-profiled in this sensitivity check."
+  },
+  "overlap_safe_replacement_diagnostic": {
+    "delta_primary_without_old_lensing": -1.2594770875251697,
+    "delta_joint_three_x_two_objective": -9.154810286738552,
+    "delta_total_1pEDE_minus_LCDM": -10.414287374263722,
+    "delta_AIC_fixed_shape_1pEDE_minus_LCDM": -8.414287374263722,
+    "delta_AIC_standard_3pEDE_minus_LCDM": -4.414287374263722
+  },
+  "decision": {
+    "fixed_shape_1pEDE": "promoted from AIC tie to a promising joint-fixed-point candidate",
+    "late_dark_drag_gate": "closed",
+    "reason": "The no-drag EDE point improves rather than worsens the full growth+lensing covariance."
+  },
+  "limits_before_claiming_model_selection": [
+    "The primary cosmological parameters were optimized with the old standalone lensing likelihood, not re-profiled with the joint 3x2pt likelihood.",
+    "Galaxy projections are intentionally linear-only over ell_gg=100..402 and ell_kg=51..402; CLEFT/nonlinear galaxy modeling is disabled.",
+    "The HMcode sensitivity run was evaluated at the linear-lensing nuisance optimum rather than fully re-profiled.",
+    "The fixed EDE shape is post hoc; standard 3pEDE still needs a genuine joint posterior/evidence calculation.",
+    "Therefore the replacement AIC values are diagnostics, not final discovery statistics."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "model": "ede",
+  "fixed_shape": {
+    "log10_zc": 3.549,
+    "theta_i": 2.708,
+    "n_axion": 3
+  },
+  "shoes_used": false,
+  "common_profiled_parameters": [
+    "H0",
+    "omega_b",
+    "omega_cdm",
+    "ln10_10_As",
+    "n_s",
+    "tau_reio"
+  ],
+  "extra_profiled_parameters": [
+    "f_ede"
+  ],
+  "tau_prior": {
+    "mean": 0.0566,
+    "sigma": 0.0058,
+    "source": "ACT DR6 primary paper arXiv:2503.14452v2 Sroll2-equivalent prior"
+  },
+  "optimizer": {
+    "method": "Nelder-Mead",
+    "success": false,
+    "message": "Maximum number of function evaluations has been exceeded.",
+    "nfev": 160,
+    "new_solver_evaluations": 61,
+    "xatol_scaled": 0.08,
+    "fatol_chi2": 0.05
+  },
+  "best": {
+    "model": "ede",
+    "parameters": {
+      "H0": 70.94910914503515,
+      "omega_b": 0.022660653204482975,
+      "omega_cdm": 0.12726068387366107,
+      "ln10_10_As": 3.0733629136686917,
+      "n_s": 0.9855016587346398,
+      "tau_reio": 0.059026418377543924,
+      "f_ede": 0.08955895338815237
+    },
+    "derived": {
+      "Omega_m": 0.29911050068856515,
+      "rd_mpc": 142.498255,
+      "H0_rd_km_s": 10110.124246972051,
+      "sigma8": 0.83414203524151,
+      "S8": 0.8329045026302219
+    },
+    "chi2": {
+      "act_primary": 157.80949301795576,
+      "actplanck_lensing": 21.159562445818857,
+      "lowz_delta": 1.7320244160705442,
+      "bbn": 0.7637272825777,
+      "tau_prior": 0.17501504586453331,
+      "total_offset": 181.6398222082874
+    },
+    "act_nuisance": {
+      "A_act": 1.0061483348492333,
+      "P_act": 1.0022351267310778
+    }
+  }
+}

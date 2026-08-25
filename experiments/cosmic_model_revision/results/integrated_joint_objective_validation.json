@@ -1,0 +1,112 @@
+{
+  "models": {
+    "lcdm": {
+      "model": "lcdm",
+      "actual_minus2_logposterior": 262.42109482463854,
+      "expected_split_minus2_logposterior": 262.40612109391805,
+      "difference": 0.01497373072049868,
+      "primary_components": {
+        "act_primary": 159.01504227910388,
+        "lowz_delta": 2.0992205669217583,
+        "bbn": 0.3313804902478954,
+        "tau_prior": 0.3445092512011787,
+        "total": 161.79015258747472,
+        "A_act": 1.009834296329004,
+        "P_act": 1.0018282523030282,
+        "Omega_m": 0.3018782263997735,
+        "rd_mpc": 147.55802874952354,
+        "H0_rd_km_s": 10080.237139522327
+      },
+      "expected_primary_without_lensing": 161.77472027671737,
+      "likelihood_loglikes": {
+        "unWISExLens_lklh.ThreeXTwoACTPlanck": -42.62801778947709,
+        "experiments.cosmic_model_revision.joint_primary_likelihood.JointPrimaryLite": -80.89507629373736
+      },
+      "logprior": -7.687453329104799,
+      "theory_parameters": {
+        "H0": 68.31371511904177,
+        "A_s": 2.1401774738241615e-09,
+        "n_s": 0.97987459143511,
+        "omega_b": 0.02249661111525022,
+        "omega_cdm": 0.11773863141938183,
+        "tau_reio": 0.060004304805743404,
+        "N_ur": 2.0328,
+        "N_ncdm": 1,
+        "m_ncdm": 0.06,
+        "T_ncdm": 0.71611,
+        "non_linear": "none",
+        "output": "lCl mPk tCl mTk pCl",
+        "YHe": 0.2454,
+        "recombination": "HyRec",
+        "l_max_scalars": 9000,
+        "lensing": "yes",
+        "z_pk": "3.2 3.10541 3.01295 2.92257 2.83423 2.74787 2.66347 2.58096 2.50031 2.42148 2.34442 2.2691 2.19547 2.12351 2.05316 1.9844 1.91718 1.85148 1.78726 1.72449 1.66313 1.60315 1.54452 1.48722 1.4312 1.37645 1.32293 1.27061 1.21947 1.16949 1.12063 1.07287 1.02618 0.980548 0.935943 0.892342 0.849724 0.808065 0.767344 0.727541 0.688634 0.650603 0.613429 0.577092 0.541573 0.506854 0.472917 0.439745 0.407319 0.375624 0.344643 0.314359 0.284758 0.255823 0.22754 0.199894 0.17287 0.146455 0.120635 0.0953966 0.0707265 0.046612 0.0230405 0",
+        "P_k_max_1/Mpc": 10.0
+      }
+    },
+    "ede": {
+      "model": "ede",
+      "actual_minus2_logposterior": 251.98821479947773,
+      "expected_split_minus2_logposterior": 251.99183371965435,
+      "difference": -0.003618920176620577,
+      "primary_components": {
+        "act_primary": 157.87941729478044,
+        "lowz_delta": 1.7183358046954709,
+        "bbn": 0.7427122255192997,
+        "tau_prior": 0.17199827803722542,
+        "total": 160.51246360303244,
+        "A_act": 1.006024363719765,
+        "P_act": 1.0022548695567763,
+        "Omega_m": 0.2990771298079385,
+        "rd_mpc": 142.51310548317525,
+        "H0_rd_km_s": 10110.637706959038
+      },
+      "expected_primary_without_lensing": 160.5152431891922,
+      "likelihood_loglikes": {
+        "unWISExLens_lklh.ThreeXTwoACTPlanck": -38.97191100191472,
+        "experiments.cosmic_model_revision.joint_primary_likelihood.JointPrimaryLite": -80.25623180151622
+      },
+      "logprior": -6.765964596307919,
+      "theory_parameters": {
+        "H0": 70.94531883702916,
+        "A_s": 2.1606028757811673e-09,
+        "n_s": 0.9855467367092708,
+        "omega_b": 0.02265399414365537,
+        "omega_cdm": 0.12723445970693772,
+        "tau_reio": 0.05900541515609515,
+        "N_ur": 2.0328,
+        "N_ncdm": 1,
+        "m_ncdm": 0.06,
+        "T_ncdm": 0.71611,
+        "non_linear": "none",
+        "output": "lCl mPk tCl mTk pCl",
+        "YHe": 0.2454,
+        "recombination": "HyRec",
+        "background_Nloga": 200000,
+        "scf_potential": "axion",
+        "n_axion": 3,
+        "log10_axion_ac": -3.549,
+        "fraction_axion_ac": 0.08955860167313587,
+        "scf_parameters": "2.708,0.0",
+        "scf_evolve_as_fluid": "no",
+        "scf_evolve_like_axionCAMB": "no",
+        "do_shooting": "yes",
+        "do_shooting_scf": "yes",
+        "scf_has_perturbations": "yes",
+        "attractor_ic_scf": "no",
+        "loop_over_background_for_closure_relation": "yes",
+        "include_scf_in_delta_m": "yes",
+        "include_scf_in_delta_cb": "yes",
+        "tol_shooting_deltax": 0.0001,
+        "tol_shooting_deltaF": 0.0001,
+        "l_max_scalars": 9000,
+        "lensing": "yes",
+        "z_pk": "3.2 3.10541 3.01295 2.92257 2.83423 2.74787 2.66347 2.58096 2.50031 2.42148 2.34442 2.2691 2.19547 2.12351 2.05316 1.9844 1.91718 1.85148 1.78726 1.72449 1.66313 1.60315 1.54452 1.48722 1.4312 1.37645 1.32293 1.27061 1.21947 1.16949 1.12063 1.07287 1.02618 0.980548 0.935943 0.892342 0.849724 0.808065 0.767344 0.727541 0.688634 0.650603 0.613429 0.577092 0.541573 0.506854 0.472917 0.439745 0.407319 0.375624 0.344643 0.314359 0.284758 0.255823 0.22754 0.199894 0.17287 0.146455 0.120635 0.0953966 0.0707265 0.046612 0.0230405 0",
+        "P_k_max_1/Mpc": 10.0
+      }
+    }
+  },
+  "maximum_absolute_split_vs_integrated_difference": 0.01497373072049868,
+  "tolerance": 0.02,
+  "pass": true
+}

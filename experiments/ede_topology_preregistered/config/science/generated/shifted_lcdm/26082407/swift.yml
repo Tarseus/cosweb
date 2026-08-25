@@ -1,0 +1,64 @@
+MetaData:
+  run_name: ede-topology-shifted_lcdm-seed-26082407
+
+InternalUnitSystem:
+  UnitMass_in_cgs:     1.98841e43
+  UnitLength_in_cgs:   3.08567758e24
+  UnitVelocity_in_cgs: 1e5
+  UnitCurrent_in_cgs:  1
+  UnitTemp_in_cgs:     1
+
+Cosmology:
+  h:             0.7219
+  a_begin:       0.01
+  a_end:         1.0
+  Omega_cdm:     0.2506
+  Omega_b:       0.04323217726628
+  Omega_lambda:  0.7048623425976572
+  T_nu_0:        1.9517578050
+  N_ur:          2.0328
+  N_nu:          1
+  M_nu_eV:       0.06
+  deg_nu:        1.0
+
+TimeIntegration:
+  dt_min: 1e-10
+  dt_max: 1e-2
+
+Gravity:
+  eta:                         0.025
+  MAC:                         adaptive
+  theta_cr:                    0.7
+  epsilon_fmm:                 0.001
+  use_tree_below_softening:    0
+  mesh_side_length:            128
+  comoving_DM_softening:       0.09375
+  max_physical_DM_softening:   0.0234375
+  comoving_nu_softening:       0.09375
+  max_physical_nu_softening:   0.0234375
+
+Snapshots:
+  basename:       snapshot
+  output_list_on: 1
+  output_list:    /data1/gushengda/cosweb/experiments/ede_topology_preregistered/config/science/output_redshifts.txt
+  compression:    4
+
+Statistics:
+  scale_factor_first: 0.01
+  delta_time:         1.05
+
+Restarts:
+  onexit:      1
+  stop_steps:  25
+  delta_hours: 4.0
+
+Neutrino:
+  use_model_none: 1
+
+Scheduler:
+  max_top_level_cells: 16
+  cell_split_size:     100
+
+InitialConditions:
+  file_name: /data1/gushengda/cosweb/experiments/ede_topology_preregistered/runs/science/shifted_lcdm/26082407/initial_conditions.hdf5
+  periodic:  1

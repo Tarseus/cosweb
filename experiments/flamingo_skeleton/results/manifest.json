@@ -1,0 +1,79 @@
+{
+  "generated_utc": "2026-08-23T05:13:58.484155+00:00",
+  "input_run_directory": "experiments/flamingo_l1_m10_z0_mpi/run_tmux",
+  "snapshots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "redshifts": [
+    5,
+    3,
+    2,
+    1,
+    0.5,
+    0
+  ],
+  "primary": {
+    "grid_size": 96,
+    "smoothing_cmpc": 2.5,
+    "persistence_cut_dex": 0.1,
+    "skeleton_smooth_iterations": 3
+  },
+  "robustness": {
+    "persistence_cuts_dex": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "z0_grids": [
+      64,
+      96,
+      128
+    ],
+    "z0_skeleton_smooth_iterations": [
+      0,
+      3,
+      6
+    ]
+  },
+  "distance_thresholds_cmpc": [
+    1.0,
+    2.0,
+    5.0
+  ],
+  "mass_bins_msun": [
+    [
+      1000000000000.0,
+      3000000000000.0,
+      "1e12-3e12"
+    ],
+    [
+      3000000000000.0,
+      10000000000000.0,
+      "3e12-1e13"
+    ],
+    [
+      10000000000000.0,
+      null,
+      ">=1e13"
+    ]
+  ],
+  "bootstrap_repetitions": 2000,
+  "random_catalogues": 100,
+  "seed": 20260823,
+  "disperse": {
+    "version": "0.9.25",
+    "commit": "cb8cb78412777a19fb82a4c7f3f8d4eb1eea55e7",
+    "repository": "https://github.com/thierry-sousbie/DisPerSE"
+  },
+  "swift": {
+    "release": "Flamingo release",
+    "commit": "c4a7bcc08833601ff9d249ee3a7fb1a017fe7eb3",
+    "repository": "https://github.com/SWIFTSIM/SWIFT"
+  },
+  "known_workaround": "Run each DisPerSE persistence cut independently because the 0.9.25 skeleton-dump loop reuses the outer threshold index."
+}

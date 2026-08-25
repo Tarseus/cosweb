@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-08-23T05:32:34.268695+00:00",
+  "method": "adjacent-snapshot FOF overlap using stable CDM ParticleIDs",
+  "main_progenitor_rule": "maximum shared CDM count; then maximum merit; then minimum group ID",
+  "merit": "N_shared^2 / (N_progenitor * N_descendant)",
+  "primary_reliability": {
+    "minimum_shared_cdm": 16,
+    "minimum_merit": 0.1,
+    "reciprocal_main": true,
+    "required_on_every_link_to_z0": true
+  },
+  "sensitivity_criteria": [
+    {
+      "name": "loose",
+      "minimum_shared_cdm": 8,
+      "minimum_merit": 0.05
+    },
+    {
+      "name": "primary",
+      "minimum_shared_cdm": 16,
+      "minimum_merit": 0.1
+    },
+    {
+      "name": "strict",
+      "minimum_shared_cdm": 32,
+      "minimum_merit": 0.2
+    }
+  ],
+  "snapshot_redshifts": {
+    "0": 5.000000000000002,
+    "1": 3.0000000000000027,
+    "2": 2.0000000000000013,
+    "3": 1.0000000000000004,
+    "4": 0.5000000000000004,
+    "5": 0.0
+  },
+  "environment_source": "experiments/flamingo_skeleton/results/halo_environment.csv",
+  "random_geometry_baseline": {
+    "catalogues": 100,
+    "fixed_uniform_points_per_catalogue": 1000,
+    "paired_across_redshifts": true
+  }
+}

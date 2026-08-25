@@ -1,0 +1,50 @@
+{
+  "axiclass_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+  "observed_h0_times_rd_km_s": 10096.010762626434,
+  "observed_h0_times_rd_sigma_km_s": 67.31325897097797,
+  "models": {
+    "lcdm": {
+      "h0": 67.4,
+      "omega_b": 0.02237,
+      "omega_cdm": 0.12,
+      "n_s": 0.9649,
+      "z_recombination_visibility_peak": 1088.78,
+      "z_drag": 1059.925,
+      "rd_mpc": 147.0937163607909,
+      "h0_times_rd_km_s": 9914.116482717307,
+      "h0rd_residual_sigma": -2.7022058163541134,
+      "tt_fractional_rms_l30_4000": 0.0,
+      "ee_fractional_rms_l30_4000": 0.0,
+      "pk_fractional_rms_k0p01_0p2": 0.0
+    },
+    "varying_me_direct": {
+      "h0": 67.4,
+      "omega_b": 0.02237,
+      "omega_cdm": 0.12,
+      "n_s": 0.9649,
+      "z_recombination_visibility_peak": 1097.735,
+      "z_drag": 1067.885,
+      "rd_mpc": 146.37709148788406,
+      "h0_times_rd_km_s": 9865.815966283386,
+      "h0rd_residual_sigma": -3.419754144459068,
+      "tt_fractional_rms_l30_4000": 0.025715406288711662,
+      "ee_fractional_rms_l30_4000": 0.040216348769971516,
+      "pk_fractional_rms_k0p01_0p2": 0.0015801998218169572
+    },
+    "varying_me_correlated": {
+      "h0": 68.49199999999999,
+      "omega_b": 0.0225513,
+      "omega_cdm": 0.121944,
+      "n_s": 0.96099,
+      "z_recombination_visibility_peak": 1097.735,
+      "z_drag": 1068.3825,
+      "rd_mpc": 145.6785379690601,
+      "h0_times_rd_km_s": 9977.814422576863,
+      "h0rd_residual_sigma": -1.7559146868900186,
+      "tt_fractional_rms_l30_4000": 0.0032051731962367456,
+      "ee_fractional_rms_l30_4000": 0.0061227539328173085,
+      "pk_fractional_rms_k0p01_0p2": 0.02867281762097991
+    }
+  },
+  "interpretation": "Spectral forward calculation only; residual spectra are not a CMB likelihood. The correlated varying-me point follows the published ACT+DESI degeneracy direction."
+}

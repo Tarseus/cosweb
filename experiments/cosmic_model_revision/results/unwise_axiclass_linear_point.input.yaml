@@ -1,0 +1,72 @@
+theory:
+  classy:
+    path: global
+    use_renames: true
+    extra_args:
+      N_ur: 2.0328
+      N_ncdm: 1
+      m_ncdm: 0.06
+      T_ncdm: 0.71611
+      non_linear: none
+  experiments.cosmic_model_revision.unwise_axiclass_adapter.AxiCLASSUnWISETheory:
+    data_base_path: /data1/gushengda/cosweb/repositories/unWISExLens_lklh/data/v1.0
+    use_linear_theory: true
+    use_cleft: false
+    use_free_cleft_model: false
+    Nz: 64
+likelihood:
+  unWISExLens_lklh.XCorrACTPlanck:
+    data_base_path: /data1/gushengda/cosweb/repositories/unWISExLens_lklh/data/v1.0
+    shift_cleft_b2: false
+    shift_cleft_bs: false
+params:
+  H0: 67
+  As: 2.15086031154146e-09
+  ns: 0.9665
+  omegabh2:
+    value: 0.02242
+    renames:
+    - ombh2
+  omegach2:
+    value: 0.11935351837638222
+    renames:
+    - omch2
+  b_Blue_ACT: 1.6
+  log10SN_Blue_ACT: -7.05
+  s_Blue_ACT: 0.455
+  Blue_ACT_pca_0: -0.5843837663087972
+  Blue_ACT_pca_1: -0.3985951242854526
+  Blue_ACT_pca_2: -0.14460224245714698
+  Blue_ACT_shift_cleft_cb2: 0.5551969885793376
+  Blue_ACT_shift_cleft_cbs: 0.16830370991953963
+  b_Green_ACT: 2.3
+  log10SN_Green_ACT: -6.79
+  s_Green_ACT: 0.653
+  Green_ACT_pca_0: -0.30320235632661185
+  Green_ACT_pca_1: -0.3042716635545827
+  Green_ACT_pca_2: -0.30615305724122277
+  Green_ACT_pca_3: -0.0945228819723003
+  Green_ACT_pca_4: -0.23779156954362762
+  Green_ACT_shift_cleft_cb2: 0.41552846311201563
+  Green_ACT_shift_cleft_cbs: 0.21990237272388719
+  b_Blue_Planck: 1.6
+  log10SN_Blue_Planck: -7.05
+  s_Blue_Planck: 0.455
+  Blue_Planck_pca_0: -0.5843837663087972
+  Blue_Planck_pca_1: -0.3985951242854526
+  Blue_Planck_pca_2: -0.14460224245714698
+  Blue_Planck_shift_cleft_cb2: 0.5551969885793376
+  Blue_Planck_shift_cleft_cbs: 0.16830370991953963
+  b_Green_Planck: 2.3
+  log10SN_Green_Planck: -6.79
+  s_Green_Planck: 0.653
+  Green_Planck_pca_0: -0.30320235632661185
+  Green_Planck_pca_1: -0.3042716635545827
+  Green_Planck_pca_2: -0.30615305724122277
+  Green_Planck_pca_3: -0.0945228819723003
+  Green_Planck_pca_4: -0.23779156954362762
+  Green_Planck_shift_cleft_cb2: 0.41552846311201563
+  Green_Planck_shift_cleft_cbs: 0.21990237272388719
+sampler:
+  evaluate: null
+output: unwise_axiclass_linear_point

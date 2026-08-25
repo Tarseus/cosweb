@@ -1,0 +1,94 @@
+
+ The unigrid version of MUSIC-2         .8888b                   dP  a88888b. 
+                                        88   "                   88 d8'   `88 
+  88d8b.d8b. .d8888b. 88d888b. .d8888b. 88aaa  .d8888b. 88d888b. 88 88        
+  88'`88'`88 88'  `88 88'  `88 88'  `88 88     88'  `88 88'  `88 88 88        
+  88  88  88 88.  .88 88    88 88.  .88 88     88.  .88 88    88 88 Y8.   .88 
+  dP  dP  dP `88888P' dP    dP `88888P' dP     `88888P' dP    dP dP  Y88888P' 
+
+Version: git rev.: N/A, tag: N/A, branch: N/A
+This Release build was compiled at 09:31:21 on Aug 24 2026
+Compiled with GNU C++ version 16.1.0
+───────────────────────────────────────────────────────────────────────────────
+Compile time options : 
+                       Precision : double
+                    Convolutions : Orszag3/2
+                             PLT : PLT corr. off
+───────────────────────────────────────────────────────────────────────────────
+                         argv[1] : experiments/ede_topology_preregistered/config/lcdm/smoke.conf
+                 config_basename : smoke_
+                        log file : smoke_log.txt
+───────────────────────────────────────────────────────────────────────────────
+CPU vendor string                : Intel(R) Xeon(R) Platinum 8280 CPU @ 2.70GHz
+Available HW threads / task      : 224 (16 used)
+Total system memory (phys)       : 515574 Mb
+Used system memory (phys)        : Max: 237170 Mb, Min: 237170 Mb
+Available system memory (phys)   : Max: 278404 Mb, Min: 278404 Mb
+MPI is enabled                   : no
+MPI supports multi-threading     : no
+OS/Kernel version                : Linux version 5.15 build 179
+FFTW version                     : fftw-3.3.11-sse2-avx
+FFTW supports multi-threading    : yes
+FFTW mode                        : FFTW_ESTIMATE
+───────────────────────────────────────────────────────────────────────────────
+✦ Initializing plugins
+───────────────────────────────────────────────────────────────────────────────
+Random number generator plugin   : NGENIC
+───────────────────────────────────────────────────────────────────────────────
+Cosmological parameters are: 
+ h        = 0.6821          A_s      = 2.216e-09       n_s     = 0.9686          
+ Omega_c  = 0.253           Omega_b  = 0.04836         Omega_m = 0.302745        
+ Omega_r  = 7.76895e-05     Omega_nu = 0.00138458      ∑m_nu   = 0.06eV
+ Omega_DE = 0.697178        w_0      = -1              w_a     = 0               
+Warning :  Radiation enabled, using Omega_r=7.76895e-05 internally for backscaling.
+Warning :  Make sure your sim code supports this, otherwise set [cosmology] / ZeroRadiation=true.
+Linear growth factors: D+_target = 1, D+_start = 0.0130249
+───────────────────────────────────────────────────────────────────────────────
+Transfer function plugin         : CLASS
+CLASS: Version: git rev.: ae9609e, tag: N/A, branch: HEAD
+CLASS: Using A_s=2.216e-09 to normalise the transfer function.
+Computing transfer function via ClassEngine...
+CLASS took 5.52425 s.
+CLASS is set to use for the 'total' transfer function: matter
+CLASS table contains k = 1.03206e-05 to 20.1236 h Mpc-1.
+Measured sigma_8 for given PS normalisation is 0.826347
+TF supports distinct CDM+baryons : yes
+TF minimum wave number           : 1.03206e-05 h/Mpc
+TF maximum wave number           : 20.1236 h/Mpc
+───────────────────────────────────────────────────────────────────────────────
+Output plugin                    : SWIFT
+Using sc lattice for particle load.
+Fixing of complex mode amplitudes is disabled
+Inversion of the phase field is disabled
+Baryon ICs are disabled
+Baryon linear relative velocity mode is disabled
+Wrote power spectrum at a=0.01 to file 'smoke_input_powerspec.txt'
+Wrote input transfer functions at a=0.01 to file 'smoke_input_transfer.txt'
+                                               mem high:      109 MBytes / task
+───────────────────────────────────────────────────────────────────────────────
+✦ Generating white noise field
+───────────────────────────────────────────────────────────────────────────────
+
+✦ Generating LPT fields
+
+▸ Computing phi(1) term........................................................
+                                                               took : 0.00147686s
+▸ Computing phi(2) term........................................................
+                                                               took : 0.269969s
+───────────────────────────────────────────────────────────────────────────────
+
+✦ Computing ICs for species ⚛ Dark matter
+
+Created Particles [0] : 32768
+Created empty arrays for PartType1 into file /data1/gushengda/cosweb/experiments/ede_topology_preregistered/runs/smoke/lcdm_ic.hdf5.
+Rank 0 wrote its PartType1 data to the IC file.
+───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────────────────
+✦ Finalizing
+Done writing SWIFT IC file to /data1/gushengda/cosweb/experiments/ede_topology_preregistered/runs/smoke/lcdm_ic.hdf5
+Note that the IC file does not contain any h-factors nor any extra sqrt(a)-factors for the velocities
+The SWIFT parameters 'InitialConditions:cleanup_h_factors' and 'InitialConditions:cleanup_velocity_factors' should hence *NOT* be set!
+───────────────────────────────────────────────────────────────────────────────
+Peak memory usage was 123 MBytes / task
+Done. Have a nice day!
+

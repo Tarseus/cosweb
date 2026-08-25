@@ -1,0 +1,2163 @@
+<?xml version="1.0" ?> 
+<!DOCTYPE Xdmf SYSTEM "Xdmf.dtd" []> 
+<Xdmf xmlns:xi="http://www.w3.org/2003/XInclude" Version="2.1">
+<Domain>
+<Grid Name="TimeSeries" GridType="Collection" CollectionType="Temporal">
+
+
+<!-- XMF description for file: ./flamingo_0000/flamingo_0000.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.001199"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="728984"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="728984 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Char" Precision="1" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728984" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728984 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="12"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="12 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="12 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="12 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="12 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Char" Precision="1" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="12 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="12" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="4"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="4 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="4 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="4 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Char" Precision="1" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="4" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0000/flamingo_0000.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0000, time=0.001199 -->
+
+
+<!-- XMF description for file: ./flamingo_0001/flamingo_0001.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.002196"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="728310"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="728310 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Char" Precision="1" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="728310" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="728310 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="532"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="532 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="532 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="532 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="532 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Char" Precision="1" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="532 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="532" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="157"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="157 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="157 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="157 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Char" Precision="1" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="157" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0001/flamingo_0001.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0001, time=0.002196 -->
+
+
+<!-- XMF description for file: ./flamingo_0002/flamingo_0002.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.003356"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="725195"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="725195 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Char" Precision="1" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="725195" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="725195 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="3264"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="3264 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="3264 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="3264 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="3264 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Char" Precision="1" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="3264 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="3264" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="531"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="531 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="531 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="531 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Char" Precision="1" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="531" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0002/flamingo_0002.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0002, time=0.003356 -->
+
+
+<!-- XMF description for file: ./flamingo_0003/flamingo_0003.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.005989"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="717135"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="717135 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Char" Precision="1" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="717135" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="717135 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="10699"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="10699 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="10699 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="10699 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="10699 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Char" Precision="1" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="10699 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="10699" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="1050"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="1050 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1050 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1050 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Char" Precision="1" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1050" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0003/flamingo_0003.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0003, time=0.005989 -->
+
+
+<!-- XMF description for file: ./flamingo_0004/flamingo_0004.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.008785"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="711931"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="711931 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Char" Precision="1" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="711931" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="711931 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="15497"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="15497 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="15497 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="15497 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="15497 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Char" Precision="1" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="15497 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="15497" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="1343"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="1343 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1343 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1343 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Char" Precision="1" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1343" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0004/flamingo_0004.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0004, time=0.008785 -->
+
+
+<!-- XMF description for file: ./flamingo_0005/flamingo_0005.hdf5 -->
+<Grid GridType="Collection" CollectionType="Spatial">
+<Time Type="Single" Value="0.014074"/>
+
+<Grid Name="Gas" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="707901"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="707901 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Gas, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Masses</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Densities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Densities</DataItem>
+</Attribute>
+<Attribute Name="Pressures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Pressures</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Potentials</DataItem>
+</Attribute>
+<Attribute Name="Softenings" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Softenings</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Char" Precision="1" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="Temperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/Temperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SubgridTemperatures</DataItem>
+</Attribute>
+<Attribute Name="SubgridPhysicalDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SubgridPhysicalDensities</DataItem>
+</Attribute>
+<Attribute Name="SpeciesFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/SpeciesFractions</DataItem>
+</Attribute>
+<Attribute Name="AtomicHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/AtomicHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="MolecularHydrogenMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MolecularHydrogenMasses</DataItem>
+</Attribute>
+<Attribute Name="ElectronNumberDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/ElectronNumberDensities</DataItem>
+</Attribute>
+<Attribute Name="ComptonYParameters" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/ComptonYParameters</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/FOFGroupIDs</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatures" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MaximalTemperatures</DataItem>
+</Attribute>
+<Attribute Name="MaximalTemperatureScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/MaximalTemperatureScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="StarFormationRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="707901" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/StarFormationRates</DataItem>
+</Attribute>
+<Attribute Name="XrayPhotonLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/XrayPhotonLuminosities</DataItem>
+</Attribute>
+<Attribute Name="XrayLuminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="707901 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType0/XrayLuminosities</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Gas -->
+
+<Grid Name="DM" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="729000"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="729000 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for DM, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="729000 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/Potentials</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="729000" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType1/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=DM -->
+
+<Grid Name="Stars" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="19109"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="19109 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Stars, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="19109 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="19109 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="InitialMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/InitialMasses</DataItem>
+</Attribute>
+<Attribute Name="BirthScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/BirthScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="BirthDensities" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/BirthDensities</DataItem>
+</Attribute>
+<Attribute Name="Luminosities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="19109 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Luminosities</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Char" Precision="1" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="SmoothedElementMassFractions" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="19109 9" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SmoothedElementMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="SmoothedMetalMassFractions" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SmoothedMetalMassFractions</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MetalMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MetalMassFractionsFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassFractionsFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/MetalMassFractionsFromSNII</DataItem>
+</Attribute>
+<Attribute Name="IronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/IronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="SmoothedIronMassFractionsFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/SmoothedIronMassFractionsFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="19109" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType4/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Stars -->
+
+<Grid Name="BH" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="1516"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="1516 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for BH, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1516 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="1516 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/Velocities</DataItem>
+</Attribute>
+<Attribute Name="DynamicalMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/DynamicalMasses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SmoothingLengths" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/SmoothingLengths</DataItem>
+</Attribute>
+<Attribute Name="SubgridMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/SubgridMasses</DataItem>
+</Attribute>
+<Attribute Name="FormationScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/FormationScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="AccretionRates" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/AccretionRates</DataItem>
+</Attribute>
+<Attribute Name="TotalAccretedMasses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/TotalAccretedMasses</DataItem>
+</Attribute>
+<Attribute Name="NumberOfMergers" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/NumberOfMergers</DataItem>
+</Attribute>
+<Attribute Name="LastHighEddingtonFractionScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/LastHighEddingtonFractionScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMinorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/LastMinorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="LastMajorMergerScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/LastMajorMergerScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="NumberOfHeatingEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/NumberOfHeatingEvents</DataItem>
+</Attribute>
+<Attribute Name="NumberOfAGNEvents" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/NumberOfAGNEvents</DataItem>
+</Attribute>
+<Attribute Name="LastAGNFeedbackScaleFactors" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/LastAGNFeedbackScaleFactors</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/Potentials</DataItem>
+</Attribute>
+<Attribute Name="ProgenitorParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/ProgenitorParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="SplitCounts" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Char" Precision="1" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/SplitCounts</DataItem>
+</Attribute>
+<Attribute Name="SplitTrees" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/SplitTrees</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MetalMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromSNII" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MetalMassesFromSNII</DataItem>
+</Attribute>
+<Attribute Name="MetalMassesFromAGB" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/MetalMassesFromAGB</DataItem>
+</Attribute>
+<Attribute Name="IronMassesFromSNIa" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/IronMassesFromSNIa</DataItem>
+</Attribute>
+<Attribute Name="FOFGroupIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="1516" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType5/FOFGroupIDs</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=BH -->
+
+<Grid Name="Neutrino" GridType="Uniform">
+<Topology TopologyType="Polyvertex" Dimensions="373248"/>
+<Geometry GeometryType="XYZ">
+<DataItem Dimensions="373248 3" NumberType="Double" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Coordinates</DataItem>
+</Geometry>
+ <!-- Done geometry for Neutrino, start of particle fields list -->
+<Attribute Name="Coordinates" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Coordinates</DataItem>
+</Attribute>
+<Attribute Name="Velocities" AttributeType="Vector" Center="Node">
+<DataItem Dimensions="373248 3" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Velocities</DataItem>
+</Attribute>
+<Attribute Name="Masses" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Masses</DataItem>
+</Attribute>
+<Attribute Name="ParticleIDs" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Int" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/ParticleIDs</DataItem>
+</Attribute>
+<Attribute Name="Potentials" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Potentials</DataItem>
+</Attribute>
+<Attribute Name="SampledSpeeds" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="4" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/SampledSpeeds</DataItem>
+</Attribute>
+<Attribute Name="Weights" AttributeType="Scalar" Center="Node">
+<DataItem Dimensions="373248" NumberType="Float" Precision="8" Format="HDF">flamingo_0005/flamingo_0005.hdf5:/PartType6/Weights</DataItem>
+</Attribute>
+</Grid> <!-- End of meta-data for parttype=Neutrino -->
+
+</Grid> <!-- End of meta-data for output=0005, time=0.014074 -->
+
+</Grid> <!-- timeSeries -->
+</Domain>
+</Xdmf>

@@ -1,0 +1,188 @@
+{
+  "release": "DESI DR2 BAO cosmology results v1.0",
+  "paper": "DESI Collaboration, arXiv:2503.14738",
+  "downloaded_at_utc": "2026-08-19T08:13:11.274494+00:00",
+  "proxy_used": true,
+  "files": [
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.1.txt",
+      "size": 19346836
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.2.txt",
+      "size": 19727892
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.3.txt",
+      "size": 20007272
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.4.txt",
+      "size": 19485152
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.input.yaml",
+      "size": 4016
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.updated.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.updated.yaml",
+      "size": 9594
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.margestats",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/cobaya/chain.margestats",
+      "size": 4736
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/iminuit/base/bestfit.minimum.txt",
+      "size": 1768
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base_w_wa/desi-bao-all_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/cmb/iminuit/base_w_wa/bestfit.minimum.txt",
+      "size": 1832
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.1.txt",
+      "size": 24049386
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.2.txt",
+      "size": 24118074
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.3.txt",
+      "size": 23704992
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.4.txt",
+      "size": 24407136
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.input.yaml",
+      "size": 4053
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.updated.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.updated.yaml",
+      "size": 9941
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.margestats",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/cobaya/chain.margestats",
+      "size": 4745
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/iminuit/base/bestfit.minimum.txt",
+      "size": 1844
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base_w_wa/desi-bao-all_pantheonplus_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/pantheonplus/iminuit/base_w_wa/bestfit.minimum.txt",
+      "size": 1908
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.1.txt",
+      "size": 25731564
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.2.txt",
+      "size": 26142996
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.3.txt",
+      "size": 25179828
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.4.txt",
+      "size": 26019756
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.input.yaml",
+      "size": 4041
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.updated.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.updated.yaml",
+      "size": 9920
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.margestats",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/cobaya/chain.margestats",
+      "size": 4736
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/iminuit/base/bestfit.minimum.txt",
+      "size": 1832
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base_w_wa/desi-bao-all_union3_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/union3/iminuit/base_w_wa/bestfit.minimum.txt",
+      "size": 1896
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.1.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.1.txt",
+      "size": 14457000
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.2.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.2.txt",
+      "size": 14562228
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.3.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.3.txt",
+      "size": 14544216
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.4.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.4.txt",
+      "size": 14427612
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.input.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.input.yaml",
+      "size": 4041
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.updated.yaml",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.updated.yaml",
+      "size": 9915
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/cobaya/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/chain.margestats",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/cobaya/chain.margestats",
+      "size": 4736
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/iminuit/base/bestfit.minimum.txt",
+      "size": 1832
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/iminuit/base_w_wa/desi-bao-all_desy5sn_planck2018-lowl-TT-clik_planck2018-lowl-EE-clik_planck-NPIPE-highl-CamSpec-TTTEEE_planck-act-dr6-lensing/bestfit.minimum.txt",
+      "path": "/data1/gushengda/cosweb/desi_dark_energy/data/official/desy5/iminuit/base_w_wa/bestfit.minimum.txt",
+      "size": 1896
+    }
+  ]
+}

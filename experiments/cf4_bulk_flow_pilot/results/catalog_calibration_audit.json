@@ -1,0 +1,36 @@
+{
+  "SDSS": {
+    "n": 34045,
+    "n_with_distinct_group_velocity": 23943,
+    "median_cf4_minus_individual_km_s": 0.0031094240002857987,
+    "mad_cf4_minus_individual_km_s": 0.24920700999791734,
+    "p95_abs_cf4_minus_individual_km_s": 0.47481994879999545,
+    "max_abs_cf4_minus_individual_km_s": 364.02961978400026,
+    "fraction_within_10_km_s_of_individual": 0.9997650168894111,
+    "fraction_within_100_km_s_of_individual": 0.9999706271111763,
+    "fraction_group_closer_among_grouped": 0.0008770830722967047,
+    "individual_residual_dipole_km_s": {
+      "x": -0.07777085405378918,
+      "y": -0.0089855768216148,
+      "z": -0.007971943653693195,
+      "amplitude": 0.07869306333273968
+    }
+  },
+  "6dFGS": {
+    "n": 7097,
+    "n_with_distinct_group_velocity": 2224,
+    "median_cf4_minus_individual_km_s": 0.0,
+    "mad_cf4_minus_individual_km_s": 0.0,
+    "p95_abs_cf4_minus_individual_km_s": 0.0,
+    "max_abs_cf4_minus_individual_km_s": 1920.0,
+    "fraction_within_10_km_s_of_individual": 0.9750598844582218,
+    "fraction_within_100_km_s_of_individual": 0.99577286177258,
+    "fraction_group_closer_among_grouped": 0.0022482014388489208,
+    "individual_residual_dipole_km_s": {
+      "x": 1.2288919997931418,
+      "y": -0.6053930761708776,
+      "z": 0.24069862781781812,
+      "amplitude": 1.390903358707788
+    }
+  }
+}

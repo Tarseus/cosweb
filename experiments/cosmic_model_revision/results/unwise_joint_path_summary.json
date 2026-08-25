@@ -1,0 +1,214 @@
+{
+  "question": "Does the overlap-safe combined likelihood prefer a continuous non-zero EDE direction, and is its minimum bounded?",
+  "provenance": {
+    "AxiCLASS_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+    "unWISExLens_lklh_commit": "6302c30d9e70f8e4ff2d4a84a9977b4471705179",
+    "unWISExLens_lklh_version": "1.0.2",
+    "unWISE_data_version": "1.0",
+    "joint_likelihood": "ThreeXTwoACTPlanck",
+    "joint_covariance_contents": "ACT+Planck lensing auto, four lensing-galaxy cross-correlations, and four galaxy auto-correlations",
+    "nuisance_parameters_profiled_per_point": 28,
+    "galaxy_projection": "linear theory, ell_gg=100..402, ell_kg=51..402, Nz=64"
+  },
+  "path_definition": {
+    "lambda_0": "independently profiled LCDM primary-data optimum",
+    "lambda_1": "independently profiled fixed-shape 1pEDE primary-data optimum",
+    "common_parameters": "linearly interpolated",
+    "f_ede": "lambda times f_EDE at lambda=1",
+    "SH0ES_used": false
+  },
+  "points": [
+    {
+      "path_lambda": 0.0,
+      "f_ede": 0.0,
+      "H0": 68.31371511904177,
+      "S8": 0.8175771755795036,
+      "primary_without_overlapping_lensing": 161.77472027671737,
+      "joint_three_x_two_data_chi2": 85.2564941589911,
+      "joint_three_x_two_minus2_logposterior": 100.6314008172007,
+      "combined_data_chi2": 247.03121443570848,
+      "combined_profile_objective": 262.40612109391805,
+      "optimizer_success": true,
+      "optimizer_nfev": 5887,
+      "optimizer_projected_gradient_max": 0.00030340174832926007,
+      "delta_profile_objective_vs_lcdm": 0.0,
+      "delta_data_chi2_vs_lcdm": 0.0
+    },
+    {
+      "path_lambda": 0.25,
+      "f_ede": 0.022389650418283967,
+      "H0": 68.97161604853862,
+      "S8": 0.8221586064187384,
+      "primary_without_overlapping_lensing": 162.31589375433742,
+      "joint_three_x_two_data_chi2": 82.89250621800687,
+      "joint_three_x_two_minus2_logposterior": 97.72269491911834,
+      "combined_data_chi2": 245.2083999723443,
+      "combined_profile_objective": 260.03858867345576,
+      "optimizer_success": true,
+      "optimizer_nfev": 2581,
+      "optimizer_projected_gradient_max": 0.00021600499167235326,
+      "delta_profile_objective_vs_lcdm": -2.3675324204622825,
+      "delta_data_chi2_vs_lcdm": -1.8228144633641818
+    },
+    {
+      "path_lambda": 0.5,
+      "f_ede": 0.044779300836567934,
+      "H0": 69.62951697803547,
+      "S8": 0.8262196339088951,
+      "primary_without_overlapping_lensing": 162.97259544699733,
+      "joint_three_x_two_data_chi2": 80.9257018842904,
+      "joint_three_x_two_minus2_logposterior": 95.27141433259715,
+      "combined_data_chi2": 243.89829733128772,
+      "combined_profile_objective": 258.2440097795945,
+      "optimizer_success": true,
+      "optimizer_nfev": 3103,
+      "optimizer_projected_gradient_max": 0.0004803268893766803,
+      "delta_profile_objective_vs_lcdm": -4.1621113143235675,
+      "delta_data_chi2_vs_lcdm": -3.1329171044207555
+    },
+    {
+      "path_lambda": 0.75,
+      "f_ede": 0.0671689512548519,
+      "H0": 70.28741790753232,
+      "S8": 0.82971805509764,
+      "primary_without_overlapping_lensing": 161.9753207936911,
+      "joint_three_x_two_data_chi2": 79.29793693824637,
+      "joint_three_x_two_minus2_logposterior": 93.21293515460059,
+      "combined_data_chi2": 241.27325773193746,
+      "combined_profile_objective": 255.1882559482917,
+      "optimizer_success": true,
+      "optimizer_nfev": 2755,
+      "optimizer_projected_gradient_max": 0.0007545963853817078,
+      "delta_profile_objective_vs_lcdm": -7.217865145626348,
+      "delta_data_chi2_vs_lcdm": -5.757956703771015
+    },
+    {
+      "path_lambda": 0.9,
+      "f_ede": 0.08060274150582228,
+      "H0": 70.68215846523043,
+      "S8": 0.8315482260923794,
+      "primary_without_overlapping_lensing": 160.952491992783,
+      "joint_three_x_two_data_chi2": 78.45673881921164,
+      "joint_three_x_two_minus2_logposterior": 92.13644921213789,
+      "combined_data_chi2": 239.40923081199463,
+      "combined_profile_objective": 253.0889412049209,
+      "optimizer_success": true,
+      "optimizer_nfev": 2291,
+      "optimizer_projected_gradient_max": 0.0008974154752703361,
+      "delta_profile_objective_vs_lcdm": -9.317179888997146,
+      "delta_data_chi2_vs_lcdm": -7.621983623713845
+    },
+    {
+      "path_lambda": 1.0,
+      "f_ede": 0.08955860167313587,
+      "H0": 70.94531883702916,
+      "S8": 0.8326545747337275,
+      "primary_without_overlapping_lensing": 160.5152431891922,
+      "joint_three_x_two_data_chi2": 77.94466133784631,
+      "joint_three_x_two_minus2_logposterior": 91.47659053046215,
+      "combined_data_chi2": 238.45990452703853,
+      "combined_profile_objective": 251.99183371965435,
+      "optimizer_success": true,
+      "optimizer_nfev": 6177,
+      "optimizer_projected_gradient_max": 0.0003737454792065358,
+      "delta_profile_objective_vs_lcdm": -10.414287374263694,
+      "delta_data_chi2_vs_lcdm": -8.571309908669946
+    },
+    {
+      "path_lambda": 1.1,
+      "f_ede": 0.09851446184044946,
+      "H0": 71.2084792088279,
+      "S8": 0.8336698844831133,
+      "primary_without_overlapping_lensing": 161.19915696222043,
+      "joint_three_x_two_data_chi2": 77.46791214155039,
+      "joint_three_x_two_minus2_logposterior": 90.85887093292953,
+      "combined_data_chi2": 238.6670691037708,
+      "combined_profile_objective": 252.05802789514996,
+      "optimizer_success": true,
+      "optimizer_nfev": 2697,
+      "optimizer_projected_gradient_max": 0.00030411229090712894,
+      "delta_profile_objective_vs_lcdm": -10.348093198768083,
+      "delta_data_chi2_vs_lcdm": -8.364145331937664
+    },
+    {
+      "path_lambda": 1.25,
+      "f_ede": 0.11194825209141984,
+      "H0": 71.60321976652601,
+      "S8": 0.8350181167919262,
+      "primary_without_overlapping_lensing": 164.52751399958538,
+      "joint_three_x_two_data_chi2": 76.8159698199296,
+      "joint_three_x_two_minus2_logposterior": 90.0065844467814,
+      "combined_data_chi2": 241.34348381951497,
+      "combined_profile_objective": 254.53409844636678,
+      "optimizer_success": true,
+      "optimizer_nfev": 3306,
+      "optimizer_projected_gradient_max": 0.000598987526145414,
+      "delta_profile_objective_vs_lcdm": -7.872022647551262,
+      "delta_data_chi2_vs_lcdm": -5.687730616193505
+    }
+  ],
+  "sampled_minimum": {
+    "path_lambda": 1.0,
+    "f_ede": 0.08955860167313587,
+    "H0": 70.94531883702916,
+    "S8": 0.8326545747337275,
+    "primary_without_overlapping_lensing": 160.5152431891922,
+    "joint_three_x_two_data_chi2": 77.94466133784631,
+    "joint_three_x_two_minus2_logposterior": 91.47659053046215,
+    "combined_data_chi2": 238.45990452703853,
+    "combined_profile_objective": 251.99183371965435,
+    "optimizer_success": true,
+    "optimizer_nfev": 6177,
+    "optimizer_projected_gradient_max": 0.0003737454792065358,
+    "delta_profile_objective_vs_lcdm": -10.414287374263694,
+    "delta_data_chi2_vs_lcdm": -8.571309908669946
+  },
+  "local_quadratic_profile": {
+    "fit_points_lambda": [
+      0.75,
+      0.9,
+      1.0,
+      1.1,
+      1.25
+    ],
+    "coefficients_a_b_c": [
+      44.686351004526536,
+      -91.21153446738646,
+      298.60151072660545
+    ],
+    "fit_max_absolute_residual": 0.38186718529675545,
+    "fit_rms_residual": 0.23125334279703005,
+    "best_lambda": 1.020574878201032,
+    "delta_objective_at_fitted_vertex_vs_lcdm": -10.348710707103663,
+    "delta_objective_lambda_1p25_vs_lambda_1": 2.542264726712432,
+    "path_conditional_delta_objective_1sigma_lambda": 0.14959344157105484,
+    "path_conditional_f_ede": {
+      "best": 0.09140125899441538,
+      "delta_objective_1sigma": 0.013397379446575625
+    },
+    "path_conditional_H0_km_s_Mpc": {
+      "best": 70.99946376300014,
+      "delta_objective_1sigma": 0.3936706570249171
+    }
+  },
+  "information_criterion_diagnostics": {
+    "basis": "best directly evaluated path point",
+    "delta_AIC_fixed_shape_1pEDE_one_extra_parameter": -8.414287374263694,
+    "delta_AIC_standard_3pEDE_three_extra_parameters": -4.414287374263694,
+    "formal_model_selection": false
+  },
+  "decision": {
+    "nonzero_EDE_direction": "passes",
+    "bounded_minimum_on_tested_path": true,
+    "late_dark_drag_gate": "closed",
+    "best_current_model": "no-drag fixed-shape axion EDE near f_EDE=0.09",
+    "claim": "The overlap-safe public-data objective has a continuous, bounded preference for the no-drag EDE direction on the tested primary-data degeneracy path."
+  },
+  "limits": [
+    "This is a one-dimensional conditional path, not a full re-profile over all common cosmological parameters.",
+    "The fixed EDE shape was selected before this scan; a standard 3pEDE posterior must vary z_c and theta_i.",
+    "The galaxy projections use the validated conservative linear-only scale cuts.",
+    "The local Delta-objective=1 widths are path-conditional diagnostics, not marginalized credible intervals.",
+    "The AIC values are diagnostics until the full joint cosmological fit is completed."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "parameters": {
+    "n": 128,
+    "steps": 160,
+    "dt": 0.05,
+    "seed": 20210818,
+    "amplitude": 0.05,
+    "out": "outputs/formal"
+  },
+  "uniform_initial_rms": 0.0,
+  "uniform_final_rms": 0.0,
+  "perturbed_initial_rms": 0.038565249118889186,
+  "perturbed_final_rms": 3.3885371489801894,
+  "particle_count": 16384,
+  "mass_sum_each_snapshot": 16384.0,
+  "elapsed_seconds": 4.391971028991975
+}

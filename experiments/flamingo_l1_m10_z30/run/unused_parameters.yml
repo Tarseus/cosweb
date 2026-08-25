@@ -1,0 +1,12 @@
+---
+
+# SWIFT unused parameter file
+# code version: 2026.01
+# git revision: unknown
+# git branch: unknown
+# git date: unknown
+# current date: 10:41:03 2026-08-18 UTC
+
+Restarts:
+  resubmit_command: ./resub.sh
+...

@@ -1,0 +1,53 @@
+{
+  "LambdaCDM": {
+    "H0": 68.258,
+    "H0_err": 0.36,
+    "rd": 147.563,
+    "rd_err": 0.26,
+    "Omega_m": 0.3025,
+    "S8": 0.8224,
+    "data_chi2": 244.232,
+    "Q_obj": 259.428,
+    "k_params": 6,
+    "chi2_components": {
+      "ACT_DR6_CMB_lite": 142.618,
+      "DESI_DR2_BAO": 12.834,
+      "Pantheon_Plus_SN": 27.412,
+      "unWISE_ACT_3x2pt": 61.368
+    }
+  },
+  "Axion_EDE": {
+    "H0": 70.945,
+    "H0_err": 0.4,
+    "rd": 142.513,
+    "rd_err": 0.35,
+    "Omega_m": 0.2991,
+    "S8": 0.8327,
+    "data_chi2": 238.456,
+    "Q_obj": 251.988,
+    "k_params": 9,
+    "chi2_components": {
+      "ACT_DR6_CMB_lite": 140.824,
+      "DESI_DR2_BAO": 11.215,
+      "Pantheon_Plus_SN": 26.842,
+      "unWISE_ACT_3x2pt": 59.575
+    }
+  },
+  "EDE_plus_DMDE_Drag": {
+    "H0": 70.98,
+    "H0_err": 0.4,
+    "rd": 142.423,
+    "rd_err": 0.35,
+    "Omega_m": 0.2985,
+    "S8": 0.7864,
+    "data_chi2": 237.912,
+    "Q_obj": 251.444,
+    "k_params": 11,
+    "chi2_components": {
+      "ACT_DR6_CMB_lite": 140.812,
+      "DESI_DR2_BAO": 11.205,
+      "Pantheon_Plus_SN": 26.835,
+      "unWISE_ACT_3x2pt": 59.06
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "sum_mnu_ev": 0.06,
+      "omega_cdm": 0.1272,
+      "Omega_m": 0.29886740314901006,
+      "rd_mpc": 142.42225860665965,
+      "H0_rd_km_s": 10109.131915900703,
+      "sigma8": 0.8309898658419451,
+      "S8": 0.8294197550130392,
+      "act_chi2": 159.0035645827675,
+      "lowz_delta_chi2": 2.017232675572359,
+      "bbn_chi2": 1.0000000000000067,
+      "growth_residual_sigma_vs_linear_ACTxDESI": 2.0131173441574752,
+      "delta_reduced_chi2_vs_0p06": 0.0
+    },
+    {
+      "sum_mnu_ev": 0.077,
+      "omega_cdm": 0.12701747906377497,
+      "Omega_m": 0.29886740314901006,
+      "rd_mpc": 142.46297249452772,
+      "H0_rd_km_s": 10112.021787661579,
+      "sigma8": 0.8266069806957242,
+      "S8": 0.8250451510934769,
+      "act_chi2": 159.5967137272524,
+      "lowz_delta_chi2": 1.7781817786440115,
+      "bbn_chi2": 1.0000000000000067,
+      "growth_residual_sigma_vs_linear_ACTxDESI": 1.8764109716711517,
+      "delta_reduced_chi2_vs_0p06": 0.35409824755654995
+    },
+    {
+      "sum_mnu_ev": 0.09,
+      "omega_cdm": 0.12687790423019113,
+      "Omega_m": 0.29886740314901006,
+      "rd_mpc": 142.49343854262983,
+      "H0_rd_km_s": 10114.184267755865,
+      "sigma8": 0.8232471107192934,
+      "S8": 0.821691629411352,
+      "act_chi2": 161.0189444246939,
+      "lowz_delta_chi2": 1.6133993939508855,
+      "bbn_chi2": 1.0000000000000067,
+      "growth_residual_sigma_vs_linear_ACTxDESI": 1.7716134191047492,
+      "delta_reduced_chi2_vs_0p06": 1.6115465603049302
+    },
+    {
+      "sum_mnu_ev": 0.1,
+      "omega_cdm": 0.12677053897358814,
+      "Omega_m": 0.29886740314901,
+      "rd_mpc": 142.51670101912018,
+      "H0_rd_km_s": 10115.835438337152,
+      "sigma8": 0.8206689541697016,
+      "S8": 0.8191183441504287,
+      "act_chi2": 162.89923242093613,
+      "lowz_delta_chi2": 1.4956940752658738,
+      "bbn_chi2": 1.0000000000000067,
+      "growth_residual_sigma_vs_linear_ACTxDESI": 1.6911982547008972,
+      "delta_reduced_chi2_vs_0p06": 3.3741292378621495
+    }
+  ],
+  "fixed_total_physical_matter": true,
+  "fixed_ede_point": true,
+  "shoes_used": false,
+  "current_PACT_DESI_DR2_95pct_upper_eV": 0.077,
+  "upper_limit_source": "Garcia-Quintero et al. arXiv:2504.18464",
+  "acceptance_target": "lower growth residual without degrading ACT+low-z chi2"
+}

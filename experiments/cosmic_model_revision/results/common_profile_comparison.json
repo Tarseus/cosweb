@@ -1,0 +1,114 @@
+{
+  "comparison": "common-parameter profile likelihood",
+  "shoes_used_in_fit": false,
+  "datasets": [
+    "ACT DR6 CMB-lite TT/TE/EE, bin centers 600 <= ell <= 6500",
+    "official ACT+Planck baseline CMB lensing v1.2",
+    "DESI DR2 BAO",
+    "uncalibrated Pantheon+",
+    "DESI DR2 BBN omega_b prior",
+    "Sroll2-equivalent tau prior"
+  ],
+  "solvers": {
+    "AxiCLASS_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+    "ACT_DR6_lenslike_commit": "b386ddbb5821c1216c709f051c9289292f174d30"
+  },
+  "models": {
+    "lcdm": {
+      "model": "lcdm",
+      "parameters": {
+        "H0": 68.31371511904177,
+        "omega_b": 0.02249661111525022,
+        "omega_cdm": 0.11773863141938183,
+        "ln10_10_As": 3.0634738502826964,
+        "n_s": 0.97987459143511,
+        "tau_reio": 0.060004304805743404
+      },
+      "derived": {
+        "Omega_m": 0.3018782263997735,
+        "rd_mpc": 147.558028,
+        "H0_rd_km_s": 10080.237088319589,
+        "sigma8": 0.8150298056436589,
+        "S8": 0.8175771755795036
+      },
+      "chi2": {
+        "act_primary": 158.99960480577653,
+        "actplanck_lensing": 22.05129587871676,
+        "lowz_delta": 2.0992257294917636,
+        "bbn": 0.3313804902478954,
+        "tau_prior": 0.3445092512011787,
+        "total_offset": 183.82601615543413
+      },
+      "act_nuisance": {
+        "A_act": 1.0098358377605827,
+        "P_act": 1.0018288822942445
+      },
+      "high_precision": false
+    },
+    "fixed_shape_1pEDE": {
+      "model": "ede",
+      "parameters": {
+        "H0": 70.94531883702916,
+        "omega_b": 0.02265399414365537,
+        "omega_cdm": 0.12723445970693772,
+        "ln10_10_As": 3.0729723849043524,
+        "n_s": 0.9855467367092708,
+        "tau_reio": 0.05900541515609515,
+        "f_ede": 0.08955860167313587
+      },
+      "derived": {
+        "Omega_m": 0.2990771298079385,
+        "rd_mpc": 142.513104,
+        "H0_rd_km_s": 10110.637601734696,
+        "sigma8": 0.8339382573206306,
+        "S8": 0.8326545747337275
+      },
+      "chi2": {
+        "act_primary": 157.88218863783342,
+        "actplanck_lensing": 21.121089229213023,
+        "lowz_delta": 1.7183440478022476,
+        "bbn": 0.7427122255192997,
+        "tau_prior": 0.17199827803722542,
+        "total_offset": 181.63633241840523
+      },
+      "act_nuisance": {
+        "A_act": 1.0060247121314005,
+        "P_act": 1.002254847242257
+      },
+      "high_precision": true
+    }
+  },
+  "numerical_validation": {
+    "standard_precision_ede_chi2": 181.6398222082874,
+    "high_precision_reprofiled_ede_chi2": 181.63633241840523,
+    "difference": -0.0034897898821668605,
+    "lcdm_optimizer_success": false,
+    "ede_optimizer_success": false,
+    "caveat": "A max-evaluation stop is not a numerical failure, but any model-selection difference comparable to the remaining profile tolerance is inconclusive.",
+    "likelihood_scope_caveat": "This is a reduced but real public-data profile, not the collaboration's complete low-ell plus high-ell global likelihood analysis."
+  },
+  "model_selection": {
+    "delta_chi2_fixed_shape_1pEDE_minus_lcdm": -2.1896837370289006,
+    "delta_aic_fixed_shape_1pEDE_minus_lcdm": -0.18968373702890062,
+    "delta_aic_standard_3pEDE_minus_lcdm": 3.8103162629710994,
+    "interpretation": "A delta AIC near zero is a statistical tie, not evidence for a new model."
+  },
+  "held_out_shoes_prediction": {
+    "local_profile_best_H0": 70.94531883702916,
+    "local_profile_has_posterior_uncertainty": false,
+    "published_no_SH0ES_EDE_H0": 71.0,
+    "published_no_SH0ES_EDE_H0_sigma": 1.1,
+    "SH0ES_H0": 73.04281910199185,
+    "SH0ES_H0_sigma": 1.007147851338456,
+    "published_prediction_tension_sigma": 1.3697101089444397,
+    "source": "Poulin et al. 2025, arXiv:2505.08051"
+  },
+  "decision": {
+    "minimum_viable_revision": "fixed-shape axion EDE with one free amplitude",
+    "status": "predictively successful for H0 but not selected over LambdaCDM",
+    "fixed_shape_is_post_hoc": true,
+    "standard_3pEDE_is_not_AIC_preferred": true,
+    "do_not_add_late_drag_yet": true,
+    "next_falsification": "Run a model-consistent growth likelihood; fixed-shape EDE predicts S8=0.8327."
+  }
+}

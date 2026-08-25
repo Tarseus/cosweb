@@ -1,0 +1,1 @@
+/data1/gushengda/cosweb/repositories/SWIFT/examples/FLAMINGO/shell_redshifts_z0p5.txt

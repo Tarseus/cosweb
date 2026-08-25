@@ -1,0 +1,37 @@
+{
+  "box_size_mpc": 200.0,
+  "particle_grid": 96,
+  "total_particles": 884736,
+  "initial_redshift": 99.0,
+  "lpt_order": 2,
+  "output_redshifts": [
+    2.0,
+    1.0,
+    0.5,
+    0.0
+  ],
+  "smoothing_scales_mpc": [
+    3.0,
+    5.0,
+    8.0
+  ],
+  "models": [
+    "ede_f00_lcdm",
+    "ede_f04",
+    "ede_f08",
+    "ede_f12",
+    "ede_f16",
+    "planck_baseline_lcdm"
+  ],
+  "seeds": [
+    26082501,
+    26082502,
+    26082503,
+    26082504,
+    26082505,
+    26082506,
+    26082507,
+    26082508
+  ],
+  "n_surrogates": 16
+}

@@ -1,0 +1,68 @@
+{
+  "purpose": "AxiCLASS-to-unWISE linear adapter validation at LCDM",
+  "axiclass_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+  "adapter_patch": "python/classy.pyx uses d_tot in get_Weyl_pk_and_k_and_z",
+  "camb_version": "1.5.4",
+  "point": {
+    "H0": 67.0,
+    "ombh2": 0.02242,
+    "omch2": 0.1193535,
+    "mnu": 0.06,
+    "nnu": 3.046,
+    "As": 2.15086e-09,
+    "ns": 0.9665
+  },
+  "comparison_domain": {
+    "z": [
+      0.0,
+      0.25,
+      0.5,
+      0.8,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "k_1_Mpc": [
+      0.001,
+      0.5
+    ],
+    "n_k": 80
+  },
+  "background": {
+    "H": {
+      "rms_relative_difference_percent": 0.0001451702588806549,
+      "max_relative_difference_percent": 0.00020837840865040036
+    },
+    "chi": {
+      "rms_relative_difference_percent": 8.657445558884377e-05,
+      "max_relative_difference_percent": 0.00013167494838928206
+    },
+    "z_rec_axiclass": 1088.6822737508971
+  },
+  "linear_power": {
+    "delta_nonu_delta_nonu": {
+      "rms_relative_difference_percent": 0.044112568989297996,
+      "max_relative_difference_percent": 0.1592276142831195
+    },
+    "Weyl_Weyl": {
+      "rms_relative_difference_percent": 0.1030357246065812,
+      "max_relative_difference_percent": 0.29206428835111264
+    },
+    "Weyl_delta_nonu": {
+      "rms_relative_difference_percent": 0.05519256566656085,
+      "max_relative_difference_percent": 0.1951908971764338
+    },
+    "camb_cross_correlation_coefficient": {
+      "min": -1.000000087777256,
+      "max": -0.9999998616308167
+    }
+  },
+  "gates": {
+    "background_max_percent": 0.1,
+    "linear_power_max_percent": 1.0,
+    "background_pass": true,
+    "linear_power_pass": true,
+    "pass": true
+  }
+}

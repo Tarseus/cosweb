@@ -1,0 +1,65 @@
+command: /data1/gushengda/cosweb/envs/disperse/bin/mse /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/fields/snap0005_g96_sig2.5.ND -outDir /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/.staging -outName snap0005_g96_sig2.5 -periodicity 111 -cut 0.2 -upSkl -forceLoops -nthreads 16 -no_saveMSC
+
+
+****** MSE v0.9.25 (64 bits) ******
+Will read field from file '/data1/gushengda/cosweb/experiments/flamingo_skeleton/results/fields/snap0005_g96_sig2.5.ND'.
+Loading [96,96,96] FLOAT array from file /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/fields/snap0005_g96_sig2.5.ND ... done.
+Generating implicit simplicial complex ... done.
+*********************************
+Starting Morse-Smale complex computation.
+Computing discrete gradient for 19464192 cells:
+   Identifying (2,3)-cell pairs:
+      Sorting 8847360 2-cells (asc.) ... done.
+      Computing MST ... (components) done.(398/4423680 comp.)
+      Computing discrete Gradient (398 comp.) ... done.
+   Identifying (1,0)-cell pairs:
+      Sorting 5308416 1-cells (desc.) ... done.
+      Computing MST ... (components) done.(405/884736 comp.)
+      Computing discrete Gradient (405 comp.) ... done.
+   Identifying (1,2)-cell pairs:
+      Computing saddle-saddle DG ... done.
+   Critical cells : 405(+0) 0-cells, 2594(+2594) 1-cells, 2587(+2587) 2-cells, 398(+0) 3-cells.
+Computing discrete Morse-Smale complex: 
+    5984 critical points: 398 min, 2587 s1, 2594 s2, 405 max.
+    * minima: SKIPPED.
+    * 1-saddle: no manifolds, D.(G+) arcs ... done.
+    * 2-saddle: no manifolds, A.(G+)/D. arcs ... done.
+    * maxima: SKIPPED.
+    Computed 5174 min/saddle arcs, 5188 max/saddle arcs (21333 total).
+    Cancelling pairs with persistance < [0.00e+00,0.00e+00,0.00e+00].
+    Pairing ... cancelling ... done. (1552 removed)
+    Pairing ... no cancellable pair left.
+    Cancellation took 0.01s (1552 canceled).
+Morse complex was computed in 17.1 s.
+Enforcing boundary conditions: no boundaries.
+will compute persistence pairs and (0)-cycles (1T):
+    Setup  ... done.
+    Pass 1: (building) (PC|2-3> (PC|1-0> <2-3|PC) <1-0|PC) 
+    Pass 2: (building) (P|2-1> <2-1|P) 
+All done in 0.01s : 2872 nodes paired, 8 free, 0 undecided.
+*********** Information *********
+    398 minima, 1035 1-saddle, 1042 2-saddle, 405 maxima
+    2070 (minimum / 1-saddle) arcs
+    6997 (1-saddle /2-saddle) arcs
+    2084 (2-saddle / maximum) arcs
+****** Simplifying complex ******
+Starting Morse-Smale complex simplification.
+Computing persistence pairs and cycles ... SKIPPED.
+Cancelling pairs with persistance < [2.00e-01,2.00e-01,2.00e-01].
+    Tagging arcs ... done.
+    Cancelling pairs (smart) ... (1228 rem.)
+    Cancelling pairs (smart) ... done.
+    Cancellation took 0.01s (1228 canceled, 0 conflicts, 0 forced loops).
+Morse complex was simplified in 0.0 s.
+*********** Information *********
+    40 minima, 139 1-saddle, 172 2-saddle, 73 maxima
+    278 (minimum / 1-saddle) arcs
+    1094 (1-saddle /2-saddle) arcs
+    344 (2-saddle / maximum) arcs
+*********************************
+******* Dumping skeleton ********
+Building NDskeleton from NDcomplex ... done. (424 nodes / 1716 arcs = 5997 segs)
+Will write skeleton to file '/data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/.staging/snap0005_g96_sig2.5_c0.2.up.NDskl'.
+Saving 3D skeleton to file /data1/gushengda/cosweb/experiments/flamingo_skeleton/results/raw/.staging/snap0005_g96_sig2.5_c0.2.up.NDskl ... done.
+*********************************
+*********** ALL DONE ************

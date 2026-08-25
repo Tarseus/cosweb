@@ -1,0 +1,51 @@
+---
+
+# SWIFT unused parameter file
+# code version: 2026.01
+# git revision: unknown
+# git branch: unknown
+# git date: unknown
+# current date: 02:17:12 2026-08-19 UTC
+
+Restarts:
+  resubmit_command: ./resub.sh
+
+LightconeCommon:
+  subdir: lightcones
+  buffer_chunk_size: 100000
+  max_particles_buffered: 10000000
+  max_updates_buffered: 10000000
+  hdf5_chunk_size: 32768
+  nside: 16384
+  max_map_update_send_size_mb: 512.0
+  map_names_file: ../map_types.txt
+  distributed_maps: 1
+  particles_lossy_compression: 1
+  particles_gzip_level: 6
+  maps_gzip_level: 6
+  gas_filtering_enabled: 1
+  min_z_for_gas_filtering: 0.25
+  min_temp_for_filtered_gas: 1.0e5
+  min_nh_for_filtered_gas: 1.0e-6
+  xray_maps_recent_AGN_injection_exclusion_time_myr: 15
+  xray_maps_recent_AGN_injection_delta_logT_min: -1.0
+  xray_maps_recent_AGN_injection_delta_logT_max: 0.3
+
+Lightcone0:
+  enabled: 1
+  basename: lightcone0
+  observer_position: [ 750.0,  750.0,  750.0]
+  radius_file: ../shell_redshifts_z3.txt
+  z_range_for_DM: [0.0, 0.25]
+  z_range_for_Neutrino: [0.0, 0.25]
+  z_range_for_Gas: [0.0, 0.5]
+  z_range_for_Stars: [0.0, 0.5]
+  z_range_for_BH: [0.0, 15.0]
+
+Lightcone1:
+  enabled: 1
+  basename: lightcone1
+  observer_position: [ 250.0,  250.0,  250.0]
+  radius_file: ../shell_redshifts_z0p5.txt
+  z_range_for_BH: [0.0, 15.0]
+...

@@ -1,0 +1,6 @@
+{
+  "left_label": "B",
+  "right_label": "C",
+  "effect_definition": "R1_left_minus_R1_right",
+  "semantic_mapping_embargoed_until": "runs/primary/blinded_primary_result.json exists"
+}

@@ -1,0 +1,9 @@
+{
+  "particles": 262144,
+  "box_mpc": 591.1912503694946,
+  "particle_mass_1e10_msun": 3115.5044473465964,
+  "delta_z49_rms": 0.008449834687556246,
+  "displacement_z0_rms_hinv_mpc": 0.20810833593145184,
+  "displacement_z49_max_hinv_mpc": 0.014731640866041828,
+  "velocity_z49_rms_km_s": 1.6415659178065567
+}

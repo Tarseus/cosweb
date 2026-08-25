@@ -1,0 +1,23 @@
+{
+  "box_mpc": 100.00000004828762,
+  "redshift": 0.0,
+  "h": 0.681,
+  "run_name": "FLAMINGO-L1_m10",
+  "particle_type": "PartType1 (CDM)",
+  "particle_count": 729000,
+  "observer_count": 128,
+  "seed": 20260819,
+  "window": "periodic spherical top-hat, mass weighted",
+  "centre_of_mass_velocity_removed_km_s": [
+    0.034102303011844436,
+    0.008058293451379935,
+    0.060449557634153765
+  ],
+  "snapshot_parts": [
+    "../flamingo_l1_m10_z0_mpi/run_tmux/flamingo_0005/flamingo_0005.0.hdf5",
+    "../flamingo_l1_m10_z0_mpi/run_tmux/flamingo_0005/flamingo_0005.1.hdf5",
+    "../flamingo_l1_m10_z0_mpi/run_tmux/flamingo_0005/flamingo_0005.2.hdf5",
+    "../flamingo_l1_m10_z0_mpi/run_tmux/flamingo_0005/flamingo_0005.3.hdf5"
+  ],
+  "swift_commit": "c4a7bcc08833601ff9d249ee3a7fb1a017fe7eb3"
+}

@@ -1,0 +1,61 @@
+{
+  "shoes_used_in_fit": false,
+  "models": {
+    "lcdm_pact_lb2_mean": {
+      "H0": 68.43,
+      "rd_mpc": 147.55647252983158,
+      "S8": 0.8114769542495729,
+      "strict_public_joint_offset": 186.5522796344371,
+      "linear_growth_proxy_chi2": 2.1094797620282133,
+      "joint_plus_growth_proxy": 188.6617593964653
+    },
+    "ede_pact_lbs_map": {
+      "H0": 70.98,
+      "rd_mpc": 142.42225860665965,
+      "S8": 0.8294197550130392,
+      "strict_public_joint_offset": 183.92183826013897,
+      "linear_growth_proxy_chi2": 4.052641441347647,
+      "joint_plus_growth_proxy": 187.97447970148662
+    },
+    "fixed_shape_ede_plus_dark_drag": {
+      "H0": 70.98,
+      "rd_mpc": 142.42312416049688,
+      "S8": 0.7863934873010249,
+      "w0": -0.999,
+      "Gamma_DMDE": 0.6,
+      "strict_public_joint_offset": 185.03743493936204,
+      "linear_growth_proxy_chi2": 0.44695439345616395,
+      "joint_plus_growth_proxy": 185.4843893328182
+    }
+  },
+  "strict_public_comparison": {
+    "datasets": [
+      "ACT DR6 primary CMB lite TT/TE/EE",
+      "DESI DR2 BAO",
+      "uncalibrated Pantheon+",
+      "DESI DR2 BBN omega_b prior",
+      "official ACT+Planck baseline CMB-lensing likelihood v1.2"
+    ],
+    "delta_chi2_ede_minus_lcdm": -2.6304413742981296,
+    "delta_chi2_corrected_minus_lcdm": -1.5148446950750554,
+    "delta_chi2_corrected_minus_ede": 1.1155966792230743,
+    "delta_aic_fixed_shape_1pEDE_minus_lcdm": -0.6304413742981296,
+    "delta_aic_standard_3pEDE_minus_lcdm": 3.3695586257018704,
+    "delta_aic_theory_fixed_w_2p_corrected_minus_lcdm": 2.4851553049249446,
+    "delta_aic_free_w_3p_corrected_minus_lcdm": 4.485155304924945,
+    "delta_aic_standard_EDE3_plus_DMDE2_minus_lcdm": 8.485155304924945
+  },
+  "conditional_growth_screen": {
+    "source": "Qu et al. arXiv:2410.10808 compressed LCDM result S8=0.765+/-0.032",
+    "model_consistent_likelihood_public": false,
+    "delta_chi2_corrected_minus_lcdm": -3.177370063647089,
+    "delta_aic_theory_fixed_w_2p_corrected_minus_lcdm": 0.8226299363529108,
+    "best_grid_Gamma_DMDE": 0.6
+  },
+  "decision": {
+    "strictly_preferred_model_at_current_fixed_points": "fixed-shape axion EDE without dark drag",
+    "conditional_corrected_candidate": "fixed-shape axion EDE + late elastic DM-DE drag, w0=-0.999, Gamma_DMDE=0.6",
+    "corrected_candidate_status": "viable and falsifiable, but not AIC-preferred",
+    "next_required_step": "profile common cosmological parameters and obtain/rebuild a model-consistent ACT/Planck-lensing x DESI-galaxy likelihood"
+  }
+}

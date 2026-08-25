@@ -1,0 +1,15 @@
+# task_type, task_subtype, depth, count
+self grav 0 4096
+pair grav 0 163840
+init_grav none 0 4096
+init_grav_out none 0 4096
+drift_gpart none 0 4096
+drift_gpart_out none 0 4096
+kick1 none 0 4096
+kick2 none 0 4096
+timestep none 0 4096
+collect none 0 4096
+grav_long_range none 0 4096
+grav_down_in none 0 4096
+grav_down none 0 4096
+grav_end_force none 0 4096

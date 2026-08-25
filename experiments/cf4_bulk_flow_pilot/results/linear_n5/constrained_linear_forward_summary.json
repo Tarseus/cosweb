@@ -1,0 +1,36 @@
+{
+  "model": "linear continuity-equation Fourier constrained realization surrogate",
+  "forward_evolution": "mode amplitudes back-scaled to z=49 and grown to z=0 with scale-independent linear growth",
+  "box_hinv_mpc": 400.0,
+  "nmax": 5,
+  "n_mode_pairs": 665,
+  "n_coefficients": 1330,
+  "train_groups": 9211,
+  "test_groups": 2303,
+  "selected_alpha": 1000.0,
+  "train": {
+    "n": 13968,
+    "rmse_km_s": 1780.207805513653,
+    "mae_km_s": 1304.1857803398573,
+    "correlation": 0.23965610908955431,
+    "prediction_std_km_s": 359.99958882366604,
+    "observed_std_km_s": 1831.6004263867042
+  },
+  "held_out": {
+    "n": 3197,
+    "rmse_km_s": 1776.9689298749329,
+    "mae_km_s": 1308.737104403871,
+    "correlation": 0.2274588904019116,
+    "prediction_std_km_s": 356.1802448825865,
+    "observed_std_km_s": 1822.636106492251,
+    "rmse_improvement_over_baseline_percent": 3.6337247581455063
+  },
+  "zero_information_baseline": {
+    "n": 3197,
+    "rmse_km_s": 1843.9738647314107,
+    "mae_km_s": 1352.4306530885476,
+    "correlation": 7.492017879409812e-18,
+    "prediction_std_km_s": 1.1368683772161603e-13,
+    "observed_std_km_s": 1822.636106492251
+  }
+}

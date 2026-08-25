@@ -1,0 +1,14 @@
+{
+  "target": "Nusser & Tully 2026, arXiv:2608.14265v1",
+  "catalogue": "VizieR J/ApJ/944/94 table2 (All Individual)",
+  "catalogue_rows": 55877,
+  "valid_rows_above_4000_km_s": 51540,
+  "cosmology": {
+    "H0": 67.66,
+    "Omega_m": 0.3111
+  },
+  "sigma_floor_km_s": 100.0,
+  "approximation": "z_hel=z_CMB because VizieR table2 provides Vcmb but not Vhel",
+  "sixdf_coordinate_matches_within_1_arcsec": 7097,
+  "sdss_pgc_matches": 34045
+}

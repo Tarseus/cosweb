@@ -1,0 +1,52 @@
+# Large datasets and simulation snapshots
+*.hdf5
+*.h5
+*.tar.gz
+*.tar
+*.fits
+*.npz
+*.dat
+*.dat.gz
+*.csv
+*.cov
+*.dataset
+*.status
+
+# Exceptions: keep small metadata CSVs/manifests
+!dependency_graph_*.csv
+!GrowthFactors.txt
+!monofonic_input_*.txt
+!smoke_input_*.txt
+
+# Build artifacts & virtual environments
+build/
+envs/
+conda-pkgs/
+.venv/
+.venv*/
+.conda*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mplconfig/
+.cache/
+.codex/
+.agents/
+
+# Large simulation output directories
+experiments/**/runs/
+experiments/**/data/
+restart/
+
+# Keep result plots, reports, JSONs, configurations, scripts
+!experiments/**/results/*.json
+!experiments/**/results/*.png
+!experiments/**/reports/*.md
+!experiments/**/config/
+!experiments/**/scripts/
+!experiments/**/analysis/
+!reports/
+!papers/
+
+# PDF literature
+*.pdf

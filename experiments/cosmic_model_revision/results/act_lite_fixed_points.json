@@ -1,0 +1,29 @@
+{
+  "act_lite_commit": "627aeafb88ae5ad1aa66b406bea2d65cfa66a27d",
+  "data_file": "experiments/cosmic_model_revision/data/v1.0/dr6_data_cmbonly.fits",
+  "fixed_cosmology_points": true,
+  "profiled_nuisance_parameters": [
+    "A_act",
+    "P_act"
+  ],
+  "results": {
+    "lcdm": {
+      "chi2": 163.53609285176427,
+      "A_act": 0.9992804615577335,
+      "P_act": 1.0030567507079324,
+      "delta_chi2_vs_lcdm": 0.0
+    },
+    "varying_me_direct": {
+      "chi2": 558.5910658474575,
+      "A_act": 1.0046678953608459,
+      "P_act": 1.0032268293415039,
+      "delta_chi2_vs_lcdm": 395.0549729956932
+    },
+    "varying_me_correlated": {
+      "chi2": 167.99331576706425,
+      "A_act": 0.9977246827619278,
+      "P_act": 1.0026203965566922,
+      "delta_chi2_vs_lcdm": 4.45722291529998
+    }
+  }
+}

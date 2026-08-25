@@ -1,0 +1,378 @@
+{
+  "design": {
+    "box_size_mpc": 300.0,
+    "particle_grid": 128,
+    "analysis_grid": 128,
+    "initial_redshift": 99.0,
+    "lpt_order": 2,
+    "seeds": [
+      26082401,
+      26082402,
+      26082403,
+      26082404,
+      26082405,
+      26082406,
+      26082407,
+      26082408,
+      26082409,
+      26082410,
+      26082411,
+      26082412,
+      26082413,
+      26082414,
+      26082415,
+      26082416
+    ],
+    "snapshot_redshifts": [
+      1.0,
+      0.5,
+      0.0
+    ],
+    "primary_redshift": 1.0,
+    "primary_sigma_mpc": 5.0,
+    "surrogates_per_field": 16,
+    "blinded_labels": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "runs": [
+    {
+      "model": "lcdm",
+      "seed": 26082401,
+      "ic_config": "config/science/generated/lcdm/26082401/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082401/swift.yml",
+      "run_dir": "runs/science/lcdm/26082401"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082402,
+      "ic_config": "config/science/generated/lcdm/26082402/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082402/swift.yml",
+      "run_dir": "runs/science/lcdm/26082402"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082403,
+      "ic_config": "config/science/generated/lcdm/26082403/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082403/swift.yml",
+      "run_dir": "runs/science/lcdm/26082403"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082404,
+      "ic_config": "config/science/generated/lcdm/26082404/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082404/swift.yml",
+      "run_dir": "runs/science/lcdm/26082404"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082405,
+      "ic_config": "config/science/generated/lcdm/26082405/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082405/swift.yml",
+      "run_dir": "runs/science/lcdm/26082405"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082406,
+      "ic_config": "config/science/generated/lcdm/26082406/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082406/swift.yml",
+      "run_dir": "runs/science/lcdm/26082406"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082407,
+      "ic_config": "config/science/generated/lcdm/26082407/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082407/swift.yml",
+      "run_dir": "runs/science/lcdm/26082407"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082408,
+      "ic_config": "config/science/generated/lcdm/26082408/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082408/swift.yml",
+      "run_dir": "runs/science/lcdm/26082408"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082409,
+      "ic_config": "config/science/generated/lcdm/26082409/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082409/swift.yml",
+      "run_dir": "runs/science/lcdm/26082409"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082410,
+      "ic_config": "config/science/generated/lcdm/26082410/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082410/swift.yml",
+      "run_dir": "runs/science/lcdm/26082410"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082411,
+      "ic_config": "config/science/generated/lcdm/26082411/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082411/swift.yml",
+      "run_dir": "runs/science/lcdm/26082411"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082412,
+      "ic_config": "config/science/generated/lcdm/26082412/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082412/swift.yml",
+      "run_dir": "runs/science/lcdm/26082412"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082413,
+      "ic_config": "config/science/generated/lcdm/26082413/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082413/swift.yml",
+      "run_dir": "runs/science/lcdm/26082413"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082414,
+      "ic_config": "config/science/generated/lcdm/26082414/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082414/swift.yml",
+      "run_dir": "runs/science/lcdm/26082414"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082415,
+      "ic_config": "config/science/generated/lcdm/26082415/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082415/swift.yml",
+      "run_dir": "runs/science/lcdm/26082415"
+    },
+    {
+      "model": "lcdm",
+      "seed": 26082416,
+      "ic_config": "config/science/generated/lcdm/26082416/monofonic.conf",
+      "swift_config": "config/science/generated/lcdm/26082416/swift.yml",
+      "run_dir": "runs/science/lcdm/26082416"
+    },
+    {
+      "model": "ede",
+      "seed": 26082401,
+      "ic_config": "config/science/generated/ede/26082401/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082401/swift.yml",
+      "run_dir": "runs/science/ede/26082401"
+    },
+    {
+      "model": "ede",
+      "seed": 26082402,
+      "ic_config": "config/science/generated/ede/26082402/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082402/swift.yml",
+      "run_dir": "runs/science/ede/26082402"
+    },
+    {
+      "model": "ede",
+      "seed": 26082403,
+      "ic_config": "config/science/generated/ede/26082403/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082403/swift.yml",
+      "run_dir": "runs/science/ede/26082403"
+    },
+    {
+      "model": "ede",
+      "seed": 26082404,
+      "ic_config": "config/science/generated/ede/26082404/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082404/swift.yml",
+      "run_dir": "runs/science/ede/26082404"
+    },
+    {
+      "model": "ede",
+      "seed": 26082405,
+      "ic_config": "config/science/generated/ede/26082405/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082405/swift.yml",
+      "run_dir": "runs/science/ede/26082405"
+    },
+    {
+      "model": "ede",
+      "seed": 26082406,
+      "ic_config": "config/science/generated/ede/26082406/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082406/swift.yml",
+      "run_dir": "runs/science/ede/26082406"
+    },
+    {
+      "model": "ede",
+      "seed": 26082407,
+      "ic_config": "config/science/generated/ede/26082407/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082407/swift.yml",
+      "run_dir": "runs/science/ede/26082407"
+    },
+    {
+      "model": "ede",
+      "seed": 26082408,
+      "ic_config": "config/science/generated/ede/26082408/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082408/swift.yml",
+      "run_dir": "runs/science/ede/26082408"
+    },
+    {
+      "model": "ede",
+      "seed": 26082409,
+      "ic_config": "config/science/generated/ede/26082409/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082409/swift.yml",
+      "run_dir": "runs/science/ede/26082409"
+    },
+    {
+      "model": "ede",
+      "seed": 26082410,
+      "ic_config": "config/science/generated/ede/26082410/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082410/swift.yml",
+      "run_dir": "runs/science/ede/26082410"
+    },
+    {
+      "model": "ede",
+      "seed": 26082411,
+      "ic_config": "config/science/generated/ede/26082411/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082411/swift.yml",
+      "run_dir": "runs/science/ede/26082411"
+    },
+    {
+      "model": "ede",
+      "seed": 26082412,
+      "ic_config": "config/science/generated/ede/26082412/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082412/swift.yml",
+      "run_dir": "runs/science/ede/26082412"
+    },
+    {
+      "model": "ede",
+      "seed": 26082413,
+      "ic_config": "config/science/generated/ede/26082413/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082413/swift.yml",
+      "run_dir": "runs/science/ede/26082413"
+    },
+    {
+      "model": "ede",
+      "seed": 26082414,
+      "ic_config": "config/science/generated/ede/26082414/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082414/swift.yml",
+      "run_dir": "runs/science/ede/26082414"
+    },
+    {
+      "model": "ede",
+      "seed": 26082415,
+      "ic_config": "config/science/generated/ede/26082415/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082415/swift.yml",
+      "run_dir": "runs/science/ede/26082415"
+    },
+    {
+      "model": "ede",
+      "seed": 26082416,
+      "ic_config": "config/science/generated/ede/26082416/monofonic.conf",
+      "swift_config": "config/science/generated/ede/26082416/swift.yml",
+      "run_dir": "runs/science/ede/26082416"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082401,
+      "ic_config": "config/science/generated/shifted_lcdm/26082401/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082401/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082401"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082402,
+      "ic_config": "config/science/generated/shifted_lcdm/26082402/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082402/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082402"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082403,
+      "ic_config": "config/science/generated/shifted_lcdm/26082403/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082403/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082403"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082404,
+      "ic_config": "config/science/generated/shifted_lcdm/26082404/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082404/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082404"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082405,
+      "ic_config": "config/science/generated/shifted_lcdm/26082405/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082405/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082405"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082406,
+      "ic_config": "config/science/generated/shifted_lcdm/26082406/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082406/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082406"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082407,
+      "ic_config": "config/science/generated/shifted_lcdm/26082407/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082407/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082407"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082408,
+      "ic_config": "config/science/generated/shifted_lcdm/26082408/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082408/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082408"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082409,
+      "ic_config": "config/science/generated/shifted_lcdm/26082409/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082409/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082409"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082410,
+      "ic_config": "config/science/generated/shifted_lcdm/26082410/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082410/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082410"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082411,
+      "ic_config": "config/science/generated/shifted_lcdm/26082411/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082411/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082411"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082412,
+      "ic_config": "config/science/generated/shifted_lcdm/26082412/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082412/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082412"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082413,
+      "ic_config": "config/science/generated/shifted_lcdm/26082413/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082413/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082413"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082414,
+      "ic_config": "config/science/generated/shifted_lcdm/26082414/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082414/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082414"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082415,
+      "ic_config": "config/science/generated/shifted_lcdm/26082415/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082415/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082415"
+    },
+    {
+      "model": "shifted_lcdm",
+      "seed": 26082416,
+      "ic_config": "config/science/generated/shifted_lcdm/26082416/monofonic.conf",
+      "swift_config": "config/science/generated/shifted_lcdm/26082416/swift.yml",
+      "run_dir": "runs/science/shifted_lcdm/26082416"
+    }
+  ]
+}

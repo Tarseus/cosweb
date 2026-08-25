@@ -1,0 +1,10 @@
+{
+  "baseline_distance_nodes": 48,
+  "baseline_omega_grid_points": 241,
+  "high_accuracy_distance_nodes": 96,
+  "high_accuracy_omega_grid_points": 481,
+  "delta_h0": 2.1245227799226996e-11,
+  "delta_h0_sigma": -9.000800105241069e-12,
+  "delta_omega_m": -3.3065772342411037e-12,
+  "delta_omega_m_sigma": -1.0719758414268199e-11
+}

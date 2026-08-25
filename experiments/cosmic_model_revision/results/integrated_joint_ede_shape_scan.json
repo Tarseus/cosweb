@@ -1,0 +1,148 @@
+{
+  "scan_type": "conditional_shape_only",
+  "fixed_fraction_axion_ac": 0.08955860167313587,
+  "fixed_common_and_nuisance_parameters": true,
+  "rows": [
+    {
+      "label": "center",
+      "log10_axion_ac": -3.549,
+      "theta_i": 2.708,
+      "comparison_objective": 251.98823279948672,
+      "finite": true,
+      "seconds": 13.976727962493896,
+      "cached": true,
+      "delta_vs_center": 0.0
+    },
+    {
+      "label": "quadratic_optimum_check",
+      "log10_axion_ac": -3.537008,
+      "theta_i": 2.699133,
+      "comparison_objective": 252.05213762172008,
+      "finite": true,
+      "seconds": 14.53760552406311,
+      "delta_vs_center": 0.06390482223335425
+    },
+    {
+      "label": "fine_early",
+      "log10_axion_ac": -3.609,
+      "theta_i": 2.708,
+      "comparison_objective": 258.0911927240461,
+      "finite": true,
+      "seconds": 11.63523817062378,
+      "cached": true,
+      "delta_vs_center": 6.1029599245593715
+    },
+    {
+      "label": "fine_late",
+      "log10_axion_ac": -3.489,
+      "theta_i": 2.708,
+      "comparison_objective": 254.13548441231242,
+      "finite": true,
+      "seconds": 12.238821506500244,
+      "cached": true,
+      "delta_vs_center": 2.1472516128256984
+    },
+    {
+      "label": "fine_low_theta",
+      "log10_axion_ac": -3.549,
+      "theta_i": 2.608,
+      "comparison_objective": 253.20622133748142,
+      "finite": true,
+      "seconds": 11.030829429626465,
+      "cached": true,
+      "delta_vs_center": 1.2179885379946995
+    },
+    {
+      "label": "fine_high_theta",
+      "log10_axion_ac": -3.549,
+      "theta_i": 2.808,
+      "comparison_objective": 253.49851653550425,
+      "finite": true,
+      "seconds": 11.574885606765747,
+      "cached": true,
+      "delta_vs_center": 1.5102837360175272
+    },
+    {
+      "label": "fine_early_low",
+      "log10_axion_ac": -3.609,
+      "theta_i": 2.608,
+      "comparison_objective": 259.00042957770404,
+      "finite": true,
+      "seconds": 11.459599018096924,
+      "cached": true,
+      "delta_vs_center": 7.012196778217316
+    },
+    {
+      "label": "fine_early_high",
+      "log10_axion_ac": -3.609,
+      "theta_i": 2.808,
+      "comparison_objective": 258.8696134643162,
+      "finite": true,
+      "seconds": 13.153414011001587,
+      "cached": true,
+      "delta_vs_center": 6.881380664829493
+    },
+    {
+      "label": "fine_late_low",
+      "log10_axion_ac": -3.489,
+      "theta_i": 2.608,
+      "comparison_objective": 255.5504884042586,
+      "finite": true,
+      "seconds": 11.385337114334106,
+      "cached": true,
+      "delta_vs_center": 3.5622556047718774
+    },
+    {
+      "label": "fine_late_high",
+      "log10_axion_ac": -3.489,
+      "theta_i": 2.808,
+      "comparison_objective": 256.51652833222283,
+      "finite": true,
+      "seconds": 11.357741355895996,
+      "cached": true,
+      "delta_vs_center": 4.528295532736109
+    },
+    {
+      "label": "earlier",
+      "log10_axion_ac": -3.7,
+      "theta_i": 2.708,
+      "comparison_objective": 297.8316400951594,
+      "finite": true,
+      "seconds": 10.453630685806274,
+      "cached": true,
+      "delta_vs_center": 45.84340729567268
+    },
+    {
+      "label": "later",
+      "log10_axion_ac": -3.4,
+      "theta_i": 2.708,
+      "comparison_objective": 265.0477241750312,
+      "finite": true,
+      "seconds": 11.45746922492981,
+      "cached": true,
+      "delta_vs_center": 13.059491375544468
+    },
+    {
+      "label": "lower_theta",
+      "log10_axion_ac": -3.549,
+      "theta_i": 2.4,
+      "comparison_objective": 263.02737367131357,
+      "finite": true,
+      "seconds": 11.260442018508911,
+      "cached": true,
+      "delta_vs_center": 11.039140871826845
+    },
+    {
+      "label": "higher_theta",
+      "log10_axion_ac": -3.549,
+      "theta_i": 2.95,
+      "comparison_objective": 257.11414061557275,
+      "finite": true,
+      "seconds": 10.477981328964233,
+      "cached": true,
+      "delta_vs_center": 5.125907816086027
+    }
+  ],
+  "center_is_lower_than_all_neighbors": true,
+  "elapsed_seconds": 64.40849447250366
+}

@@ -1,0 +1,67 @@
+{
+  "scope": {
+    "data": [
+      "ACT DR6 CMB-lite TT/TE/EE ell=600..6500",
+      "DESI DR2 BAO",
+      "uncalibrated Pantheon+",
+      "BBN omega_b prior",
+      "tau prior",
+      "official ACT+Planck x unWISE ThreeXTwo joint covariance"
+    ],
+    "shoes_used_in_fit": false,
+    "growth_scales": "official conservative linear-scale configuration",
+    "comparison": "profile likelihood at validated public-data points; not Bayesian evidence"
+  },
+  "validation": {
+    "split_vs_integrated_max_abs_difference": 0.01497373072049868,
+    "tolerance": 0.02,
+    "pass": true,
+    "shape_center_lower_than_all_13_tested_neighbors": true
+  },
+  "lcdm": {
+    "comparison_objective": 259.42773953613096,
+    "data_chi2": 244.232467329133,
+    "H0": 68.25772275531668,
+    "Omega_m": 0.3025439451938786,
+    "S8": 0.8224302794878908
+  },
+  "axion_ede_tested_point": {
+    "comparison_objective": 251.98823279948672,
+    "data_chi2": 238.45628560686188,
+    "H0": 70.94531883702916,
+    "Omega_m": 0.2990771298079385,
+    "S8": 0.8326545747337275,
+    "rd_mpc": 142.513104,
+    "fraction_axion_ac": 0.08955860167313587,
+    "log10_axion_ac": -3.549,
+    "theta_i": 2.708,
+    "is_member_of_standard_3pEDE_parameter_space": true,
+    "tested_objective_is_upper_bound_on_best_3pEDE_objective": true,
+    "reported_improvement_is_lower_bound_on_best_3pEDE_improvement": true
+  },
+  "model_comparison": {
+    "delta_data_chi2_EDE_minus_LCDM": -5.7761817222711045,
+    "delta_official_prior_penalized_objective_EDE_minus_LCDM": -7.439506736644233,
+    "delta_AIC_fixed_shape_1pEDE_using_data_only": -3.7761817222711045,
+    "delta_AIC_standard_3pEDE_using_data_only_upper_bound": 0.2238182777288955,
+    "delta_AIC_fixed_shape_1pEDE_with_official_nuisance_priors": -5.439506736644233,
+    "delta_AIC_standard_3pEDE_with_official_nuisance_priors_upper_bound": -1.4395067366442333,
+    "naive_Wilks_p_for_3_extra_parameters_data_only": 0.12302200194616889,
+    "naive_two_sided_gaussian_equivalent_sigma": 1.5422123417255278,
+    "wilks_caveat": "Not calibrated: f_EDE=0 is a boundary and the two shape parameters are unidentified under LCDM."
+  },
+  "decision": {
+    "better_fit_on_this_dataset": true,
+    "decisive_replacement_for_LCDM": false,
+    "status": "promising bounded axion-EDE candidate; standard 3p model is an AIC tie, not a detection",
+    "late_dark_drag_needed": false,
+    "reason": "The raw likelihood improvement is about six units for three physical parameters; after the ordinary 3p AIC penalty it is approximately zero, while Bayesian evidence and independent predictive validation are absent."
+  },
+  "software": {
+    "AxiCLASS_commit": "ae9609e1f96ddebbb6cc8a46de94512514c68781",
+    "unWISExLens_lklh_commit": "6302c30d9e70f8e4ff2d4a84a9977b4471705179",
+    "Cobaya": "3.5.1",
+    "SciPy": "1.13.1",
+    "NumPy": "1.26.4"
+  }
+}

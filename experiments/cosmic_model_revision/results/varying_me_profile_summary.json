@@ -1,0 +1,43 @@
+{
+  "best_grid_point": {
+    "delta_e": 0.005000000000000001,
+    "h0": 68.074,
+    "omega_m": 0.3114455712998848,
+    "rd_mpc": 146.20840696321363,
+    "h0_rd_km_s": 9952.991095613805,
+    "act_chi2": 163.94227716823366,
+    "A_act": 0.9983181362101297,
+    "P_act": 1.0027739588374232,
+    "lowz_chi2": 1482.1652391893058,
+    "lowz_delta_chi2": 12.112032153803057,
+    "combined_chi2_offset": 176.05430932203672,
+    "delta_combined_chi2_vs_lcdm": -4.089003318546929,
+    "delta_aic_vs_lcdm": -2.0890033185469292
+  },
+  "lcdm_grid_point": {
+    "delta_e": 0.0,
+    "h0": 67.4,
+    "omega_m": 0.3148178454059157,
+    "rd_mpc": 147.09676486670696,
+    "h0_rd_km_s": 9914.321952016051,
+    "act_chi2": 163.53609285176427,
+    "A_act": 0.9992804615577335,
+    "P_act": 1.0030567507079324,
+    "lowz_chi2": 1486.660426824322,
+    "lowz_delta_chi2": 16.607219788819293,
+    "combined_chi2_offset": 180.14331264058364,
+    "delta_combined_chi2_vs_lcdm": 0.0,
+    "delta_aic_vs_lcdm": 0.0
+  },
+  "quadratic_profile": {
+    "delta_e": 0.004842096247920215,
+    "delta_e_sigma": 0.002426386027438773,
+    "delta_chi2_vs_lcdm": -4.1138177127667745,
+    "delta_aic_vs_lcdm": -2.1138177127667745,
+    "predicted_h0": 68.05271457421965,
+    "predicted_h0_sigma_from_profile": 0.32707683649874664,
+    "heldout_shoes_tension_sigma": 4.712416704908794
+  },
+  "profile_is_one_dimensional_published_degeneracy_direction": true,
+  "shoes_not_used_in_fit": true
+}
